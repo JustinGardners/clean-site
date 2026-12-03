@@ -245,7 +245,7 @@ const chunkArray = (array: any[], size: number) => {
   </Block> -->
 
   <Block class="flow tw:flow--lg">
-    <Heading size="xl" color="primary">
+    <Heading size="2xl" color="primary">
       Popular Right Now
     </Heading>
 
@@ -290,7 +290,7 @@ const chunkArray = (array: any[], size: number) => {
   </Block>  
 
   <Block class="flow tw:flow--lg" paddingY="2xl">
-    <Heading size="xl" color="primary">
+    <Heading size="2xl" color="primary">
       Top Paid
     </Heading>
     <div class="tw:overflow-x-auto">
@@ -348,7 +348,7 @@ const chunkArray = (array: any[], size: number) => {
           showAllSlots: false,
           ctaCover: false,
           title: {
-            size: 'xl',
+            size: '2xl',
             color: 'primary'
           },
           directionLayout: {
@@ -384,7 +384,7 @@ const chunkArray = (array: any[], size: number) => {
   </Block>
 
   <Block class="flow tw:flow--lg" paddingY="2xl">
-    <Heading size="xl">
+    <Heading size="2xl">
       Popular Right Now
     </Heading>
 
@@ -426,11 +426,11 @@ const chunkArray = (array: any[], size: number) => {
   </Block>
 
   <Block class="flow tw:flow--lg" paddingBottom="2xl">
-    <Heading size="xl">
+    <Heading size="2xl">
       Popular Right Now
     </Heading>
 
-    <LayoutGrid type="grid" minColumnWidth="40" :columns="2">
+    <LayoutGrid type="grid" :minColumnWidth="40" :columns="2">
       <template v-for="(product, i) in populateProductArray(2)" :key="i">
         <CardsImageWithInfo link="/" :title="product.title || ''" :picture="{
           src: product.prodImages[0]?.medium
@@ -464,7 +464,7 @@ const chunkArray = (array: any[], size: number) => {
   </Block>
 
   <Block class="flow tw:flow--lg" paddingBottom="2xl">
-    <Heading size="xl">
+    <Heading size="2xl">
       Trending Authors
     </Heading>
 
@@ -495,7 +495,7 @@ const chunkArray = (array: any[], size: number) => {
     <Glide data-glide='{"type":"carousel","perView":8,"gap":0,"breakpoints":{"1024":{"perView":4},"800":{"perView":2}}}'
       class="tw:mt-0">
       <template #title>
-        <Heading size="xl">
+        <Heading size="2xl">
           Featured Products
         </Heading>
       </template>

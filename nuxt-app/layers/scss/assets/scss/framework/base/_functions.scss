@@ -11,13 +11,14 @@
 
 @import "./functions/strip-unit";
 @import "./functions/color-conversion";
-@import "./functions/base-font-size";
-@import "./functions/check-type-tuples";
 @import "./functions/get-range-color";
 @import "./functions/color-mix";
-@import "./functions/get-static-fluid-type";
 @import "./functions/utils/reverse-list";
 @import "./functions/icons/akar/_icons";
-@import "./functions/font-weight";
-@import "./functions/font-size";
 @import "./functions/color";
+@import "./functions/typography/font-properties";
+@import "./functions/typography/check-type-tuples";
+@import "./functions/typography/base-font-size";
+@import "./functions/typography/get-static-fluid-type";
+@import "./functions/typography/font-weight";
+@import "./functions/typography/font-size";

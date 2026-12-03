@@ -1,0 +1,49 @@
+@function type-property-value($property, $map) {
+  $text-transform: if(map-has-key($map, "text-transform"), if(map.get($map, "text-transform") != '', map.get($map, "text-transform"), none), none);
+  $letter-spacing: if(map-has-key($map, "letter-spacing"), if(map.get($map, "letter-spacing") != '', map.get($map, "letter-spacing"), normal), normal);
+  $font-family: if(map-has-key($map, "font-family"), if(map.get($map, "font-family") != '', map.get($map, "font-family"), var(--font-family-heading)), var(--font-family-heading));
+  $line-height: if(map-has-key($map, "line-height"), map.get($map, "line-height"), null);
+    $properties: (
+      "text-transform": $text-transform,
+      "letter-spacing": $letter-spacing,
+      "font-family": $font-family,
+      "line-height": $line-height
+    );
+  @return map.get($properties, $property);
+}
+
+@function type-property($property, $font-size) {
+    $isHeading: check-if-heading-size($font-size);
+    $map: if($isHeading, map.get($headings, $font-size), map.get($font-sizes, $font-size));
+    $property-is-line-height: $property == "line-height";
+    @if $isHeading {
+        $size: map.get($map, "size");
+        @if $property-is-line-height {
+            @return calc(var(--line-height-relative) + var(--#{$site-prefix}#{$size}-#{$property},type-property-value($property, $map)) * 1rem);
+        } @else {
+            @return var(--#{$site-prefix}#{$size}-#{$property},type-property-value($property, $map));
+        }
+    } @else {
+        @if $property-is-line-height {
+            @return calc(var(--line-height-relative) + var(--#{$site-prefix}#{$font-size}-#{$property},type-property-value($property, $map)) * 1rem);
+        } @else {
+            @return var(--#{$site-prefix}#{$font-size}-#{$property},type-property-value($property, $map));    
+        }
+    }
+}
+
+@function line-height($font-size) {
+    @return type-property("line-height", $font-size);
+}
+
+@function letter-spacing($font-size) {
+    @return type-property("letter-spacing", $font-size);
+}
+
+@function font-family($font-size) {
+    @return type-property("font-family", $font-size);
+}
+
+@function text-transform($font-size) {
+    @return type-property("text-transform", $font-size);
+}

@@ -18,3 +18,5 @@ export const heroClasses = {
     title: 'hero__title',
     content: 'hero__content'
 } as const
+
+export const pdpLayoutVariations = ['new', 'classic', 'editorial'] as const 

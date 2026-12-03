@@ -1,6 +1,6 @@
 import type { CardProps, CardClasses } from '#layers/base/app/types'
 import type { ClassValue } from "clsx";
-import { itemWithInfoClasses, frameworkSpacing, sectionSpacing, sectionGapName, heroClasses } from '~/types/tokens'
+import { itemWithInfoClasses, frameworkSpacing, sectionSpacing, sectionGapName, heroClasses, pdpLayoutVariations } from '~/types/tokens'
 
 export type FrameworkSpacing = (typeof frameworkSpacing)[number];
 export type SectionSpacing = (typeof sectionSpacing)[number];
@@ -90,4 +90,4 @@ export type Checkout = {
     };
 }
 
-export type PdpLayoutVariation = 'new' | 'classic' | 'editorial';
+export type PdpLayoutVariation = (typeof pdpLayoutVariations)[number];

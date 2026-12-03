@@ -1,6 +1,8 @@
 @use "sass:list";
+@use "sass:map";
 
-@function font-size($size, $fluid: false) {
+@function font-size($font-size, $fluid: false) {
+    $size: if(check-if-heading-size($font-size, true), map.get(map.get($headings, $size), "size"), $font-size);
     @if list.index($type-sizes, $size) {
         @if $fluid {
             @return var(--base-#{$size}-fluid-type);

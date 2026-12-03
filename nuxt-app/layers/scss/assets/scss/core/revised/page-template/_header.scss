@@ -212,8 +212,9 @@ $use-new-header: false;
 
     #searchBar {
         grid-area: search;
-
+        display: grid;
         >form {
+            display: grid;
             width: var(--core-search-max-width, min(765px, 100%));
             margin-inline: auto;
         }

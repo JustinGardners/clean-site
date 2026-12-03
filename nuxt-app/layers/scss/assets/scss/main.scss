@@ -5,7 +5,7 @@
 @use "small-style/scss/base/variables/config" with (
   $button-selectors: '.btn',
   $line-height-relative: 1.1em,
-  $field-border-color: var(--tw-color-grey-10),
+  $field-border-color: light-dark(var(--tw-color-grey-11), var(--tw-color-grey-8)),
   $radius: 2rem,
   $font-family-heading: var(--serif-transitional),
 );

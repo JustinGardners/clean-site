@@ -40,7 +40,7 @@
             // font-size: fluid-type-font-size($size);
         }   
         
-        @include output-heading-props-inc-optional-size($value, #{$base-prefix}#{$size}, $font-sizes, false, false);
+        @include output-heading-props-inc-optional-size($value, #{$site-prefix}#{$size}, $font-sizes, false, false);
 
         // CHECK THIS WORKS BELOW
         @supports not (width: calc(10px * pow(5, 2))) {

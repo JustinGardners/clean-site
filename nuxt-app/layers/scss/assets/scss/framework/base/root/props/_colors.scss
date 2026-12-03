@@ -38,7 +38,7 @@
   --root-fg: var(--#{$site-prefix}site-root-fg, #{$root-fg});
   // --root-bg: var(--#{$site-prefix}root-bg, color-mix(var(--#{$tw-prefix}color-grey-11, 70%), light-dark(#fff, #000)));  
 
-  --root-bg-light: oklch(from var(--root-bg-reference-light) l var(--base-grey-c, 0.05) h);
+  --root-bg-light: oklch(from var(--root-bg-reference-light) 0.98 var(--base-grey-c, 0.05) h);
   --root-bg-dark: oklch(from var(--root-bg-reference-dark) l var(--base-grey-c, 0.05) h);
   --root-bg-reference-light: var(--#{$site-prefix}root-bg-reference-light, var(--#{$tw-prefix}color-grey-11));
   --root-bg-reference-dark: var(--#{$site-prefix}root-bg-reference-dark, var(--#{$tw-prefix}color-grey-9));
