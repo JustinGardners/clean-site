@@ -1,13 +1,18 @@
 @use "sass:list";
 @use "sass:map";
 
-@function font-size($font-size, $fluid: false) {
+@function font-size($font-size, $fluid: false, $relative-fluid: false) {
     $size: if(check-if-heading-size($font-size, true), map.get(map.get($headings, $size), "size"), $font-size);
     @if list.index($type-sizes, $size) {
         @if $fluid {
-            @return var(--base-#{$size}-fluid-type);
+            @if $relative-fluid {
+                $fluid-font-size: fluid-type-font-size($size);
+                @return #{$fluid-font-size};
+            } @else {
+                @return var(--#{$base-prefix}#{$size}-fluid-type);
+            }
         } @else {
-            @return calc(var(--base-#{$size}-font-size) * var(--unit, 1rem));
+            @return calc(var(--#{$base-prefix}#{$size}-font-size) * var(--unit, 1rem));
         }
     } @else {
         @error "Unknown font size `#{$size}`.";

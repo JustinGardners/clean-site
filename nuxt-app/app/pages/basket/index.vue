@@ -1,7 +1,5 @@
 <script setup lang="ts">
-import type { BasketItem } from '~/types';
-
-const productsInBasket = useState<BasketItem[]>('basket', () => []);
+const productsInBasket = useBasket();
 const quantityInputs = reactive<Record<string, number>>({});
 
 const { data: testProducts } = await useAsyncData(

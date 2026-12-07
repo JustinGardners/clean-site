@@ -4,15 +4,17 @@
 @layer revised.pages {
     @layer base {
 
-        main#main-section:has(.myAccountMain, .adminHelpPages) {
+        main#main-section:has(.myAccountMain, .adminHelpPages, .myAccount) {
             @include wrapper;
-            @include flex-layout-grid;
+            // @include flex-layout-grid;
         }
         .myAccountMain {
-            @include flex-layout-grid;
+            // @include flex-layout-grid;
+            gap: var(--flex-grid-gap);
+            display: flex;
         }        
 
-        :is(#main-section:has(.leftNav + .myAccountWrap), .adminHelpPages) {
+        :is(#main-section:has(.leftNav + .myAccountWrap), .adminHelpPages, .myAccount) {
             display: flex;
             padding-top: var(--space-xl);
             --aside-width: clamp(200px, 20vw, 350px);
@@ -25,12 +27,13 @@
             }
             @media (--md-n-below) {
                 flex-direction: column-reverse;
+                justify-content: flex-end;
             }
         }
     }
 
     @layer modifiers {
-        :is(.myAccountWrap, .adminHelpPagesWrap) {
+        :is(.myAccountWrap, .adminHelpPagesWrap, .myAccount) {
             flex-basis: max(338px, calc(100% - (var(--aside-width) + var(--gap))));
         }
     }

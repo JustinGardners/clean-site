@@ -106,7 +106,7 @@ const chunkArray = (array: any[], size: number) => {
 
   <Block paddingY="xl" :classes="'tw:[--wrapper-padding-min:var(--space-2xl)]'">
     <LayoutGrid minColumnWidth="10" type="grid" :columns="6" class="tw:[--card-top-row:100cqi]">
-      <CardsCircleImageWithInfo data-fluid-type-relative :link="'/'" title="Crime &amp; Thriller" :bordered="true"
+      <CardsCircleImageWithInfo :link="'/'" title="Crime &amp; Thriller" :bordered="true"
         :picture="{
           src: '/heated-rivialry.png',
           source: [{
@@ -115,6 +115,7 @@ const chunkArray = (array: any[], size: number) => {
             media: '(max-width: 600px)'
           }]
         }" :classes="{
+          card: 'fluid-type-relative',
           body: 'tw:px-0 tw:justify-center',
           picture: 'tw:rounded-full tw:overflow-clip tw:bg-grey-10',
           pictureImage: 'tw:object-contain tw:-rotate-22 tw:translate-y-[3rem] tw:translate-x-[1rem] tw:rounded-none tw:drop-shadow-2xl',
@@ -126,10 +127,11 @@ const chunkArray = (array: any[], size: number) => {
           size: 'default'
         }
       }" />
-      <CardsCircleImageWithInfo data-fluid-type-relative :link="'/'" title="Mystery &amp; Suspense" :bordered="true"
+      <CardsCircleImageWithInfo :link="'/'" title="Mystery &amp; Suspense" :bordered="true"
         :picture="{
           src: '/heated-rivialry.png',
         }" :classes="{
+          card: 'fluid-type-relative',
           body: 'tw:px-0 tw:justify-center',
           picture: 'tw:rounded-full tw:overflow-clip tw:bg-grey-10',
           pictureImage: 'tw:object-contain tw:-rotate-22 tw:translate-y-[3rem] tw:translate-x-[1rem] tw:rounded-none tw:drop-shadow-2xl',
@@ -141,10 +143,11 @@ const chunkArray = (array: any[], size: number) => {
           size: 'default'
         }
       }" />
-      <CardsCircleImageWithInfo data-fluid-type-relative :link="'/'" title="Psychological Thriller" :bordered="true"
+      <CardsCircleImageWithInfo :link="'/'" title="Psychological Thriller" :bordered="true"
         :picture="{
           src: '/heated-rivialry.png',
         }" :classes="{
+          card: 'fluid-type-relative',
           body: 'tw:px-0 tw:justify-center',
           picture: 'tw:rounded-full tw:overflow-clip tw:bg-grey-10',
           pictureImage: 'tw:object-contain tw:-rotate-22 tw:translate-y-[3rem] tw:translate-x-[1rem] tw:rounded-none tw:drop-shadow-2xl',
@@ -156,10 +159,11 @@ const chunkArray = (array: any[], size: number) => {
           size: 'default'
         }
       }" />
-      <CardsCircleImageWithInfo data-fluid-type-relative :link="'/'" title="Detective Fiction" :bordered="true"
+      <CardsCircleImageWithInfo :link="'/'" title="Detective Fiction" :bordered="true"
         :picture="{
           src: '/heated-rivialry.png',
         }" :classes="{
+          card: 'fluid-type-relative',
           body: 'tw:px-0 tw:justify-center',
           picture: 'tw:rounded-full tw:overflow-clip tw:bg-grey-10',
           pictureImage: 'tw:object-contain tw:-rotate-22 tw:translate-y-[3rem] tw:translate-x-[1rem] tw:rounded-none tw:drop-shadow-2xl',
@@ -171,9 +175,10 @@ const chunkArray = (array: any[], size: number) => {
           size: 'default'
         }
       }" />
-      <CardsCircleImageWithInfo data-fluid-type-relative :link="'/'" title="Legal Thriller" :bordered="true" :picture="{
+      <CardsCircleImageWithInfo :link="'/'" title="Legal Thriller" :bordered="true" :picture="{
         src: '/heated-rivialry.png',
       }" :classes="{
+        card: 'fluid-type-relative',
         body: 'tw:px-0 tw:justify-center',
         picture: 'tw:rounded-full tw:overflow-clip tw:bg-grey-10',
         pictureImage: 'tw:object-contain tw:-rotate-22 tw:translate-y-[3rem] tw:translate-x-[1rem] tw:rounded-none tw:drop-shadow-2xl',
@@ -185,9 +190,10 @@ const chunkArray = (array: any[], size: number) => {
           size: 'default'
         }
       }" />
-      <CardsCircleImageWithInfo data-fluid-type-relative :link="'/'" title="Noir Fiction" :bordered="true" :picture="{
+      <CardsCircleImageWithInfo :link="'/'" title="Noir Fiction" :bordered="true" :picture="{
         src: '/heated-rivialry.png',
       }" :classes="{
+        card: 'fluid-type-relative',
         body: 'tw:px-0 tw:justify-center',
         picture: 'tw:rounded-full tw:overflow-clip tw:bg-grey-10',
         pictureImage: 'tw:object-contain tw:-rotate-22 tw:translate-y-[3rem] tw:translate-x-[1rem] tw:rounded-none',
@@ -299,8 +305,8 @@ const chunkArray = (array: any[], size: number) => {
         <template v-for="(product, i) in chunkArray(populateProductArray(15), 3)" :key="i">
           <!-- <pre>{{ product }}</pre> -->
           <div class="tw:flex tw:flex-col tw:gap-md tw:row-rule-solid tw:row-rule-[1px] tw:row-rule-grey-10">
-            <template v-for="(subProduct, j) in product" :key="j">
-              <CardsImageWithInfo :style="{ '--product-index': i * 3 + j + 1 }" :link="subProduct.prodUrl"
+            <div v-for="(subProduct, j) in product" :key="j" :style="{ '--product-index': i * 3 + j + 1 }">
+              <CardsImageWithInfo :link="subProduct.prodUrl"
                 :title="subProduct.title" :picture="{
                   src: subProduct.prodImages[0]?.medium,
                 }" :classes="{
@@ -322,7 +328,7 @@ const chunkArray = (array: any[], size: number) => {
               }
             }">
               </CardsImageWithInfo>
-            </template>
+            </div>
           </div>
 
         </template>

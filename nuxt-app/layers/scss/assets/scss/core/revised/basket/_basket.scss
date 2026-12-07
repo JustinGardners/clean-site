@@ -9,6 +9,7 @@
     --layout-grid-gap: var(--space-lg);
 }
 
+@layer revised.pages.base {
 .container-md:has(> #basket) {
     all: unset;
     ////
@@ -27,6 +28,9 @@
     height: 100%;
     display: grid;
     grid-template-rows: min-content 1fr;    
+    &:has(.c-logged-in-top-menubar) {
+        grid-template-rows: min-content min-content 1fr;    
+    }
 }
 :where(#main-section) {
     display: flex;
@@ -280,3 +284,6 @@
     inherits: false;
     initial-value: 0%;
 }
+
+}
+

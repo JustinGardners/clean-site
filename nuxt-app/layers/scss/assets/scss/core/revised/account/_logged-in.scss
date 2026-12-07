@@ -1,0 +1,139 @@
+@use "small-style/scss/base/mixins/rules/components/layout" as *;
+@use "small-style/scss/base/mixins/rules/components/flow" as *;
+
+/// Existing landing page
+@layer revised.pages {
+
+    @layer base {
+        .c-logged-in-top-menubar {
+            background: oklch(from var(--root-bg, var(--tw-color-grey-11)) calc(l - 0.025) c h);
+            padding-block: var(--space-xs);
+            padding-inline: var(--wrapper-inline);
+            display: flex;
+            gap: var(--space-xs);
+            font-size: font-size("xs");
+            justify-content: flex-end;
+            color: theme-color('primary');
+            ul {
+                display: flex;
+                a {
+                    padding-inline: var(--space-xs);
+                }
+            }
+            li {
+                &::marker {
+                    content: '|';
+                }                
+            }
+        }
+    }
+
+    @layer modifiers {
+        .my-account-header {
+            flex-basis: auto;
+            width: 100vw;
+            margin-inline: calc(-50vw + 50%);
+            max-width: none;
+            padding-inline: var(--wrapper-inline);
+            background: var(--tw-color-grey-11);
+            padding-block: var(--space-lg);
+            @media (--md-n-below) {
+                order: 99;
+            }
+        }
+
+        .myAccountHeader .mainHeading {
+            @include visually-hidden;
+        }
+
+        .myAccountContents {
+            display: grid;
+
+            &:has(.accountLanding) {
+                padding: 0;
+                align-self: flex-start;
+            }
+        }
+
+        .myAccountContents>.myAccountContents {
+            display: none;
+        }
+
+        .accountLanding {
+            // --layout-column-min: 20ch;
+            // @include layout-grid(true);
+            --flex-grid-min: 20ch;
+            @include flex-layout-grid();
+            row-rule: 1px solid var(--field-border-color);
+            column-rule: 1px solid var(--field-border-color);
+            gap: 0;
+            margin-top: 0;
+            overflow: clip;
+            border-radius: calc(var(--radius) - var(--field-border-width));
+        }
+
+        .account-card {
+            position: relative;
+            padding: var(--space-md);
+            $icon: icon('history');
+            --icon: #{$icon};
+
+            a {
+                font-size: font-size("default", true);
+                &:before {
+                    content: '';
+                    display: block;
+                    position: absolute;
+                    inset: 0;
+                }
+            }
+
+            &:has(a:hover) {
+                background: oklch(from var(--field-border-color) l c h / 0.8);
+            }
+
+            >div {
+                display: flex;
+                flex-direction: column;
+                row-gap: var(--space-md);
+            }
+        }
+
+        .account-card__icon {
+            flex: 1 1 auto;
+            mask: var(--icon) no-repeat center 0em / 1em;
+            background: theme-color('primary');
+            // flex: auto;
+            width: 1em;
+            font-size: font-size("display-xl", true);
+            aspect-ratio: 1;
+        }
+
+        .account-card__content {
+            --flow-space: var(--space-2xs);
+
+            >*+* {
+                @include flow();
+            }
+
+            p {
+                font-size: font-size("xs");
+                min-height: 2lh;
+            }
+        }
+
+        .account-card--order-history {
+            --flex-grid-min: 100%;
+        }
+
+        .account-card--address-book {
+            $icon: icon('check-in');
+            --icon: #{$icon};
+        }
+
+        .myAccountHeader {
+            display: grid;
+        }
+
+    }
+}

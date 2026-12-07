@@ -17,10 +17,12 @@ const { computedClasses, singleCta, roundedImage, renderPicture } = useProductIm
 
 const slots = useSlots()
 
+const attrs = useAttrs()
+
 </script>
 
 <template>
-    <Card :title="props.title" :subtitle="props.subtitle" :tagline="props.tagline" :picture="props.picture"
+    <Card v-bind="attrs" :title="props.title" :subtitle="props.subtitle" :tagline="props.tagline" :picture="props.picture"
         :config="props.config" :classes="computedClasses" :shadow="props.shadow">
         <template #picture>
             <slot name="picture" :picture="props.picture">

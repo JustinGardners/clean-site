@@ -5,15 +5,18 @@ const props = defineProps<{
 
 const route = useRoute()
 
+const isLoggedIn = useState<boolean>('loggedIn');
+
 </script>
 
 <template>
     <div id="outerWrap">
         <div id="wrap">
+            <PageLoggedInTopMenuBar username="Justin" v-if="isLoggedIn" />
             <PageHeader />
             <main id="main-section">
                 <template v-if="route.path.endsWith('forgottenpassword')">
-                    <div class="myAccount tw:contents" id="forgottenPassword">
+                    <div class="myAccount" id="forgottenPassword">
                         <slot />
                     </div>
                 </template>

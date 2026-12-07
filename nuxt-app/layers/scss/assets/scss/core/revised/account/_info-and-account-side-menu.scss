@@ -1,13 +1,24 @@
+@use "small-style/scss/base/mixins/rules/components/flow" as *;
+
 @layer revised.pages {
     @layer base {
 
         .adminNav__wrapper {
+            > * + * {
+                @include flow();
+            }
             h5 {
-                display: none;
+                // display: none;
                 font-size: calc(var(--base-lg-font-size) * var(--unit, var(--font-size-base, 1rem)));
-
+                $color: var(--brand-fg);
+                --color: #{$color};
+                font-size: font-size("sm");
+                font-weight: normal;
                 @media (--md-n-above) {
                     display: block;
+                }
+                &:not(:first-of-type) {
+                    margin-top: var(--space-section-gap);
                 }
             }
 
@@ -17,10 +28,42 @@
             }
 
             li {
+                font-size: font-size("sm", true);
                 a {
                     padding-block: var(--space-2xs);
-                    display: block;
+                    display: block;                    
+                    color: theme-color("grey-5"); // should be root-fg-muted                    
+                    border-bottom: 1px solid var(--field-border-color);
+                    &.active {
+                        color: var(--root-fg); // should be root-fg-muted
+                        font-weight: font-weight("bold");
+                        border-color: theme-color("primary");                        
+                    }
+                    @media (--mouse) {
+                        &:hover {
+                            color: var(--root-fg); // should be root-fg-muted
+                            font-weight: font-weight("bold");
+                            border-color: theme-color("primary");
+                        }
+                    }
                 }
+                &:has(.iconify) {
+                    a {
+                        display: grid;
+                        grid-template-columns: auto 1fr;
+                        align-items: center;
+                        gap: var(--space-2xs);                        
+                    }
+                }
+                .iconify {
+                    font-size: 1.5em;
+                    color: inherit;
+                }
+                // &:has(+ li) {
+                //     a {
+                //         border-bottom: 1px solid var(--field-border-color);
+                //     }
+                // }
             }
         }
 
@@ -161,7 +204,7 @@
                 position: sticky;
                 bottom: 0;
                 z-index: 1;
-                border-top: 1px solid #bcc8de;
+                border-top: 1px solid var(--field-border-color);
             }
         }
 

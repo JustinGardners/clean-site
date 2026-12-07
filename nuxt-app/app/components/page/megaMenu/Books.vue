@@ -1,7 +1,7 @@
 <script setup lang="ts">
 
 const { displayMenu = false } = defineProps<{
-    displayMenu: boolean;
+    displayMenu?: boolean;
 }>();
 
 </script>

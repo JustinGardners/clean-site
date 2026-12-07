@@ -2,6 +2,9 @@
 
 Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
 
+The basket is stored in a cookie for up to one year. Existing baskets in local
+storage are not migrated, and browser cookie size limits apply.
+
 ## Setup
 
 Make sure to install dependencies:

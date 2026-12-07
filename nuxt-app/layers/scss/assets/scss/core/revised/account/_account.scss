@@ -3,6 +3,10 @@
 @layer revised.pages {
     @layer base {
 
+        .container-md:has(> .myAccount) {
+            all: unset;
+        }
+
         :is(.myAccountHeader)>*+* {
             @include flow();
         }

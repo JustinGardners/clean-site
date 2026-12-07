@@ -1,7 +1,5 @@
-import type { BasketItem } from '~/types';
-
 export default function useAddToBasket() {
-    const basket = useState<BasketItem[]>('basket');
+    const basket = useBasket();
 
     const addToBasket = (productId: number, quantity: number, price: number) => {
     console.log(`Adding product with ID of (${productId}) with quantity ${quantity} to basket`);

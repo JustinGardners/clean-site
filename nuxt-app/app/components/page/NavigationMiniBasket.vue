@@ -1,7 +1,5 @@
 <script setup lang="ts">
-import type { BasketItem } from '~/types';
-
-const basket = useState<BasketItem[]>('basket');
+const basket = useBasket();
 
 const basketTotal = computed(() => basket.value.reduce((total, item) => total + item.quantity, 0));
 const basketAmount = computed(() => basket.value.reduce((total, item) => total + item.quantity * (item.price || 0), 0));
