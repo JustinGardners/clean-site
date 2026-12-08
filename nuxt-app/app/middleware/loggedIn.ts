@@ -1,8 +1,6 @@
 export default defineNuxtRouteMiddleware((to) => {
   const loggedIn = useState<boolean>('loggedIn');
-  if (loggedIn.value) {
-    console.log('User is logged in within middleware.')
+  if (!loggedIn.value) {
+    return navigateTo('/account/logon');
   }
-  console.log('Heading to', to.path, 'but I think we should go somewhere else...')
-  return '/account'
 })

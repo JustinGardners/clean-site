@@ -15,7 +15,7 @@ const menuItems = [
         items: [
             { href: "/account/personaldetails", icon: "bx:package", label: "Personal Details" },
             { href: "#", icon: "bx:package", label: "Email Details" },
-            { href: "/account/addressbook/index", icon: "bx:package", label: "Addresses" },
+            { href: "/account/addressbook/", icon: "bx:package", label: "Addresses" },
             { href: "/account/changepassword", icon: "bx:package", label: "Change Password" }
         ]
     },
@@ -46,7 +46,7 @@ const route = useRoute();
             <h5>{{ menu.title }}</h5>
             <ul>
                 <li v-for="item in menu.items" :key="item.label">
-                    <a :href="item.href" :class="{'active': route.fullPath === item.href}">
+                    <a :href="item.href" :class="{'active': route.fullPath === item.href, 'tw:pointer-events-none': item.href === '#'}">
                         <Icon :name="item.icon" /><span>{{ item.label }}</span>
                     </a>
                 </li>

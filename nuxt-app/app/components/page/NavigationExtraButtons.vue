@@ -40,7 +40,7 @@ const accountNavOpen = ref(false);
                   >
                 </li>
                 <li id="navMenuLogoff" class="dropdown-item">
-                  <a href="https://books.telegraph.co.uk/Account/Logon"
+                  <a href="/Account/Logon"
                     >Sign In or Register</a
                   >
                 </li>

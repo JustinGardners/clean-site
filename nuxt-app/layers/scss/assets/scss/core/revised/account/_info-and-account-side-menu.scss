@@ -148,7 +148,7 @@
                 border-top: 0;
 
                 label[for="accountInfo"] {
-                    @include media-breakpoint-up(md) {
+                    @media (--md-n-above) {
                         display: none;
 
                         +input[type="checkbox"] {
@@ -163,7 +163,7 @@
                     }
                 }
 
-                @include media-breakpoint-up(md) {
+                @media (--md-n-above) {
                     padding-inline: 0;
                 }
             }

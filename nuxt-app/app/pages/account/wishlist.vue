@@ -1,9 +1,22 @@
-<script setup lang="js">
+<script setup lang="ts">
+import loggedIn from '~/middleware/loggedIn';
+import MyAccountWrap from '~/components/page/account/MyAccountWrap.vue';
+
 definePageMeta({
-  middleware: 'logged-in',
-})
+    layout: {
+        name: 'account',
+        props: {
+            sidebar: true
+        }
+    },
+    middleware: [loggedIn]
+});
 </script>
 
 <template>
-    <h1>Wishlist</h1>
+    <MyAccountWrap heading="Wishlist">
+        <template #mainDescription>
+            <p>You currently do not have any items in your wishlist.</p>
+        </template>
+    </MyAccountWrap>
 </template>

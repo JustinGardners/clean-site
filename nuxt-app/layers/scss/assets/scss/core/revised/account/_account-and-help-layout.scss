@@ -12,6 +12,16 @@
             // @include flex-layout-grid;
             gap: var(--flex-grid-gap);
             display: flex;
+            ul {
+                list-style-type: none;
+                padding-inline-start: 0;
+                width:100%;
+            }
+            li.header {
+                ul {
+                    display: flex;
+                }
+            }
         }        
 
         :is(#main-section:has(.leftNav + .myAccountWrap), .adminHelpPages, .myAccount) {

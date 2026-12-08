@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import loggedIn from './middleware/loggedIn';
 
 const logInState = useState<boolean>('loggedIn', () => false);
 const username = useState<string>('username', () => 'Justin');

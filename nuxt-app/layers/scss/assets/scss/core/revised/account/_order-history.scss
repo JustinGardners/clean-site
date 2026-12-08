@@ -1,0 +1,15 @@
+@layer revised.pages {
+    @layer base {
+        .header:has(+ .history) {
+            display: none;
+        }
+        .history {
+            .orderDetails {
+                display: flex;
+            }
+            // .prevOrderDetails {
+            //     display: block!important;
+            // }
+        }
+    }
+}
