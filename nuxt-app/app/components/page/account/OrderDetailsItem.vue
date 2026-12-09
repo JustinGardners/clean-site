@@ -55,23 +55,38 @@ const version = ref<'1' | '2'>('2');
 
 
     </div>
-    <article v-else class="item tw:bg-grey-11 tw:p-layout-gap tw:rounded-(--radius) tw:grid tw:grid-cols-[70px_1fr] tw:gap-layout-gap">
+    <article v-else
+        class="item tw:@container tw:bg-grey-11 tw:p-lg tw:rounded-(--radius) tw:grid tw:grid-cols-[70px_1fr_min-content] tw:gap-layout-gap">
         <!-- Version 2 layout goes here -->
-         <div class="item__image">
-             <a :href="props.itemLink" class="tw:w-full tw:*:w-full">
-                 <img :src="props.itemImageSrc" :alt="props.itemImageAlt">
-             </a>         
-         </div>
-         <div class="item__info">
-             <h6 class="heading--sm"><a :href="props.itemLink">{{ props.itemTitle }}</a></h6>
-             <ul class="tw:flex tw:gap-sm">
-                <li>Order {{ props.orderNumber }}</li>
+        <div class="item__image">
+            <a :href="props.itemLink" class="tw:w-full tw:*:w-full">
+                <img :src="props.itemImageSrc" :alt="props.itemImageAlt">
+            </a>
+        </div>
+        <div class="item__info tw:grid tw:justify-items-start tw:gap-3xs tw:text-[--base-heading-color]">
+            <div class="pill tw:inline-grid tw:grid-cols-[1em_1fr] tw:text-xs tw:items-center tw:gap-3xs tw:bg-primary-9 tw:text-bg-primary-9-contrast tw:px-xs tw:py-3xs tw:rounded-(--radius)">
+            <span class="iconify i-bx:package" aria-hidden="true"></span>
+            <span>Dispatched</span>
+            </div>
+            <h6 class="heading--sm"><a :href="props.itemLink">{{ props.itemTitle }}</a></h6>
+            <ul class="tw:text-sm tw:fluid tw:fluid-min-xs tw:flex-wrap tw:flex tw:gap-x-2xs tw:*:items-center tw:*:before-content-[''] tw:*:before:w-1 tw:*:gap-3xs tw:*:flex tw:*:before:block tw:*:before:h-1 tw:*:before:rounded-full tw:*:before:bg-[var(--base-primary)]">
+                <li class="tw:hidden! tw:@2xl:block!">Order {{ props.orderNumber }}</li>
                 <li>{{ props.itemQuantity }} item</li>
                 <li>{{ props.itemSubtotal }}</li>
-                <li>Dispatched on <NuxtTime :datetime="Date.now()" day="numeric" month="long" year="numeric" /></li>
-                <li><a href="#" >Track order</a></li>
-             </ul>
-             <!-- <p>{{ props.itemAuthor }}</p> -->
-         </div>
+                <li><span class="tw:hidden tw:@2xl:block">Dispatched on</span>
+                    <NuxtTime class="tw:contents" :datetime="Date.now()" day="numeric" month="short" year="numeric" />
+                </li>
+                <li><a href="#">Track order</a></li>
+            </ul>
+            <!-- <p>{{ props.itemAuthor }}</p> -->
+        </div>
+        <div class="tw:grid tw:place-content-center">
+            <!-- fluid-max-3xl not working -->
+        <Button type="ghost" modifier="circle" class="tw:bg-transparent" :classes="{
+            text: 'tw:text-3xl tw:fluid tw:fluid-max-2xl tw:fluid-min-xl'
+        }">
+            <Icon name="bx:chevron-right" />
+        </Button>
+        </div>
     </article>
 </template>

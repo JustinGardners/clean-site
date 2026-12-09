@@ -30,7 +30,7 @@
             li {
                 font-size: font-size("sm", true);
                 a {
-                    padding-block: var(--space-2xs);
+                    padding-block: var(--space-sm);
                     display: block;                    
                     color: theme-color("grey-5"); // should be root-fg-muted                    
                     border-bottom: 1px solid var(--field-border-color);
@@ -40,6 +40,7 @@
                         border-color: theme-color("primary");                        
                     }
                     @media (--mouse) {
+                        padding-block: var(--space-2xs);
                         &:hover {
                             color: var(--root-fg); // should be root-fg-muted
                             font-weight: font-weight("bold");

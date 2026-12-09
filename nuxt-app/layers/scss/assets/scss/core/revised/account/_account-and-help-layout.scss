@@ -24,10 +24,14 @@
             }
         }        
 
+        :where(.myAccountWrap) > * + * {
+            @include flow();
+        }
+
         :is(#main-section:has(.leftNav + .myAccountWrap), .adminHelpPages, .myAccount) {
             display: flex;
             padding-top: var(--space-xl);
-            --aside-width: clamp(200px, 20vw, 350px);
+            --aside-width: clamp(200px, 20vw, 306px);
             --gap: calc(var(--layout-gap) * 2);
             column-gap: var(--gap);
 

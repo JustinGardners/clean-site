@@ -14,12 +14,13 @@ const slots = useSlots();
     <div class="myAccountWrap">
         <div class="myAccountContents">
             <div class="myAccountHeader">
-                <h2 v-if="heading">{{heading}}</h2>
+                <Heading size="2xl" v-if="heading">{{ heading }}</Heading>
                 <div v-if="'mainDescription' in slots" class="mainDescription">
                     <slot name="mainDescription" />
                 </div>
             </div>
             <slot />
         </div>
+        <slot name="account-contents-end" />
     </div>
 </template>

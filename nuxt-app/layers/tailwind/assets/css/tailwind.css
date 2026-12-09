@@ -72,15 +72,23 @@
   row-rule-width: --value([length]);
 }
 
-/* @utility fluid {
-  --fluid-min: calc(var(--font-size-min) * pow(var(--font-ratio-min), var(--font-level, 0)));
-  --fluid-max: calc(var(--font-size-max) * pow(var(--font-ratio-max), var(--font-level, 0)));
-  --fluid-preferred: calc((var(--fluid-max) - var(--fluid-min)) / (var(--font-width-max) - var(--font-width-min)));
+@utility fluid {
+  --fluid-min: calc(var(--font-size-min, var(--site-default-font-size-min, var(--text-default-px, 16))) * pow(var(--font-ratio-min, var(--site-default-font-ratio-min, 1.2)), var(--font-level, 0)));
+  --fluid-max: calc(var(--font-size-max, var(--site-default-font-size-max, var(--text-default-px, 16))) * pow(var(--font-ratio-max, var(--site-default-font-ratio-max, 1.5)), var(--font-level, 0)));
+  --fluid-preferred: calc((var(--fluid-max) - var(--fluid-min)) / (var(--font-width-max, var(--root-max-wrapper-width, var(--site-default-font-width-max, 1440))) - var(--font-width-min, var(--site-default-font-width-min, 375))));
   --fluid-type: clamp((var(--fluid-min) / 16) * 1rem,
-      ((var(--fluid-min) / 16) * 1rem) - (((var(--fluid-preferred) * var(--font-width-min)) / 16) * 1rem) + (var(--fluid-preferred) * var(--variable-unit, 100vi)),
+      ((var(--fluid-min) / 16) * 1rem) - (((var(--fluid-preferred) * var(--font-width-min, var(--site-default-font-width-min, 375))) / 16) * 1rem) + (var(--fluid-preferred) * var(--variable-unit, 100vi)),
       (var(--fluid-max) / 16) * 1rem);
   font-size: var(--fluid-type);
-} */
+}
+
+@utility fluid-min-* {
+  --font-size-min: --value(--text-*-px, [length]);
+}
+
+@utility fluid-max-* {
+  --font-size-max: --value(--text-*-px, [length]);
+}
 
 @utility unit-* {
   --unit: --value([length]);
@@ -93,8 +101,7 @@
   }
 
   /* Unprefixed aliases for custom utilities when Tailwind prefix is enabled. */
-  /* TODO - Add fallback values for default sizes - create new variable unit class --variable-unit:min(100cqi, 100vi)  */
-  /* TODO - Create new utilities for font-size-min and font-size-max */
+  /* TODO - Create new variable unit class --variable-unit:min(100cqi, 100vi) */
   /* .fluid {
     --fluid-min: calc(var(--font-size-min) * pow(var(--font-ratio-min), var(--font-level, 0)));
     --fluid-max: calc(var(--font-size-max) * pow(var(--font-ratio-max), var(--font-level, 0)));

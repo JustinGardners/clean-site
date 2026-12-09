@@ -1,6 +1,8 @@
+@use "small-style/scss/base/mixins/rules/components/flow" as *;
+
 @layer revised.pages {
     @layer base {
-        .header:has(+ .history) {
+        .header:has(+ :is(.history, .item)) {
             display: none;
         }
         .history {
@@ -10,6 +12,16 @@
             // .prevOrderDetails {
             //     display: block!important;
             // }
+        }
+        ul:has(.item) {
+            > * {
+                + * {
+                    @include flow();
+                }
+            }
+            .item:first-of-type {
+                margin-top: var(--space-md);
+            }            
         }
     }
 }
