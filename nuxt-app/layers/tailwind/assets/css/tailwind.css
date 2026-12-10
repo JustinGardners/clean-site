@@ -145,7 +145,7 @@
   }
 }
 
-@theme {
+@theme {  
   --aspect-square: 1 / 1;
   --aspect-video: 16 / 9;
   --unit-px: 1px;
@@ -223,6 +223,7 @@
 }
 
 @theme inline {
+  --font-base: var(--font-family-base);
   --spacing-3xs: var(--space-3xs);
   --spacing-2xs: var(--space-2xs);
   --spacing-xs: var(--space-xs);

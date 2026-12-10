@@ -28,8 +28,12 @@
     height: 100%;
     display: grid;
     grid-template-rows: min-content 1fr;    
+    grid-template-columns: 1fr;
     &:has(.c-logged-in-top-menubar) {
         grid-template-rows: min-content min-content 1fr;    
+    }
+    #headerWrap {
+        grid-row: 2 / 2;
     }
 }
 :where(#main-section) {

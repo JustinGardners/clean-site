@@ -361,6 +361,8 @@ $icon-family: 'akar'!default;
 
 $site-bs-utilities: ()!default;
 
+$attr-check: unquote("x: attr(x type(*))");
+
 // @function site-font-size($size, $unit: rem, $include-unit: false) {
 //   $font-level: map.get($font-sizes, $size, "font-level");
 //   @if $font-level == null {

@@ -56,18 +56,33 @@ const props = defineProps<{
             </div>
         </div> -->
 
-    <CardsImageWithInfo
-        :link="`/Product/${hyphenateParam(item.product.raw.contributor)}/${hyphenateParam(item.product.raw.title)}`"
-        :title="item.product.raw.title"
-        :picture="{ src: item.product.raw.prodImages[0]?.medium || item.product.raw.imageLocation }"
-        :price="{ rrp: { value: item.product.raw.price.toString() } }" :classes="{
-            card: 'tw:grid-rows-subgrid tw:[--card-picture-aspect:2/3] tw:row-span-4 tw:flow--1',
-            pictureImage: 'tw:object-contain tw:object-bottom tw:drop-shadow-lg',
-            body: 'tw:contents',
-            content: 'tw:contents',
-            caption: 'tw:mt-sm',
-            price: 'heading-default fluid tw:text-primary',
-            title: 'tw:line-clamp-2'
-        }"
-        :config="{ mergeConfig: true, title: { size: 'sm' }, showAllSlots: false, ctaCover: false, fixedLayout: 'row' }" />
+    <div>
+        <CardsImageWithInfo
+            :link="`/Product/${hyphenateParam(item.product.raw.contributor)}/${hyphenateParam(item.product.raw.title)}`"
+            :title="item.product.raw.title"
+            :subtitle="'by ' + item.product.raw.contributor"
+            :picture="{ src: item.product.raw.prodImages[0]?.medium || item.product.raw.imageLocation }"
+            :price="{ rrp: { value: item.product.raw.price.toString() }, sale: { value: item.product.raw.netPrice?.toString() } }" 
+            :format="item.product.raw.format"
+            :ctas="{
+                'href': '#',
+                'label': 'Add to basket'
+            }"
+            :classes="{
+                card: 'tw:grid-rows-subgrid tw:[--card-picture-aspect:2/3] tw:row-span-4 tw:flow--1',
+                pictureImage: 'tw:object-contain tw:object-bottom tw:drop-shadow-lg',
+                body: 'tw:contents',
+                content: 'tw:contents',
+                caption: 'tw:mt-sm tw:text-center',
+                subtitle: 'tw:flow--xs tw:[--color:var(--root-fg)]',
+                contentSlot: 'tw:text-center tw:flex-col tw:flow--md',
+                price: 'tw:text-primary tw:flex tw:justify-center tw:gap-x-xs tw:[--color:var(--root-fg)] tw:items-center',
+                priceSale: 'heading-xl fluid tw:font-base',
+                priceRrp: 'heading-xs fluid',
+                title: 'tw:line-clamp-2 tw:[--site-xl-line-height:0] tw:min-h-[2lh]',
+                format: 'tw:fluid',
+                ctas: 'tw:flex tw:justify-center'
+            }"
+            :config="{ mergeConfig: true, title: { size: 'xl', fluid: true }, subtitle: { size: 'sm', fluid: true }, showAllSlots: false, ctaCover: false, fixedLayout: 'row', showConfig: false }" />
+    </div>
 </template>

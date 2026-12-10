@@ -9,9 +9,9 @@
 }
 
 .navBrowse {
-    padding-block: var(--space-sm);
-    padding-inline: var(--text-frame-x);
-    background: var(--tw-color-grey-11);
+    // padding-block: var(--space-sm);
+    // padding-inline: var(--text-frame-x);
+    // background: var(--tw-color-grey-11);
     font-size: calc(var(--base-sm-font-size) * 1rem);
 }
 
@@ -108,6 +108,14 @@
 
 .mobileFacetCloseButton {
     display: none;
+}
+
+@media (--md-n-above) {
+    #leftNav {
+        position: sticky;
+        top:0;
+        align-self: flex-start;
+    }
 }
 
 @media (--md-n-below) {

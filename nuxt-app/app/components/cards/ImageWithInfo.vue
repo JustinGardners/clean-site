@@ -36,9 +36,18 @@ const attrs = useAttrs()
                     return props.link ? h('a', { href: props.link, title: props.title, class: 'tw:w-full' }, pictureContent) : pictureContent                    
                 }" /> -->
 
-                <component :is="() => {
+                <!-- <component :is="() => {
                     const pictureContent = renderPicture()
                     return props.link && pictureContent ? h('a', { href: props.link, title: props.title, class: 'tw:w-full' }, pictureContent) : pictureContent
+                }" />                 -->
+                <component :is="() => {
+                    const pictureContent = renderPicture()
+                    return props.link && pictureContent ? h('a', { 
+                        href: props.link, 
+                        title: props.title, 
+                        class: 'tw:w-full',
+                        'data-src': props.picture?.src  // This attr is normally on the img element, so a slight change
+                    }, pictureContent) : pictureContent
                 }" />                
             </slot>
         </template>
@@ -67,10 +76,10 @@ const attrs = useAttrs()
             </slot>
             <slot name="price" :price="props.price">
                 <div :class="computedClasses.price" v-if="props.price">
-                    <p :class="computedClasses.priceRrp" v-if="props.price?.rrp">{{ props.price?.rrp?.label }} {{
+                    <p :class="computedClasses.priceSale" v-if="props.price?.sale">{{ props.price?.sale?.label }} £{{
+                        props.price?.sale?.value }}</p>                    
+                    <p :class="computedClasses.priceRrp" v-if="props.price?.rrp">{{ props.price?.rrp?.label }}<span>RRP</span> £{{
                         props.price?.rrp?.value }}</p>
-                    <p :class="computedClasses.priceSale" v-if="props.price?.sale">{{ props.price?.sale?.label }} {{
-                        props.price?.sale?.value }}</p>
                 </div>
             </slot>
             <slot name="availability"></slot>
