@@ -1,0 +1,4785 @@
+[
+    {
+        "title": "(What's the Story) Morning Glory?",
+        "price": 32.99,
+        "netPrice": 32.99,
+        "percentDiscount": 0,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "Second studio album by the British rock band. One of the biggest-selling albums in history, it includes the hit singles 'Wonderwall', 'Don't Look Back in Anger', 'Roll With It' and 'Some Might Say'.",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Vinyl / 12\" Album",
+        "productCode": "5051961073010",
+        "productId": 15320444,
+        "productTypeId": 7,
+        "productTypeDescription": "Vinyl",
+        "imageLocation": "//whs.dmmserver.com/media/356/50519610/5051961073010.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/50519610/5051961073010.jpg",
+                "medium": "//whs.dmmserver.com/media/356/50519610/5051961073010.jpg",
+                "large": "//whs.dmmserver.com/media/640/50519610/5051961073010.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "Second studio album by the British rock band. One of the biggest-selling albums in history, it includes the hit singles 'Wonderwall', 'Don't Look Back in Anger', 'Roll With It' and 'Some Might Say'.",
+        "urlTrailer": null,
+        "stockUnits": 712,
+        "isLimitedStock": false,
+        "starRating": 0,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Oasis",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2014-09-29T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "distributorName": "Big Brother",
+        "diskCount": 2,
+        "mainCategory": "Rock/Pop",
+        "subCategory": "Indie/Alternative",
+        "isCompilation": false,
+        "isExplicitLyrics": false,
+        "genreFacetQuery": "01126-31240",
+        "musicContributors": [
+            {
+                "role": "Artist",
+                "name": "Oasis"
+            },
+            {
+                "role": "Artist",
+                "name": "Oasis"
+            },
+            {
+                "role": "Producer",
+                "name": "Owen Morris"
+            },
+            {
+                "role": "Producer",
+                "name": "Noel Gallagher"
+            },
+            {
+                "role": "Producer",
+                "name": "Owen Morris"
+            },
+            {
+                "role": "Producer",
+                "name": "Noel Gallagher"
+            }
+        ],
+        "musicTrackLists": [
+            {
+                "trackId": 1,
+                "trackNumber": 1,
+                "discNumber": 1,
+                "title": "Hello",
+                "displayName": "Oasis",
+                "runningTime": "3.22"
+            },
+            {
+                "trackId": 2,
+                "trackNumber": 1,
+                "discNumber": 1,
+                "title": "Hello",
+                "displayName": "Oasis",
+                "runningTime": "3.22"
+            },
+            {
+                "trackId": 3,
+                "trackNumber": 2,
+                "discNumber": 1,
+                "title": "Roll With It",
+                "displayName": "Oasis",
+                "runningTime": "3.59"
+            },
+            {
+                "trackId": 4,
+                "trackNumber": 2,
+                "discNumber": 1,
+                "title": "Roll With It",
+                "displayName": "Oasis",
+                "runningTime": "3.59"
+            },
+            {
+                "trackId": 5,
+                "trackNumber": 3,
+                "discNumber": 1,
+                "title": "Wonderwall",
+                "displayName": "Oasis",
+                "runningTime": "4.18"
+            },
+            {
+                "trackId": 6,
+                "trackNumber": 3,
+                "discNumber": 1,
+                "title": "Wonderwall",
+                "displayName": "Oasis",
+                "runningTime": "4.18"
+            },
+            {
+                "trackId": 7,
+                "trackNumber": 4,
+                "discNumber": 1,
+                "title": "Don't Look Back in Anger",
+                "displayName": "Oasis",
+                "runningTime": "4.47"
+            },
+            {
+                "trackId": 8,
+                "trackNumber": 4,
+                "discNumber": 1,
+                "title": "Don't Look Back in Anger",
+                "displayName": "Oasis",
+                "runningTime": "4.47"
+            },
+            {
+                "trackId": 9,
+                "trackNumber": 5,
+                "discNumber": 1,
+                "title": "Hey Now!",
+                "displayName": "Oasis",
+                "runningTime": "5.41"
+            },
+            {
+                "trackId": 10,
+                "trackNumber": 5,
+                "discNumber": 1,
+                "title": "Hey Now!",
+                "displayName": "Oasis",
+                "runningTime": "5.41"
+            },
+            {
+                "trackId": 11,
+                "trackNumber": 6,
+                "discNumber": 1,
+                "title": "Untitled",
+                "displayName": "Oasis",
+                "runningTime": "0.44"
+            },
+            {
+                "trackId": 12,
+                "trackNumber": 6,
+                "discNumber": 1,
+                "title": "Untitled",
+                "displayName": "Oasis",
+                "runningTime": "0.44"
+            },
+            {
+                "trackId": 13,
+                "trackNumber": 7,
+                "discNumber": 1,
+                "title": "Some Might Say",
+                "displayName": "Oasis",
+                "runningTime": "5.29"
+            },
+            {
+                "trackId": 14,
+                "trackNumber": 7,
+                "discNumber": 1,
+                "title": "Bonehead's Bank Holiday",
+                "displayName": "Oasis",
+                "runningTime": "4.03"
+            },
+            {
+                "trackId": 15,
+                "trackNumber": 8,
+                "discNumber": 1,
+                "title": "Cast No Shadow",
+                "displayName": "Oasis",
+                "runningTime": "4.51"
+            },
+            {
+                "trackId": 16,
+                "trackNumber": 9,
+                "discNumber": 1,
+                "title": "She's Electric",
+                "displayName": "Oasis",
+                "runningTime": "3.40"
+            },
+            {
+                "trackId": 17,
+                "trackNumber": 10,
+                "discNumber": 1,
+                "title": "Morning Glory",
+                "displayName": "Oasis",
+                "runningTime": "5.03"
+            },
+            {
+                "trackId": 18,
+                "trackNumber": 11,
+                "discNumber": 1,
+                "title": "Untitled",
+                "displayName": "Oasis",
+                "runningTime": "0.40"
+            },
+            {
+                "trackId": 19,
+                "trackNumber": 12,
+                "discNumber": 1,
+                "title": "Champagne Supernova",
+                "displayName": "Oasis",
+                "runningTime": "7.30"
+            },
+            {
+                "trackId": 20,
+                "trackNumber": 1,
+                "discNumber": 2,
+                "title": "Some Might Say",
+                "displayName": "Oasis",
+                "runningTime": "5.29"
+            },
+            {
+                "trackId": 21,
+                "trackNumber": 2,
+                "discNumber": 2,
+                "title": "Cast No Shadow",
+                "displayName": "Oasis",
+                "runningTime": "4.51"
+            },
+            {
+                "trackId": 22,
+                "trackNumber": 3,
+                "discNumber": 2,
+                "title": "She's Electric",
+                "displayName": "Oasis",
+                "runningTime": "3.40"
+            },
+            {
+                "trackId": 23,
+                "trackNumber": 4,
+                "discNumber": 2,
+                "title": "Morning Glory",
+                "displayName": "Oasis",
+                "runningTime": "5.03"
+            },
+            {
+                "trackId": 24,
+                "trackNumber": 5,
+                "discNumber": 2,
+                "title": "Untitled",
+                "displayName": "Oasis",
+                "runningTime": "0.40"
+            },
+            {
+                "trackId": 25,
+                "trackNumber": 6,
+                "discNumber": 2,
+                "title": "Champagne Supernova",
+                "displayName": "Oasis",
+                "runningTime": "7.30"
+            }
+        ],
+        "breadcrumbDetails": [
+            {
+                "facetId": 126,
+                "description": "Vinyl",
+                "facetQuery": "01126",
+                "menuLevel": 0,
+                "url": "/Search?fq=01126"
+            },
+            {
+                "facetId": 240,
+                "description": "Rock/Pop",
+                "facetQuery": "01126-31240",
+                "menuLevel": 1,
+                "url": "/Search?fq=01126-31240"
+            }
+        ],
+        "runningTime": "",
+        "synopsis": null,
+        "artists": [
+            {
+                "role": "Artist",
+                "name": "Oasis"
+            },
+            {
+                "role": "Artist",
+                "name": "Oasis"
+            }
+        ],
+        "otherContributors": [
+            {
+                "role": "Producer",
+                "name": "Owen Morris"
+            },
+            {
+                "role": "Producer",
+                "name": "Noel Gallagher"
+            },
+            {
+                "role": "Producer",
+                "name": "Owen Morris"
+            },
+            {
+                "role": "Producer",
+                "name": "Noel Gallagher"
+            }
+        ]
+    },
+    {
+        "title": "Dopamine Chamber",
+        "price": 24.99,
+        "netPrice": 24.99,
+        "percentDiscount": 0,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "Fontaines D.C. announce their fifth studio album, 'Dopamine Chamber', released on 16th October 2026 via XL Recordings. Produced by James Ford, it is the follow-up to 2024's UK platinum-certified 'Romance' - and the sound of a band moving decisively away from the guitar language of their early records into something colder, stranger and more synthetic. 'Dopamine Chamber' arrives like a constellation behind undulating sighs of smog: potent balladry, anthemic melodies glinting through the murk. In a world tipping towards collapse, it asks how pleasure mutates amid peril - and what our pursuit of it reveals about us. Across the album, Fontaines D.C. - Grian Chatten, Carlos O'Connell, Conor Curley, Conor Deegan and Tom Coll - move between gratification and dread until the two meld together, reflecting the overwhelm of artificial intelligence, environmental collapse and political violence all riding the same algorithms as memes, jokes and celebrity culture. 'The album itself is a dopamine chamber', says Chatten. 'You step inside and we test these different mind- or mood-altering pieces of music on you'.",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Vinyl / 12\" Album",
+        "productCode": "0191404167311",
+        "productId": 16213762,
+        "productTypeId": 7,
+        "productTypeDescription": "Vinyl",
+        "imageLocation": "//whs.dmmserver.com/media/356/01914041/0191404167311.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/01914041/0191404167311.jpg",
+                "medium": "//whs.dmmserver.com/media/356/01914041/0191404167311.jpg",
+                "large": "//whs.dmmserver.com/media/640/01914041/0191404167311.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "Fontaines D.C. announce their fifth studio album, 'Dopamine Chamber', released on 16th October 2026 via XL Recordings. Produced by James Ford, it is the follow-up to 2024's UK platinum-certified ...",
+        "urlTrailer": null,
+        "stockUnits": 309,
+        "isLimitedStock": false,
+        "starRating": 0,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Fontaines D.C.",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2026-10-16T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "distributorName": "XL Recordings",
+        "diskCount": 1,
+        "mainCategory": "Rock/Pop",
+        "subCategory": "Post-Punk",
+        "isCompilation": false,
+        "isExplicitLyrics": false,
+        "genreFacetQuery": "01126-31240",
+        "musicContributors": [
+            {
+                "role": "Artist",
+                "name": "Fontaines D.C."
+            }
+        ],
+        "musicTrackLists": [
+            {
+                "trackId": 1,
+                "trackNumber": 1,
+                "discNumber": 1,
+                "title": "Six Shot Morning",
+                "displayName": "Fontaines D.C.",
+                "runningTime": "4.56"
+            },
+            {
+                "trackId": 2,
+                "trackNumber": 2,
+                "discNumber": 1,
+                "title": "Marianne",
+                "displayName": "Fontaines D.C.",
+                "runningTime": "3.45"
+            },
+            {
+                "trackId": 3,
+                "trackNumber": 3,
+                "discNumber": 1,
+                "title": "Mimesis",
+                "displayName": "Fontaines D.C.",
+                "runningTime": "3.51"
+            },
+            {
+                "trackId": 4,
+                "trackNumber": 4,
+                "discNumber": 1,
+                "title": "Happy for You",
+                "displayName": "Fontaines D.C.",
+                "runningTime": "3.48"
+            },
+            {
+                "trackId": 5,
+                "trackNumber": 5,
+                "discNumber": 1,
+                "title": "Demolition",
+                "displayName": "Fontaines D.C.",
+                "runningTime": "3.19"
+            },
+            {
+                "trackId": 6,
+                "trackNumber": 6,
+                "discNumber": 1,
+                "title": "Tongue",
+                "displayName": "Fontaines D.C.",
+                "runningTime": "3.13"
+            },
+            {
+                "trackId": 7,
+                "trackNumber": 7,
+                "discNumber": 1,
+                "title": "One Man",
+                "displayName": "Fontaines D.C.",
+                "runningTime": "4.58"
+            },
+            {
+                "trackId": 8,
+                "trackNumber": 8,
+                "discNumber": 1,
+                "title": "Where Is Gone? (With ROSALIA)",
+                "displayName": "Fontaines D.C.",
+                "runningTime": "5.16"
+            },
+            {
+                "trackId": 9,
+                "trackNumber": 9,
+                "discNumber": 1,
+                "title": "You Miss Me",
+                "displayName": "Fontaines D.C.",
+                "runningTime": "3.35"
+            },
+            {
+                "trackId": 10,
+                "trackNumber": 10,
+                "discNumber": 1,
+                "title": "Japan",
+                "displayName": "Fontaines D.C.",
+                "runningTime": "3.15"
+            },
+            {
+                "trackId": 11,
+                "trackNumber": 11,
+                "discNumber": 1,
+                "title": "Intimate",
+                "displayName": "Fontaines D.C.",
+                "runningTime": "3.57"
+            }
+        ],
+        "breadcrumbDetails": [
+            {
+                "facetId": 126,
+                "description": "Vinyl",
+                "facetQuery": "01126",
+                "menuLevel": 0,
+                "url": "/Search?fq=01126"
+            },
+            {
+                "facetId": 240,
+                "description": "Rock/Pop",
+                "facetQuery": "01126-31240",
+                "menuLevel": 1,
+                "url": "/Search?fq=01126-31240"
+            }
+        ],
+        "runningTime": "43.59",
+        "synopsis": null,
+        "artists": [
+            {
+                "role": "Artist",
+                "name": "Fontaines D.C."
+            }
+        ],
+        "otherContributors": []
+    },
+    {
+        "title": "Perfecth",
+        "price": 25.99,
+        "netPrice": 25.99,
+        "percentDiscount": 0,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "Queens of the Stone Age have always remained enduringly, singularly magnetic. It isn't just their sound. It's their spirit. They are provocative in the most essential sense: unafraid to explore the dark, the sexual, the surreal, the absurd. It's art that snarls and seduces in equal measure, and never more so than on the band's ninth album, 'Perfecth', due Oct. 30th from Matador Records. Birthed from sessions tracked everywhere from New Orleans to Los Angeles, the music is fearless and boundless, moody and menacing, gentle and strange. Here, Queens have moved a career's worth of jagged pieces into alignment. 'Every song sounds like it's from a different world', says Homme. 'And that's on purpose, because it's trying to stitch together all these emotions revolving around love, lust, foolishness, and the sort of wisdom that comes as a gift from all that'.",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Vinyl / 12\" Album",
+        "productCode": "0191401225311",
+        "productId": 16189064,
+        "productTypeId": 7,
+        "productTypeDescription": "Vinyl",
+        "imageLocation": "//whs.dmmserver.com/media/356/01914012/0191401225311.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/01914012/0191401225311.jpg",
+                "medium": "//whs.dmmserver.com/media/356/01914012/0191401225311.jpg",
+                "large": "//whs.dmmserver.com/media/640/01914012/0191401225311.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "Queens of the Stone Age have always remained enduringly, singularly magnetic. It isn't just their sound. It's their spirit. They are provocative in the most essential sense: unafraid to explore ...",
+        "urlTrailer": null,
+        "stockUnits": 11,
+        "isLimitedStock": false,
+        "starRating": 0,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Queens of the Stone Age",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2026-10-30T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "distributorName": "Matador",
+        "diskCount": 1,
+        "mainCategory": "Rock/Pop",
+        "subCategory": "Rock",
+        "isCompilation": false,
+        "isExplicitLyrics": false,
+        "genreFacetQuery": "01126-31240",
+        "musicContributors": [
+            {
+                "role": "Artist",
+                "name": "Queens of the Stone Age"
+            }
+        ],
+        "musicTrackLists": [
+            {
+                "trackId": 1,
+                "trackNumber": 1,
+                "discNumber": 1,
+                "title": "It's Only Love",
+                "displayName": "Queens of the Stone Age",
+                "runningTime": ""
+            },
+            {
+                "trackId": 2,
+                "trackNumber": 2,
+                "discNumber": 1,
+                "title": "Insignificant Other",
+                "displayName": "Queens of the Stone Age",
+                "runningTime": ""
+            },
+            {
+                "trackId": 3,
+                "trackNumber": 3,
+                "discNumber": 1,
+                "title": "Where the Goth Girls At?",
+                "displayName": "Queens of the Stone Age",
+                "runningTime": ""
+            },
+            {
+                "trackId": 4,
+                "trackNumber": 4,
+                "discNumber": 1,
+                "title": "Mono",
+                "displayName": "Queens of the Stone Age",
+                "runningTime": ""
+            },
+            {
+                "trackId": 5,
+                "trackNumber": 5,
+                "discNumber": 1,
+                "title": "From the Cliff",
+                "displayName": "Queens of the Stone Age",
+                "runningTime": ""
+            },
+            {
+                "trackId": 6,
+                "trackNumber": 6,
+                "discNumber": 1,
+                "title": "Sunday",
+                "displayName": "Queens of the Stone Age",
+                "runningTime": ""
+            },
+            {
+                "trackId": 7,
+                "trackNumber": 7,
+                "discNumber": 1,
+                "title": "Easy Street",
+                "displayName": "Queens of the Stone Age",
+                "runningTime": ""
+            },
+            {
+                "trackId": 8,
+                "trackNumber": 8,
+                "discNumber": 1,
+                "title": "Phantom Limb",
+                "displayName": "Queens of the Stone Age",
+                "runningTime": ""
+            },
+            {
+                "trackId": 9,
+                "trackNumber": 9,
+                "discNumber": 1,
+                "title": "Run Away from the Mob",
+                "displayName": "Queens of the Stone Age",
+                "runningTime": ""
+            }
+        ],
+        "breadcrumbDetails": [
+            {
+                "facetId": 126,
+                "description": "Vinyl",
+                "facetQuery": "01126",
+                "menuLevel": 0,
+                "url": "/Search?fq=01126"
+            },
+            {
+                "facetId": 240,
+                "description": "Rock/Pop",
+                "facetQuery": "01126-31240",
+                "menuLevel": 1,
+                "url": "/Search?fq=01126-31240"
+            }
+        ],
+        "runningTime": "",
+        "synopsis": null,
+        "artists": [
+            {
+                "role": "Artist",
+                "name": "Queens of the Stone Age"
+            }
+        ],
+        "otherContributors": []
+    },
+    {
+        "title": "Requiem for a Village",
+        "price": 32.99,
+        "netPrice": 32.99,
+        "percentDiscount": 0,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "A haunting, cinematic journey into a village that exists beyond time and place, 'Requiem for a Village' is Steven Wilson's most intimate and imaginative work yet. Blending dark folk, rock and electronica, the album unfolds as a continuous 54-minute 'film for the ears', populated by strange archetypes and eerie folklore. The album is narrated by David Tennant and written with Andy Partridge (XTC).",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Vinyl / 12\" Album",
+        "productCode": "0823375135968",
+        "productId": 16197052,
+        "productTypeId": 7,
+        "productTypeDescription": "Vinyl",
+        "imageLocation": "//whs.dmmserver.com/media/356/08233751/0823375135968.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/08233751/0823375135968.jpg",
+                "medium": "//whs.dmmserver.com/media/356/08233751/0823375135968.jpg",
+                "large": "//whs.dmmserver.com/media/640/08233751/0823375135968.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "A haunting, cinematic journey into a village that exists beyond time and place, 'Requiem for a Village' is Steven Wilson's most intimate and imaginative work yet. Blending dark folk, rock and ...",
+        "urlTrailer": null,
+        "stockUnits": 4,
+        "isLimitedStock": false,
+        "starRating": 0,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Steven Wilson",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2026-11-13T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "distributorName": "Fiction",
+        "diskCount": 2,
+        "mainCategory": "Rock/Pop",
+        "subCategory": "Electronic",
+        "isCompilation": false,
+        "isExplicitLyrics": false,
+        "genreFacetQuery": "01126-31240",
+        "musicContributors": [
+            {
+                "role": "Artist",
+                "name": "Steven Wilson"
+            }
+        ],
+        "musicTrackLists": [
+            {
+                "trackId": 1,
+                "trackNumber": 1,
+                "discNumber": 1,
+                "title": "Swirl in a Lark's Eye",
+                "displayName": "Steven Wilson",
+                "runningTime": ""
+            },
+            {
+                "trackId": 2,
+                "trackNumber": 2,
+                "discNumber": 1,
+                "title": "Requiem for a Village",
+                "displayName": "Steven Wilson",
+                "runningTime": ""
+            },
+            {
+                "trackId": 3,
+                "trackNumber": 3,
+                "discNumber": 1,
+                "title": "The Same River Twice",
+                "displayName": "Steven Wilson",
+                "runningTime": ""
+            },
+            {
+                "trackId": 4,
+                "trackNumber": 4,
+                "discNumber": 1,
+                "title": "Now Departing",
+                "displayName": "Steven Wilson",
+                "runningTime": ""
+            },
+            {
+                "trackId": 5,
+                "trackNumber": 5,
+                "discNumber": 1,
+                "title": "Hireath",
+                "displayName": "Steven Wilson",
+                "runningTime": ""
+            },
+            {
+                "trackId": 6,
+                "trackNumber": 6,
+                "discNumber": 1,
+                "title": "On Chapel Slope",
+                "displayName": "Steven Wilson",
+                "runningTime": ""
+            },
+            {
+                "trackId": 7,
+                "trackNumber": 1,
+                "discNumber": 2,
+                "title": "Murmuration",
+                "displayName": "Steven Wilson",
+                "runningTime": ""
+            },
+            {
+                "trackId": 8,
+                "trackNumber": 2,
+                "discNumber": 2,
+                "title": "Cursus Fingerprint",
+                "displayName": "Steven Wilson",
+                "runningTime": ""
+            },
+            {
+                "trackId": 9,
+                "trackNumber": 3,
+                "discNumber": 2,
+                "title": "A Basket of Bees",
+                "displayName": "Steven Wilson",
+                "runningTime": ""
+            },
+            {
+                "trackId": 10,
+                "trackNumber": 4,
+                "discNumber": 2,
+                "title": "Great Green Map",
+                "displayName": "Steven Wilson",
+                "runningTime": ""
+            },
+            {
+                "trackId": 11,
+                "trackNumber": 5,
+                "discNumber": 2,
+                "title": "Wheel",
+                "displayName": "Steven Wilson",
+                "runningTime": ""
+            },
+            {
+                "trackId": 12,
+                "trackNumber": 6,
+                "discNumber": 2,
+                "title": "The Old God Is Buried",
+                "displayName": "Steven Wilson",
+                "runningTime": ""
+            }
+        ],
+        "breadcrumbDetails": [
+            {
+                "facetId": 126,
+                "description": "Vinyl",
+                "facetQuery": "01126",
+                "menuLevel": 0,
+                "url": "/Search?fq=01126"
+            },
+            {
+                "facetId": 240,
+                "description": "Rock/Pop",
+                "facetQuery": "01126-31240",
+                "menuLevel": 1,
+                "url": "/Search?fq=01126-31240"
+            }
+        ],
+        "runningTime": "",
+        "synopsis": null,
+        "artists": [
+            {
+                "role": "Artist",
+                "name": "Steven Wilson"
+            }
+        ],
+        "otherContributors": []
+    },
+    {
+        "title": "Dream Fatigue",
+        "price": 23.99,
+        "netPrice": 23.99,
+        "percentDiscount": 0,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "Over the past decade, Rex Orange County has discreetly become one of the most emotionally resonant artists of his generation, transforming vulnerable, diary-like lyricism into global anthems while amassing over 9 billion of streams and topping albums charts worldwide. In 2026, Rex Orange County returns with his most self-assured album yet, 'Dream Fatigue'. Moving beyond his DIY roots, the 12-track album features collaborations with Daniel Caesar, Mustafa, and Turnstile's Brendan Yates. Driven by gentle melodies and curious hooks, 'Dream Fatigue' occupies the liminal space between soul, pop, and classic singer songwriter storytelling.",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Vinyl / 12\" Album",
+        "productCode": "5056167184607",
+        "productId": 16204697,
+        "productTypeId": 7,
+        "productTypeDescription": "Vinyl",
+        "imageLocation": "//whs.dmmserver.com/media/356/50561671/5056167184607.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/50561671/5056167184607.jpg",
+                "medium": "//whs.dmmserver.com/media/356/50561671/5056167184607.jpg",
+                "large": "//whs.dmmserver.com/media/640/50561671/5056167184607.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "Over the past decade, Rex Orange County has discreetly become one of the most emotionally resonant artists of his generation, transforming vulnerable, diary-like lyricism into global anthems ...",
+        "urlTrailer": null,
+        "stockUnits": 5,
+        "isLimitedStock": false,
+        "starRating": 0,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Rex Orange County",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2026-11-06T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "distributorName": "Big Pluto Limited",
+        "diskCount": 1,
+        "mainCategory": "Rock/Pop",
+        "subCategory": "Indie Pop",
+        "isCompilation": false,
+        "isExplicitLyrics": false,
+        "genreFacetQuery": "01126-31240",
+        "musicContributors": [
+            {
+                "role": "Artist",
+                "name": "Rex Orange County"
+            }
+        ],
+        "musicTrackLists": [
+            {
+                "trackId": 1,
+                "trackNumber": 1,
+                "discNumber": 1,
+                "title": "Penelope",
+                "displayName": "Rex Orange County",
+                "runningTime": ""
+            },
+            {
+                "trackId": 2,
+                "trackNumber": 2,
+                "discNumber": 1,
+                "title": "Elvis (Feat. Brendan Yates)",
+                "displayName": "Rex Orange County",
+                "runningTime": ""
+            },
+            {
+                "trackId": 3,
+                "trackNumber": 3,
+                "discNumber": 1,
+                "title": "Handsome",
+                "displayName": "Rex Orange County",
+                "runningTime": ""
+            },
+            {
+                "trackId": 4,
+                "trackNumber": 4,
+                "discNumber": 1,
+                "title": "Grandma Song",
+                "displayName": "Rex Orange County",
+                "runningTime": ""
+            },
+            {
+                "trackId": 5,
+                "trackNumber": 5,
+                "discNumber": 1,
+                "title": "Hannah Montana",
+                "displayName": "Rex Orange County",
+                "runningTime": ""
+            },
+            {
+                "trackId": 6,
+                "trackNumber": 6,
+                "discNumber": 1,
+                "title": "Iron Man",
+                "displayName": "Rex Orange County",
+                "runningTime": ""
+            },
+            {
+                "trackId": 7,
+                "trackNumber": 7,
+                "discNumber": 1,
+                "title": "The Colosseum (Feat. Mustafa)",
+                "displayName": "Rex Orange County",
+                "runningTime": ""
+            },
+            {
+                "trackId": 8,
+                "trackNumber": 8,
+                "discNumber": 1,
+                "title": "Boyfriend",
+                "displayName": "Rex Orange County",
+                "runningTime": ""
+            },
+            {
+                "trackId": 9,
+                "trackNumber": 9,
+                "discNumber": 1,
+                "title": "Empty Stage",
+                "displayName": "Rex Orange County",
+                "runningTime": ""
+            },
+            {
+                "trackId": 10,
+                "trackNumber": 10,
+                "discNumber": 1,
+                "title": "Indecision (Feat. Daniel Caesar)",
+                "displayName": "Rex Orange County",
+                "runningTime": ""
+            },
+            {
+                "trackId": 11,
+                "trackNumber": 11,
+                "discNumber": 1,
+                "title": "Roleplay",
+                "displayName": "Rex Orange County",
+                "runningTime": ""
+            },
+            {
+                "trackId": 12,
+                "trackNumber": 12,
+                "discNumber": 1,
+                "title": "Dream Fatigue",
+                "displayName": "Rex Orange County",
+                "runningTime": ""
+            }
+        ],
+        "breadcrumbDetails": [
+            {
+                "facetId": 126,
+                "description": "Vinyl",
+                "facetQuery": "01126",
+                "menuLevel": 0,
+                "url": "/Search?fq=01126"
+            },
+            {
+                "facetId": 240,
+                "description": "Rock/Pop",
+                "facetQuery": "01126-31240",
+                "menuLevel": 1,
+                "url": "/Search?fq=01126-31240"
+            }
+        ],
+        "runningTime": "",
+        "synopsis": null,
+        "artists": [
+            {
+                "role": "Artist",
+                "name": "Rex Orange County"
+            }
+        ],
+        "otherContributors": []
+    },
+    {
+        "title": "Lost Weekend",
+        "price": 36.99,
+        "netPrice": 36.99,
+        "percentDiscount": 0,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "Phoebe Bridgers is a singer-songwriter from Pasadena, CA. Beloved in equal measure for her deceptively subtle voice and her meticulous, incisive lyrics, her solo records 'Stranger in the Alps' (2017) and 'Punisher' (2020) have been accompanied by a number of collaborations, including the supergroup boygenius, with whom Bridgers won three Grammys for 2023's 'the record'. Her songs are hallmarked by a kind of intimacy that's hard-found in contemporary music, and scale between the macro and the micro with an ease that's matched only by her towering, prodigious way with words. 'Lost Weekend' is her third studio album and features the single 'Lost Boys'.",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Vinyl / 12\" Album",
+        "productCode": "0656605170015",
+        "productId": 16140900,
+        "productTypeId": 7,
+        "productTypeDescription": "Vinyl",
+        "imageLocation": "//whs.dmmserver.com/media/356/06566051/0656605170015.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/06566051/0656605170015.jpg",
+                "medium": "//whs.dmmserver.com/media/356/06566051/0656605170015.jpg",
+                "large": "//whs.dmmserver.com/media/640/06566051/0656605170015.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "Phoebe Bridgers is a singer-songwriter from Pasadena, CA. Beloved in equal measure for her deceptively subtle voice and her meticulous, incisive lyrics, her solo records 'Stranger in the Alps' ...",
+        "urlTrailer": null,
+        "stockUnits": 27,
+        "isLimitedStock": false,
+        "starRating": 0,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Phoebe Bridgers",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2026-08-14T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "distributorName": "Dead Oceans",
+        "diskCount": 2,
+        "mainCategory": "Rock/Pop",
+        "subCategory": "Singer/Songwriter",
+        "isCompilation": false,
+        "isExplicitLyrics": false,
+        "genreFacetQuery": "01126-31240",
+        "musicContributors": [
+            {
+                "role": "Artist",
+                "name": "Phoebe Bridgers"
+            }
+        ],
+        "musicTrackLists": [
+            {
+                "trackId": 1,
+                "trackNumber": 1,
+                "discNumber": 1,
+                "title": "The Outside",
+                "displayName": "Phoebe Bridgers",
+                "runningTime": ""
+            },
+            {
+                "trackId": 2,
+                "trackNumber": 2,
+                "discNumber": 1,
+                "title": "Lost Boys",
+                "displayName": "Phoebe Bridgers",
+                "runningTime": ""
+            },
+            {
+                "trackId": 3,
+                "trackNumber": 3,
+                "discNumber": 1,
+                "title": "Kill Me",
+                "displayName": "Phoebe Bridgers",
+                "runningTime": ""
+            },
+            {
+                "trackId": 4,
+                "trackNumber": 4,
+                "discNumber": 1,
+                "title": "The Governor's Waltz",
+                "displayName": "Phoebe Bridgers",
+                "runningTime": ""
+            },
+            {
+                "trackId": 5,
+                "trackNumber": 5,
+                "discNumber": 1,
+                "title": "Bobby",
+                "displayName": "Phoebe Bridgers",
+                "runningTime": ""
+            },
+            {
+                "trackId": 6,
+                "trackNumber": 6,
+                "discNumber": 1,
+                "title": "Lost Weekend",
+                "displayName": "Phoebe Bridgers",
+                "runningTime": ""
+            },
+            {
+                "trackId": 7,
+                "trackNumber": 7,
+                "discNumber": 1,
+                "title": "Haunted",
+                "displayName": "Phoebe Bridgers",
+                "runningTime": ""
+            },
+            {
+                "trackId": 8,
+                "trackNumber": 8,
+                "discNumber": 1,
+                "title": "Panorama",
+                "displayName": "Phoebe Bridgers",
+                "runningTime": ""
+            },
+            {
+                "trackId": 9,
+                "trackNumber": 9,
+                "discNumber": 1,
+                "title": "Still Standing",
+                "displayName": "Phoebe Bridgers",
+                "runningTime": ""
+            },
+            {
+                "trackId": 10,
+                "trackNumber": 10,
+                "discNumber": 1,
+                "title": "Liberty Tree",
+                "displayName": "Phoebe Bridgers",
+                "runningTime": ""
+            },
+            {
+                "trackId": 11,
+                "trackNumber": 11,
+                "discNumber": 1,
+                "title": "Never Going Back!",
+                "displayName": "Phoebe Bridgers",
+                "runningTime": ""
+            },
+            {
+                "trackId": 12,
+                "trackNumber": 12,
+                "discNumber": 1,
+                "title": "Other Plans",
+                "displayName": "Phoebe Bridgers",
+                "runningTime": ""
+            },
+            {
+                "trackId": 13,
+                "trackNumber": 13,
+                "discNumber": 1,
+                "title": "Lost Parade",
+                "displayName": "Phoebe Bridgers",
+                "runningTime": ""
+            },
+            {
+                "trackId": 14,
+                "trackNumber": 14,
+                "discNumber": 1,
+                "title": "I Can't Wait",
+                "displayName": "Phoebe Bridgers",
+                "runningTime": ""
+            },
+            {
+                "trackId": 15,
+                "trackNumber": 15,
+                "discNumber": 1,
+                "title": "As Above",
+                "displayName": "Phoebe Bridgers",
+                "runningTime": ""
+            },
+            {
+                "trackId": 16,
+                "trackNumber": 16,
+                "discNumber": 1,
+                "title": "Lost Weekend (Reprise)",
+                "displayName": "Phoebe Bridgers",
+                "runningTime": ""
+            }
+        ],
+        "breadcrumbDetails": [
+            {
+                "facetId": 126,
+                "description": "Vinyl",
+                "facetQuery": "01126",
+                "menuLevel": 0,
+                "url": "/Search?fq=01126"
+            },
+            {
+                "facetId": 240,
+                "description": "Rock/Pop",
+                "facetQuery": "01126-31240",
+                "menuLevel": 1,
+                "url": "/Search?fq=01126-31240"
+            }
+        ],
+        "runningTime": "",
+        "synopsis": null,
+        "artists": [
+            {
+                "role": "Artist",
+                "name": "Phoebe Bridgers"
+            }
+        ],
+        "otherContributors": []
+    },
+    {
+        "title": "Daughter from Hell",
+        "price": 28.99,
+        "netPrice": 28.99,
+        "percentDiscount": 0,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "Gracie Abrams' highly anticipated third studio album, released July 2026.",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Vinyl / 12\" Album",
+        "productCode": "0199957873208",
+        "productId": 16074970,
+        "productTypeId": 7,
+        "productTypeDescription": "Vinyl",
+        "imageLocation": "//whs.dmmserver.com/media/356/01999578/0199957873208.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/01999578/0199957873208.jpg",
+                "medium": "//whs.dmmserver.com/media/356/01999578/0199957873208.jpg",
+                "large": "//whs.dmmserver.com/media/640/01999578/0199957873208.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "Gracie Abrams' highly anticipated third studio album, released July 2026.",
+        "urlTrailer": null,
+        "stockUnits": 48,
+        "isLimitedStock": false,
+        "starRating": 0,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Gracie Abrams",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2026-07-17T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "distributorName": "Interscope",
+        "diskCount": 2,
+        "mainCategory": "Rock/Pop",
+        "subCategory": "Singer/Songwriter",
+        "isCompilation": false,
+        "isExplicitLyrics": false,
+        "genreFacetQuery": "01126-31240",
+        "musicContributors": [
+            {
+                "role": "Artist",
+                "name": "Gracie Abrams"
+            }
+        ],
+        "musicTrackLists": [
+            {
+                "trackId": 1,
+                "trackNumber": 1,
+                "discNumber": 1,
+                "title": "Hit the Wall",
+                "displayName": "Gracie Abrams",
+                "runningTime": ""
+            },
+            {
+                "trackId": 2,
+                "trackNumber": 2,
+                "discNumber": 1,
+                "title": "Death Wish",
+                "displayName": "Gracie Abrams",
+                "runningTime": ""
+            },
+            {
+                "trackId": 3,
+                "trackNumber": 3,
+                "discNumber": 1,
+                "title": "The Knife",
+                "displayName": "Gracie Abrams",
+                "runningTime": ""
+            },
+            {
+                "trackId": 4,
+                "trackNumber": 4,
+                "discNumber": 1,
+                "title": "Daughter from Hell",
+                "displayName": "Gracie Abrams",
+                "runningTime": ""
+            },
+            {
+                "trackId": 5,
+                "trackNumber": 5,
+                "discNumber": 1,
+                "title": "Look at My Life",
+                "displayName": "Gracie Abrams",
+                "runningTime": ""
+            },
+            {
+                "trackId": 6,
+                "trackNumber": 6,
+                "discNumber": 1,
+                "title": "Good Reason",
+                "displayName": "Gracie Abrams",
+                "runningTime": ""
+            },
+            {
+                "trackId": 7,
+                "trackNumber": 7,
+                "discNumber": 1,
+                "title": "Men Like You",
+                "displayName": "Gracie Abrams",
+                "runningTime": ""
+            },
+            {
+                "trackId": 8,
+                "trackNumber": 8,
+                "discNumber": 1,
+                "title": "Sober",
+                "displayName": "Gracie Abrams",
+                "runningTime": ""
+            },
+            {
+                "trackId": 9,
+                "trackNumber": 1,
+                "discNumber": 2,
+                "title": "Broke My Heart",
+                "displayName": "Gracie Abrams",
+                "runningTime": ""
+            },
+            {
+                "trackId": 10,
+                "trackNumber": 2,
+                "discNumber": 2,
+                "title": "Mews",
+                "displayName": "Gracie Abrams",
+                "runningTime": ""
+            },
+            {
+                "trackId": 11,
+                "trackNumber": 3,
+                "discNumber": 2,
+                "title": "Minibar",
+                "displayName": "Gracie Abrams",
+                "runningTime": ""
+            },
+            {
+                "trackId": 12,
+                "trackNumber": 4,
+                "discNumber": 2,
+                "title": "Imaginary Friend",
+                "displayName": "Gracie Abrams",
+                "runningTime": ""
+            },
+            {
+                "trackId": 13,
+                "trackNumber": 5,
+                "discNumber": 2,
+                "title": "Afflictions",
+                "displayName": "Gracie Abrams",
+                "runningTime": ""
+            },
+            {
+                "trackId": 14,
+                "trackNumber": 6,
+                "discNumber": 2,
+                "title": "Humming",
+                "displayName": "Gracie Abrams",
+                "runningTime": ""
+            },
+            {
+                "trackId": 15,
+                "trackNumber": 7,
+                "discNumber": 2,
+                "title": "What If It's Right?",
+                "displayName": "Gracie Abrams",
+                "runningTime": ""
+            },
+            {
+                "trackId": 16,
+                "trackNumber": 8,
+                "discNumber": 2,
+                "title": "Cold Goodbyes",
+                "displayName": "Gracie Abrams",
+                "runningTime": ""
+            }
+        ],
+        "breadcrumbDetails": [
+            {
+                "facetId": 126,
+                "description": "Vinyl",
+                "facetQuery": "01126",
+                "menuLevel": 0,
+                "url": "/Search?fq=01126"
+            },
+            {
+                "facetId": 240,
+                "description": "Rock/Pop",
+                "facetQuery": "01126-31240",
+                "menuLevel": 1,
+                "url": "/Search?fq=01126-31240"
+            }
+        ],
+        "runningTime": "",
+        "synopsis": null,
+        "artists": [
+            {
+                "role": "Artist",
+                "name": "Gracie Abrams"
+            }
+        ],
+        "otherContributors": []
+    },
+    {
+        "title": "THRASHER",
+        "price": 28.99,
+        "netPrice": 28.99,
+        "percentDiscount": 0,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "Brandon Flowers releases 'THRASHER' in August 2026, his first solo album in over a decade. Recorded in Nashville at Historic RCA Studio A with longtime producers Shawn Everett and Jonathan Rado, 'THRASHER' features many of Music City's most renowned players, including longtime Gillian Welch collaborator David Rawlings on guitar, prolific and influential pedal steel player Bruce Bouton, and Charlie McCoy, the legendary harmonica player whose signature playing graces all four of Bob Dylan's iconic Nashville records. Rooted in his formative childhood years in the small town of Nephi, Utah, the timeless sonic approach proves to be the ideal home for Flowers' most personal and vulnerable songwriting yet.",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Vinyl / 12\" Album",
+        "productCode": "0600574205490",
+        "productId": 16137864,
+        "productTypeId": 7,
+        "productTypeDescription": "Vinyl",
+        "imageLocation": "//whs.dmmserver.com/media/356/06005742/0600574205490.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/06005742/0600574205490.jpg",
+                "medium": "//whs.dmmserver.com/media/356/06005742/0600574205490.jpg",
+                "large": "//whs.dmmserver.com/media/640/06005742/0600574205490.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "Brandon Flowers releases 'THRASHER' in August 2026, his first solo album in over a decade. Recorded in Nashville at Historic RCA Studio A with longtime producers Shawn Everett and Jonathan Rado, ...",
+        "urlTrailer": null,
+        "stockUnits": 26,
+        "isLimitedStock": false,
+        "starRating": 0,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Brandon Flowers",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2026-08-21T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "distributorName": "EMI",
+        "diskCount": 1,
+        "mainCategory": "Rock/Pop",
+        "subCategory": "Indie/Alternative",
+        "isCompilation": false,
+        "isExplicitLyrics": false,
+        "genreFacetQuery": "01126-31240",
+        "musicContributors": [
+            {
+                "role": "Artist",
+                "name": "Brandon Flowers"
+            }
+        ],
+        "musicTrackLists": [
+            {
+                "trackId": 1,
+                "trackNumber": 1,
+                "discNumber": 1,
+                "title": "Does It Ever Cross Your Mind?",
+                "displayName": "Brandon Flowers",
+                "runningTime": ""
+            },
+            {
+                "trackId": 2,
+                "trackNumber": 2,
+                "discNumber": 1,
+                "title": "One of Us",
+                "displayName": "Brandon Flowers",
+                "runningTime": ""
+            },
+            {
+                "trackId": 3,
+                "trackNumber": 3,
+                "discNumber": 1,
+                "title": "Tiger's Blood",
+                "displayName": "Brandon Flowers",
+                "runningTime": ""
+            },
+            {
+                "trackId": 4,
+                "trackNumber": 4,
+                "discNumber": 1,
+                "title": "Plans",
+                "displayName": "Brandon Flowers",
+                "runningTime": ""
+            },
+            {
+                "trackId": 5,
+                "trackNumber": 5,
+                "discNumber": 1,
+                "title": "Paradise",
+                "displayName": "Brandon Flowers",
+                "runningTime": ""
+            },
+            {
+                "trackId": 6,
+                "trackNumber": 6,
+                "discNumber": 1,
+                "title": "Miss America",
+                "displayName": "Brandon Flowers",
+                "runningTime": ""
+            },
+            {
+                "trackId": 7,
+                "trackNumber": 7,
+                "discNumber": 1,
+                "title": "Angel",
+                "displayName": "Brandon Flowers",
+                "runningTime": ""
+            },
+            {
+                "trackId": 8,
+                "trackNumber": 8,
+                "discNumber": 1,
+                "title": "The Red Ground",
+                "displayName": "Brandon Flowers",
+                "runningTime": ""
+            },
+            {
+                "trackId": 9,
+                "trackNumber": 9,
+                "discNumber": 1,
+                "title": "In a Heartbeat",
+                "displayName": "Brandon Flowers",
+                "runningTime": ""
+            },
+            {
+                "trackId": 10,
+                "trackNumber": 10,
+                "discNumber": 1,
+                "title": "An American Dream",
+                "displayName": "Brandon Flowers",
+                "runningTime": ""
+            }
+        ],
+        "breadcrumbDetails": [
+            {
+                "facetId": 126,
+                "description": "Vinyl",
+                "facetQuery": "01126",
+                "menuLevel": 0,
+                "url": "/Search?fq=01126"
+            },
+            {
+                "facetId": 240,
+                "description": "Rock/Pop",
+                "facetQuery": "01126-31240",
+                "menuLevel": 1,
+                "url": "/Search?fq=01126-31240"
+            }
+        ],
+        "runningTime": "",
+        "synopsis": null,
+        "artists": [
+            {
+                "role": "Artist",
+                "name": "Brandon Flowers"
+            }
+        ],
+        "otherContributors": []
+    },
+    {
+        "title": "Hazel Eyes",
+        "price": 28.99,
+        "netPrice": 28.99,
+        "percentDiscount": 0,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "'Hazel Eyes', the highly anticipated fifth studio album from multi-Platinum, Grammy, BRIT, Golden Globe and Oscar winning artist and songwriter Sam Smith, released August 2026. A heartfelt ode to the city of New York Sam now calls home, 'Hazel Eyes' captures themes of emotional vulnerability, artistic freedom, and self-reflection. Created alongside longtime collaborator and friend Simon Aldred, the album includes the new single 'My Guy', along with 'To Be Free' and 'Love Is A Stillness'.",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Vinyl / 12\" Album",
+        "productCode": "0602488167031",
+        "productId": 16116543,
+        "productTypeId": 7,
+        "productTypeDescription": "Vinyl",
+        "imageLocation": "//whs.dmmserver.com/media/356/06024881/0602488167031.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/06024881/0602488167031.jpg",
+                "medium": "//whs.dmmserver.com/media/356/06024881/0602488167031.jpg",
+                "large": "//whs.dmmserver.com/media/640/06024881/0602488167031.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "'Hazel Eyes', the highly anticipated fifth studio album from multi-Platinum, Grammy, BRIT, Golden Globe and Oscar winning artist and songwriter Sam Smith, released August 2026. A heartfelt ode to ...",
+        "urlTrailer": null,
+        "stockUnits": 40,
+        "isLimitedStock": false,
+        "starRating": 0,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Sam Smith",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2026-08-21T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "distributorName": "Polydor",
+        "diskCount": 1,
+        "mainCategory": "Rock/Pop",
+        "subCategory": "Pop",
+        "isCompilation": false,
+        "isExplicitLyrics": false,
+        "genreFacetQuery": "01126-31240",
+        "musicContributors": [
+            {
+                "role": "Artist",
+                "name": "Sam Smith"
+            }
+        ],
+        "musicTrackLists": [
+            {
+                "trackId": 1,
+                "trackNumber": 1,
+                "discNumber": 1,
+                "title": "Everlasting Love",
+                "displayName": "Sam Smith",
+                "runningTime": ""
+            },
+            {
+                "trackId": 2,
+                "trackNumber": 2,
+                "discNumber": 1,
+                "title": "Hazel Eyes",
+                "displayName": "Sam Smith",
+                "runningTime": ""
+            },
+            {
+                "trackId": 3,
+                "trackNumber": 3,
+                "discNumber": 1,
+                "title": "Moondance (Feat. Feist)",
+                "displayName": "Sam Smith",
+                "runningTime": ""
+            },
+            {
+                "trackId": 4,
+                "trackNumber": 4,
+                "discNumber": 1,
+                "title": "My Guy",
+                "displayName": "Sam Smith",
+                "runningTime": ""
+            },
+            {
+                "trackId": 5,
+                "trackNumber": 5,
+                "discNumber": 1,
+                "title": "When He's Gone",
+                "displayName": "Sam Smith",
+                "runningTime": ""
+            },
+            {
+                "trackId": 6,
+                "trackNumber": 6,
+                "discNumber": 1,
+                "title": "Thief",
+                "displayName": "Sam Smith",
+                "runningTime": ""
+            },
+            {
+                "trackId": 7,
+                "trackNumber": 7,
+                "discNumber": 1,
+                "title": "Love Is Stillness",
+                "displayName": "Sam Smith",
+                "runningTime": ""
+            },
+            {
+                "trackId": 8,
+                "trackNumber": 8,
+                "discNumber": 1,
+                "title": "Sugar Rush",
+                "displayName": "Sam Smith",
+                "runningTime": ""
+            },
+            {
+                "trackId": 9,
+                "trackNumber": 9,
+                "discNumber": 1,
+                "title": "Oh Mother (Feat. The TwoCity Chorus)",
+                "displayName": "Sam Smith",
+                "runningTime": ""
+            },
+            {
+                "trackId": 10,
+                "trackNumber": 10,
+                "discNumber": 1,
+                "title": "Constant Companion",
+                "displayName": "Sam Smith",
+                "runningTime": ""
+            },
+            {
+                "trackId": 11,
+                "trackNumber": 11,
+                "discNumber": 1,
+                "title": "Hold On",
+                "displayName": "Sam Smith",
+                "runningTime": ""
+            },
+            {
+                "trackId": 12,
+                "trackNumber": 12,
+                "discNumber": 1,
+                "title": "To Be Free",
+                "displayName": "Sam Smith",
+                "runningTime": ""
+            }
+        ],
+        "breadcrumbDetails": [
+            {
+                "facetId": 126,
+                "description": "Vinyl",
+                "facetQuery": "01126",
+                "menuLevel": 0,
+                "url": "/Search?fq=01126"
+            },
+            {
+                "facetId": 240,
+                "description": "Rock/Pop",
+                "facetQuery": "01126-31240",
+                "menuLevel": 1,
+                "url": "/Search?fq=01126-31240"
+            }
+        ],
+        "runningTime": "",
+        "synopsis": null,
+        "artists": [
+            {
+                "role": "Artist",
+                "name": "Sam Smith"
+            }
+        ],
+        "otherContributors": []
+    },
+    {
+        "title": "Emotional Junglist",
+        "price": 22.99,
+        "netPrice": 22.99,
+        "percentDiscount": 0,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "Nia Archives returns with 'Emotional Junglist', an album about love - but not just the shimmering romantic parts. Written throughout 2025 - a year that saw Nia fall in, and horrifically back out of, love - each track will encompass something of the experience. Marking her biggest sonic leap to date, her alt-jungle sound honed alongside James Ford (Arctic Monkey's, Blur), Ethan P. Flynn (FKA Twigs, David Byrne) and Julia Michaels (Lady Gaga, Sabrina Carpenter), will see her flirt with everything from dewy-eyed indie pop and nineties electronica, underscored by the syncopated beats and thudding basslines of her jungle roots with a tracklist that features Jorja Smith and Sampha. The motif for the album is a shell - tough on the outside, but through pressure, maturation and resilience, something precious is built within. Nodding to the female form, the spiral chamber also symbolizes growth and self-development.",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Vinyl / 12\" Album",
+        "productCode": "0602488353014",
+        "productId": 16055694,
+        "productTypeId": 7,
+        "productTypeDescription": "Vinyl",
+        "imageLocation": "//whs.dmmserver.com/media/356/06024883/0602488353014.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/06024883/0602488353014.jpg",
+                "medium": "//whs.dmmserver.com/media/356/06024883/0602488353014.jpg",
+                "large": "//whs.dmmserver.com/media/640/06024883/0602488353014.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "Nia Archives returns with 'Emotional Junglist', an album about love - but not just the shimmering romantic parts. Written throughout 2025 - a year that saw Nia fall in, and horrifically back out ...",
+        "urlTrailer": null,
+        "stockUnits": 3,
+        "isLimitedStock": false,
+        "starRating": 0,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Nia Archives",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2026-07-17T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "distributorName": "UMC",
+        "diskCount": 1,
+        "mainCategory": "Rock/Pop",
+        "subCategory": "Singer/Songwriter",
+        "isCompilation": false,
+        "isExplicitLyrics": false,
+        "genreFacetQuery": "01126-31240",
+        "musicContributors": [
+            {
+                "role": "Artist",
+                "name": "Nia Archives"
+            },
+            {
+                "role": "Performer",
+                "name": "Jorja Smith"
+            },
+            {
+                "role": "Performer",
+                "name": "Sampha"
+            }
+        ],
+        "musicTrackLists": [
+            {
+                "trackId": 1,
+                "trackNumber": 1,
+                "discNumber": 1,
+                "title": "Feelingz Go Numb",
+                "displayName": "Nia Archives",
+                "runningTime": ""
+            },
+            {
+                "trackId": 2,
+                "trackNumber": 2,
+                "discNumber": 1,
+                "title": "Around Tha Bend",
+                "displayName": "Nia Archives",
+                "runningTime": ""
+            },
+            {
+                "trackId": 3,
+                "trackNumber": 3,
+                "discNumber": 1,
+                "title": "Danger",
+                "displayName": "Nia Archives",
+                "runningTime": ""
+            },
+            {
+                "trackId": 4,
+                "trackNumber": 4,
+                "discNumber": 1,
+                "title": "Vertical",
+                "displayName": "Nia Archives",
+                "runningTime": ""
+            },
+            {
+                "trackId": 5,
+                "trackNumber": 5,
+                "discNumber": 1,
+                "title": "This Could Be...",
+                "displayName": "Nia Archives",
+                "runningTime": ""
+            },
+            {
+                "trackId": 6,
+                "trackNumber": 6,
+                "discNumber": 1,
+                "title": "Dance With Me 2nite",
+                "displayName": "Nia Archives",
+                "runningTime": ""
+            },
+            {
+                "trackId": 7,
+                "trackNumber": 7,
+                "discNumber": 1,
+                "title": "Get Me Down (Feat. Jorja Smith)",
+                "displayName": "Nia Archives",
+                "runningTime": ""
+            },
+            {
+                "trackId": 8,
+                "trackNumber": 8,
+                "discNumber": 1,
+                "title": "Train of Thought",
+                "displayName": "Nia Archives",
+                "runningTime": ""
+            },
+            {
+                "trackId": 9,
+                "trackNumber": 9,
+                "discNumber": 1,
+                "title": "Superlust",
+                "displayName": "Nia Archives",
+                "runningTime": ""
+            },
+            {
+                "trackId": 10,
+                "trackNumber": 10,
+                "discNumber": 1,
+                "title": "There Goes Ma Head",
+                "displayName": "Nia Archives",
+                "runningTime": ""
+            },
+            {
+                "trackId": 11,
+                "trackNumber": 11,
+                "discNumber": 1,
+                "title": "Almost Always",
+                "displayName": "Nia Archives",
+                "runningTime": ""
+            },
+            {
+                "trackId": 12,
+                "trackNumber": 12,
+                "discNumber": 1,
+                "title": "Tender (Feat. Sampha)",
+                "displayName": "Nia Archives",
+                "runningTime": ""
+            },
+            {
+                "trackId": 13,
+                "trackNumber": 13,
+                "discNumber": 1,
+                "title": "The Darkest Hour",
+                "displayName": "Nia Archives",
+                "runningTime": ""
+            },
+            {
+                "trackId": 14,
+                "trackNumber": 14,
+                "discNumber": 1,
+                "title": "Lovers Grief",
+                "displayName": "Nia Archives",
+                "runningTime": ""
+            },
+            {
+                "trackId": 15,
+                "trackNumber": 15,
+                "discNumber": 1,
+                "title": "Boys in Blue",
+                "displayName": "Nia Archives",
+                "runningTime": ""
+            }
+        ],
+        "breadcrumbDetails": [
+            {
+                "facetId": 126,
+                "description": "Vinyl",
+                "facetQuery": "01126",
+                "menuLevel": 0,
+                "url": "/Search?fq=01126"
+            },
+            {
+                "facetId": 240,
+                "description": "Rock/Pop",
+                "facetQuery": "01126-31240",
+                "menuLevel": 1,
+                "url": "/Search?fq=01126-31240"
+            }
+        ],
+        "runningTime": "",
+        "synopsis": null,
+        "artists": [
+            {
+                "role": "Artist",
+                "name": "Nia Archives"
+            }
+        ],
+        "otherContributors": [
+            {
+                "role": "Performer",
+                "name": "Jorja Smith"
+            },
+            {
+                "role": "Performer",
+                "name": "Sampha"
+            }
+        ]
+    },
+    {
+        "title": "Definitely Maybe",
+        "price": 32.99,
+        "netPrice": 32.99,
+        "percentDiscount": 0,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "Originally released on August 29th 1994, 'Definitely Maybe' was the fastest-ever selling debut album in the UK at the time, and marked the point when Oasis became a cultural phenomenon. It features the singles 'Supersonic', 'Shakermaker', 'Live Forever' and 'Cigarettes & Alcohol'.",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Vinyl / 12\" Album",
+        "productCode": "5051961070019",
+        "productId": 15320440,
+        "productTypeId": 7,
+        "productTypeDescription": "Vinyl",
+        "imageLocation": "//whs.dmmserver.com/media/356/50519610/5051961070019.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/50519610/5051961070019.jpg",
+                "medium": "//whs.dmmserver.com/media/356/50519610/5051961070019.jpg",
+                "large": "//whs.dmmserver.com/media/640/50519610/5051961070019.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "Originally released on August 29th 1994, 'Definitely Maybe' was the fastest-ever selling debut album in the UK at the time, and marked the point when Oasis became a cultural phenomenon. It ...",
+        "urlTrailer": null,
+        "stockUnits": 473,
+        "isLimitedStock": false,
+        "starRating": 0,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Oasis",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2014-05-19T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "distributorName": "Big Brother",
+        "diskCount": 2,
+        "mainCategory": "Rock/Pop",
+        "subCategory": "Indie/Alternative",
+        "isCompilation": false,
+        "isExplicitLyrics": false,
+        "genreFacetQuery": "01126-31240",
+        "musicContributors": [],
+        "musicTrackLists": [
+            {
+                "trackId": 1,
+                "trackNumber": 1,
+                "discNumber": 1,
+                "title": "Rock 'N' Roll Star",
+                "displayName": "Oasis",
+                "runningTime": "5.23"
+            },
+            {
+                "trackId": 2,
+                "trackNumber": 2,
+                "discNumber": 1,
+                "title": "Shakermaker",
+                "displayName": "Oasis",
+                "runningTime": "5.08"
+            },
+            {
+                "trackId": 3,
+                "trackNumber": 3,
+                "discNumber": 1,
+                "title": "Live Forever",
+                "displayName": "Oasis",
+                "runningTime": "4.36"
+            },
+            {
+                "trackId": 4,
+                "trackNumber": 4,
+                "discNumber": 1,
+                "title": "Up in the Sky",
+                "displayName": "Oasis",
+                "runningTime": "4.28"
+            },
+            {
+                "trackId": 5,
+                "trackNumber": 5,
+                "discNumber": 1,
+                "title": "Columbia",
+                "displayName": "Oasis",
+                "runningTime": "6.17"
+            },
+            {
+                "trackId": 6,
+                "trackNumber": 6,
+                "discNumber": 1,
+                "title": "Supersonic",
+                "displayName": "Oasis",
+                "runningTime": "4.43"
+            },
+            {
+                "trackId": 7,
+                "trackNumber": 7,
+                "discNumber": 1,
+                "title": "Bring It On Down",
+                "displayName": "Oasis",
+                "runningTime": "4.17"
+            },
+            {
+                "trackId": 8,
+                "trackNumber": 8,
+                "discNumber": 1,
+                "title": "Cigarettes & Alcohol",
+                "displayName": "Oasis",
+                "runningTime": "4.49"
+            },
+            {
+                "trackId": 9,
+                "trackNumber": 9,
+                "discNumber": 1,
+                "title": "Digsy's Dinner",
+                "displayName": "Oasis",
+                "runningTime": "2.32"
+            },
+            {
+                "trackId": 10,
+                "trackNumber": 10,
+                "discNumber": 1,
+                "title": "Slide Away",
+                "displayName": "Oasis",
+                "runningTime": "6.32"
+            },
+            {
+                "trackId": 11,
+                "trackNumber": 11,
+                "discNumber": 1,
+                "title": "Married With Children",
+                "displayName": "Oasis",
+                "runningTime": "3.12"
+            }
+        ],
+        "breadcrumbDetails": [
+            {
+                "facetId": 126,
+                "description": "Vinyl",
+                "facetQuery": "01126",
+                "menuLevel": 0,
+                "url": "/Search?fq=01126"
+            },
+            {
+                "facetId": 240,
+                "description": "Rock/Pop",
+                "facetQuery": "01126-31240",
+                "menuLevel": 1,
+                "url": "/Search?fq=01126-31240"
+            }
+        ],
+        "runningTime": "51.50",
+        "synopsis": null,
+        "artists": [],
+        "otherContributors": []
+    },
+    {
+        "title": "Nevermind",
+        "price": 27.99,
+        "netPrice": 27.99,
+        "percentDiscount": 0,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "Second studio album by the legendary American grunge band. Originally released in 1991, the album has been been remastered and re-released to mark the 20th Anniversary of its original release. Regarded as one of the most influential albums of all time, it includes the tracks 'Smells Like Teen Spirit', 'Come As You Are', 'Lithium' and 'In Bloom'.",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Vinyl / 12\" Album",
+        "productCode": "0720642442517",
+        "productId": 15242038,
+        "productTypeId": 7,
+        "productTypeDescription": "Vinyl",
+        "imageLocation": "//whs.dmmserver.com/media/356/07206424/0720642442517.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/07206424/0720642442517.jpg",
+                "medium": "//whs.dmmserver.com/media/356/07206424/0720642442517.jpg",
+                "large": "//whs.dmmserver.com/media/640/07206424/0720642442517.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "Second studio album by the legendary American grunge band. Originally released in 1991, the album has been been remastered and re-released to mark the 20th Anniversary of its original release. ...",
+        "urlTrailer": null,
+        "stockUnits": 338,
+        "isLimitedStock": false,
+        "starRating": 0,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Nirvana",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2008-10-20T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "distributorName": "Commercial Marketing",
+        "diskCount": 1,
+        "mainCategory": "Rock/Pop",
+        "subCategory": "Grunge",
+        "isCompilation": false,
+        "isExplicitLyrics": false,
+        "genreFacetQuery": "01126-31240",
+        "musicContributors": [
+            {
+                "role": "Artist",
+                "name": "Nirvana"
+            },
+            {
+                "role": "Producer",
+                "name": "Butch Vig"
+            },
+            {
+                "role": "Producer",
+                "name": "Nirvana"
+            }
+        ],
+        "musicTrackLists": [
+            {
+                "trackId": 1,
+                "trackNumber": 1,
+                "discNumber": 1,
+                "title": "Smells Like Teen Spirit",
+                "displayName": "Nirvana",
+                "runningTime": "5.01"
+            },
+            {
+                "trackId": 2,
+                "trackNumber": 2,
+                "discNumber": 1,
+                "title": "In Bloom",
+                "displayName": "Nirvana",
+                "runningTime": "4.14"
+            },
+            {
+                "trackId": 3,
+                "trackNumber": 3,
+                "discNumber": 1,
+                "title": "Come As You Are",
+                "displayName": "Nirvana",
+                "runningTime": "3.39"
+            },
+            {
+                "trackId": 4,
+                "trackNumber": 4,
+                "discNumber": 1,
+                "title": "Breed",
+                "displayName": "Nirvana",
+                "runningTime": "3.03"
+            },
+            {
+                "trackId": 5,
+                "trackNumber": 5,
+                "discNumber": 1,
+                "title": "Lithium",
+                "displayName": "Nirvana",
+                "runningTime": "4.17"
+            },
+            {
+                "trackId": 6,
+                "trackNumber": 6,
+                "discNumber": 1,
+                "title": "Polly",
+                "displayName": "Nirvana",
+                "runningTime": "2.57"
+            },
+            {
+                "trackId": 7,
+                "trackNumber": 7,
+                "discNumber": 1,
+                "title": "Territoral Pissings",
+                "displayName": "Nirvana",
+                "runningTime": "2.23"
+            },
+            {
+                "trackId": 8,
+                "trackNumber": 8,
+                "discNumber": 1,
+                "title": "Drain You",
+                "displayName": "Nirvana",
+                "runningTime": "3.43"
+            },
+            {
+                "trackId": 9,
+                "trackNumber": 9,
+                "discNumber": 1,
+                "title": "Lounge Act",
+                "displayName": "Nirvana",
+                "runningTime": "2.36"
+            },
+            {
+                "trackId": 10,
+                "trackNumber": 10,
+                "discNumber": 1,
+                "title": "Stay Away",
+                "displayName": "Nirvana",
+                "runningTime": "3.32"
+            },
+            {
+                "trackId": 11,
+                "trackNumber": 11,
+                "discNumber": 1,
+                "title": "On a Plain",
+                "displayName": "Nirvana",
+                "runningTime": "3.16"
+            },
+            {
+                "trackId": 12,
+                "trackNumber": 12,
+                "discNumber": 1,
+                "title": "Something in the Way",
+                "displayName": "Nirvana",
+                "runningTime": "20.35"
+            }
+        ],
+        "breadcrumbDetails": [
+            {
+                "facetId": 126,
+                "description": "Vinyl",
+                "facetQuery": "01126",
+                "menuLevel": 0,
+                "url": "/Search?fq=01126"
+            },
+            {
+                "facetId": 240,
+                "description": "Rock/Pop",
+                "facetQuery": "01126-31240",
+                "menuLevel": 1,
+                "url": "/Search?fq=01126-31240"
+            }
+        ],
+        "runningTime": "59.20",
+        "synopsis": null,
+        "artists": [
+            {
+                "role": "Artist",
+                "name": "Nirvana"
+            }
+        ],
+        "otherContributors": [
+            {
+                "role": "Producer",
+                "name": "Butch Vig"
+            },
+            {
+                "role": "Producer",
+                "name": "Nirvana"
+            }
+        ]
+    },
+    {
+        "title": "Back to Black",
+        "price": 28.99,
+        "netPrice": 28.99,
+        "percentDiscount": 0,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "Second studio album by the late singer. The album was co-produced by her close friend Mark Ronson and features the singles 'Rehab', 'You Know I'm No Good', 'Back to Black', 'Tears Dry On Their Own' and 'Love Is a Losing Game'.",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Vinyl / 12\" Album",
+        "productCode": "0602517341289",
+        "productId": 10030903,
+        "productTypeId": 7,
+        "productTypeDescription": "Vinyl",
+        "imageLocation": "//whs.dmmserver.com/media/356/06025173/0602517341289.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/06025173/0602517341289.jpg",
+                "medium": "//whs.dmmserver.com/media/356/06025173/0602517341289.jpg",
+                "large": "//whs.dmmserver.com/media/640/06025173/0602517341289.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "Second studio album by the late singer. The album was co-produced by her close friend Mark Ronson and features the singles 'Rehab', 'You Know I'm No Good', 'Back to Black', 'Tears Dry On Their ...",
+        "urlTrailer": null,
+        "stockUnits": 76,
+        "isLimitedStock": false,
+        "starRating": 0,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Amy Winehouse",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2006-10-30T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "distributorName": "Island Records",
+        "diskCount": 1,
+        "mainCategory": "Jazz",
+        "subCategory": "Vocal",
+        "isCompilation": false,
+        "isExplicitLyrics": true,
+        "genreFacetQuery": "01126-31231",
+        "musicContributors": [
+            {
+                "role": "Artist",
+                "name": "AMY WINEHOUSE"
+            },
+            {
+                "role": "Producer",
+                "name": "Mark Ronson"
+            }
+        ],
+        "musicTrackLists": [
+            {
+                "trackId": 1,
+                "trackNumber": 1,
+                "discNumber": 1,
+                "title": "Rehab",
+                "displayName": "Amy Winehouse",
+                "runningTime": "3.34"
+            },
+            {
+                "trackId": 2,
+                "trackNumber": 2,
+                "discNumber": 1,
+                "title": "You Know I'm No Good",
+                "displayName": "Amy Winehouse",
+                "runningTime": "4.17"
+            },
+            {
+                "trackId": 3,
+                "trackNumber": 3,
+                "discNumber": 1,
+                "title": "Me and Mr Jones",
+                "displayName": "Amy Winehouse",
+                "runningTime": "2.33"
+            },
+            {
+                "trackId": 4,
+                "trackNumber": 4,
+                "discNumber": 1,
+                "title": "Just Friends",
+                "displayName": "Amy Winehouse",
+                "runningTime": "3.13"
+            },
+            {
+                "trackId": 5,
+                "trackNumber": 5,
+                "discNumber": 1,
+                "title": "Back to Black",
+                "displayName": "Amy Winehouse",
+                "runningTime": "4.01"
+            },
+            {
+                "trackId": 6,
+                "trackNumber": 6,
+                "discNumber": 1,
+                "title": "Love Is a Losing Game",
+                "displayName": "Amy Winehouse",
+                "runningTime": "2.35"
+            },
+            {
+                "trackId": 7,
+                "trackNumber": 7,
+                "discNumber": 1,
+                "title": "Tears Dry On Their Own",
+                "displayName": "Amy Winehouse",
+                "runningTime": "3.06"
+            },
+            {
+                "trackId": 8,
+                "trackNumber": 8,
+                "discNumber": 1,
+                "title": "Wake Up Alone",
+                "displayName": "Amy Winehouse",
+                "runningTime": "3.42"
+            },
+            {
+                "trackId": 9,
+                "trackNumber": 9,
+                "discNumber": 1,
+                "title": "Some Unholy War",
+                "displayName": "Amy Winehouse",
+                "runningTime": "2.22"
+            },
+            {
+                "trackId": 10,
+                "trackNumber": 10,
+                "discNumber": 1,
+                "title": "He Can Only Hold Her",
+                "displayName": "Amy Winehouse",
+                "runningTime": "2.46"
+            },
+            {
+                "trackId": 11,
+                "trackNumber": 11,
+                "discNumber": 1,
+                "title": "Addicted",
+                "displayName": "Amy Winehouse",
+                "runningTime": "2.45"
+            }
+        ],
+        "breadcrumbDetails": [
+            {
+                "facetId": 126,
+                "description": "Vinyl",
+                "facetQuery": "01126",
+                "menuLevel": 0,
+                "url": "/Search?fq=01126"
+            },
+            {
+                "facetId": 231,
+                "description": "Jazz",
+                "facetQuery": "01126-31231",
+                "menuLevel": 1,
+                "url": "/Search?fq=01126-31231"
+            }
+        ],
+        "runningTime": "34.50",
+        "synopsis": null,
+        "artists": [
+            {
+                "role": "Artist",
+                "name": "AMY WINEHOUSE"
+            }
+        ],
+        "otherContributors": [
+            {
+                "role": "Producer",
+                "name": "Mark Ronson"
+            }
+        ]
+    },
+    {
+        "title": "AM",
+        "price": 24.99,
+        "netPrice": 24.99,
+        "percentDiscount": 0,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "Fifth studio album by the English rock band. The album features the singles 'R U Mine?', 'Do I Wanna Know?' and 'Why'd You Only Call Me When You're High?' It also features guest appearances from Josh Homme, Peter Thomas and Bill Ryder-Jones. Produced by James Ford and Ross Orton, the album entered the UK Albums Chart at #1 and was named 'British Album of the Year' at the 2014 Brit Awards.",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Vinyl / 12\" Album",
+        "productCode": "0887828031719",
+        "productId": 10031485,
+        "productTypeId": 7,
+        "productTypeDescription": "Vinyl",
+        "imageLocation": "//whs.dmmserver.com/media/356/08878280/0887828031719.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/08878280/0887828031719.jpg",
+                "medium": "//whs.dmmserver.com/media/356/08878280/0887828031719.jpg",
+                "large": "//whs.dmmserver.com/media/640/08878280/0887828031719.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "Fifth studio album by the English rock band. The album features the singles 'R U Mine?', 'Do I Wanna Know?' and 'Why'd You Only Call Me When You're High?' It also features guest appearances from ...",
+        "urlTrailer": null,
+        "stockUnits": 73,
+        "isLimitedStock": false,
+        "starRating": 0,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Arctic Monkeys",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2013-09-09T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "distributorName": "Domino Records",
+        "diskCount": 1,
+        "mainCategory": "Rock/Pop",
+        "subCategory": "Indie/Alternative",
+        "isCompilation": false,
+        "isExplicitLyrics": false,
+        "genreFacetQuery": "01126-31240",
+        "musicContributors": [
+            {
+                "role": "Artist",
+                "name": "Arctic Monkeys"
+            },
+            {
+                "role": "Producer",
+                "name": "James Ford"
+            },
+            {
+                "role": "Producer",
+                "name": "Ross Orton"
+            }
+        ],
+        "musicTrackLists": [
+            {
+                "trackId": 1,
+                "trackNumber": 1,
+                "discNumber": 1,
+                "title": "Do I Wanna Know?",
+                "displayName": "Arctic Monkeys",
+                "runningTime": "4.32"
+            },
+            {
+                "trackId": 2,
+                "trackNumber": 2,
+                "discNumber": 1,
+                "title": "R U Mine?",
+                "displayName": "Arctic Monkeys",
+                "runningTime": "3.20"
+            },
+            {
+                "trackId": 3,
+                "trackNumber": 3,
+                "discNumber": 1,
+                "title": "One for the Road",
+                "displayName": "Arctic Monkeys",
+                "runningTime": "3.26"
+            },
+            {
+                "trackId": 4,
+                "trackNumber": 4,
+                "discNumber": 1,
+                "title": "Arabella",
+                "displayName": "Arctic Monkeys",
+                "runningTime": "3.27"
+            },
+            {
+                "trackId": 5,
+                "trackNumber": 5,
+                "discNumber": 1,
+                "title": "I Want It All",
+                "displayName": "Arctic Monkeys",
+                "runningTime": "3.04"
+            },
+            {
+                "trackId": 6,
+                "trackNumber": 6,
+                "discNumber": 1,
+                "title": "No. 1 Party Anthem",
+                "displayName": "Arctic Monkeys",
+                "runningTime": "4.03"
+            },
+            {
+                "trackId": 7,
+                "trackNumber": 7,
+                "discNumber": 1,
+                "title": "Mad Sounds",
+                "displayName": "Arctic Monkeys",
+                "runningTime": "3.35"
+            },
+            {
+                "trackId": 8,
+                "trackNumber": 8,
+                "discNumber": 1,
+                "title": "Fireside",
+                "displayName": "Arctic Monkeys",
+                "runningTime": "3.01"
+            },
+            {
+                "trackId": 9,
+                "trackNumber": 9,
+                "discNumber": 1,
+                "title": "Why'd You Only Call Me When You're High",
+                "displayName": "Arctic Monkeys",
+                "runningTime": "2.42"
+            },
+            {
+                "trackId": 10,
+                "trackNumber": 10,
+                "discNumber": 1,
+                "title": "Snap Out of It",
+                "displayName": "Arctic Monkeys",
+                "runningTime": "3.12"
+            },
+            {
+                "trackId": 11,
+                "trackNumber": 11,
+                "discNumber": 1,
+                "title": "Knee Socks",
+                "displayName": "Arctic Monkeys",
+                "runningTime": "4.17"
+            },
+            {
+                "trackId": 12,
+                "trackNumber": 12,
+                "discNumber": 1,
+                "title": "I Wanna Be Yours",
+                "displayName": "Arctic Monkeys",
+                "runningTime": "3.04"
+            }
+        ],
+        "breadcrumbDetails": [
+            {
+                "facetId": 126,
+                "description": "Vinyl",
+                "facetQuery": "01126",
+                "menuLevel": 0,
+                "url": "/Search?fq=01126"
+            },
+            {
+                "facetId": 240,
+                "description": "Rock/Pop",
+                "facetQuery": "01126-31240",
+                "menuLevel": 1,
+                "url": "/Search?fq=01126-31240"
+            }
+        ],
+        "runningTime": "41.43",
+        "synopsis": null,
+        "artists": [
+            {
+                "role": "Artist",
+                "name": "Arctic Monkeys"
+            }
+        ],
+        "otherContributors": [
+            {
+                "role": "Producer",
+                "name": "James Ford"
+            },
+            {
+                "role": "Producer",
+                "name": "Ross Orton"
+            }
+        ]
+    },
+    {
+        "title": "THIS MUSIC MAY CONTAIN HOPE.",
+        "price": 33.99,
+        "netPrice": 33.99,
+        "percentDiscount": 0,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "Four-time GRAMMY Award-nominated global superstar RAYE, is releasing her highly anticipated second album 'THIS MUSIC MAY CONTAIN HOPE.' The album, set in 4 'seasons', takes listeners on a sonic journey that begins with darkness and ends with light.",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Vinyl / 12\" Album Coloured Vinyl",
+        "productCode": "0199806983331",
+        "productId": 15959542,
+        "productTypeId": 7,
+        "productTypeDescription": "Vinyl",
+        "imageLocation": "//whs.dmmserver.com/media/356/01998069/0199806983331.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/01998069/0199806983331.jpg",
+                "medium": "//whs.dmmserver.com/media/356/01998069/0199806983331.jpg",
+                "large": "//whs.dmmserver.com/media/640/01998069/0199806983331.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "Four-time GRAMMY Award-nominated global superstar RAYE, is releasing her highly anticipated second album 'THIS MUSIC MAY CONTAIN HOPE.' The album, set in 4 'seasons', takes listeners on a sonic ...",
+        "urlTrailer": null,
+        "stockUnits": 243,
+        "isLimitedStock": false,
+        "starRating": 0,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "RAYE",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2026-03-27T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "distributorName": "Human Re Sources",
+        "diskCount": 2,
+        "mainCategory": "Rock/Pop",
+        "subCategory": "Singer/Songwriter",
+        "isCompilation": false,
+        "isExplicitLyrics": false,
+        "genreFacetQuery": "01126-31240",
+        "musicContributors": [
+            {
+                "role": "Artist",
+                "name": "RAYE"
+            },
+            {
+                "role": "Artist",
+                "name": "RAYE"
+            }
+        ],
+        "musicTrackLists": [
+            {
+                "trackId": 1,
+                "trackNumber": 1,
+                "discNumber": 1,
+                "title": "Intro: Girl Under the Grey Cloud.",
+                "displayName": "RAYE",
+                "runningTime": ""
+            },
+            {
+                "trackId": 2,
+                "trackNumber": 2,
+                "discNumber": 1,
+                "title": "I Will Overcome.",
+                "displayName": "RAYE",
+                "runningTime": ""
+            },
+            {
+                "trackId": 3,
+                "trackNumber": 3,
+                "discNumber": 1,
+                "title": "Beware.. The South London Lover Boy.",
+                "displayName": "RAYE",
+                "runningTime": ""
+            },
+            {
+                "trackId": 4,
+                "trackNumber": 4,
+                "discNumber": 1,
+                "title": "The WhatsApp Shakespeare.",
+                "displayName": "RAYE",
+                "runningTime": ""
+            },
+            {
+                "trackId": 5,
+                "trackNumber": 5,
+                "discNumber": 1,
+                "title": "Winter Woman.",
+                "displayName": "RAYE",
+                "runningTime": ""
+            },
+            {
+                "trackId": 6,
+                "trackNumber": 6,
+                "discNumber": 1,
+                "title": "Click Clack Symphony. (Feat. Hans Zimmer)",
+                "displayName": "RAYE",
+                "runningTime": ""
+            },
+            {
+                "trackId": 7,
+                "trackNumber": 7,
+                "discNumber": 1,
+                "title": "Children of My Walk",
+                "displayName": "RAYE",
+                "runningTime": ""
+            },
+            {
+                "trackId": 8,
+                "trackNumber": 8,
+                "discNumber": 1,
+                "title": "Life Boat.",
+                "displayName": "RAYE",
+                "runningTime": ""
+            },
+            {
+                "trackId": 9,
+                "trackNumber": 1,
+                "discNumber": 2,
+                "title": "I Hate the Way I Look Today.",
+                "displayName": "RAYE",
+                "runningTime": ""
+            },
+            {
+                "trackId": 10,
+                "trackNumber": 2,
+                "discNumber": 2,
+                "title": "Goodbye Henry. (Feat. Al Green)",
+                "displayName": "RAYE",
+                "runningTime": ""
+            },
+            {
+                "trackId": 11,
+                "trackNumber": 3,
+                "discNumber": 2,
+                "title": "Nightingale Lane.",
+                "displayName": "RAYE",
+                "runningTime": ""
+            },
+            {
+                "trackId": 12,
+                "trackNumber": 4,
+                "discNumber": 2,
+                "title": "Skin & Bones.",
+                "displayName": "RAYE",
+                "runningTime": ""
+            },
+            {
+                "trackId": 13,
+                "trackNumber": 5,
+                "discNumber": 2,
+                "title": "WHERE IS MY HUSBAND!",
+                "displayName": "RAYE",
+                "runningTime": ""
+            },
+            {
+                "trackId": 14,
+                "trackNumber": 6,
+                "discNumber": 2,
+                "title": "Fields. (Feat. Grandad Michael)",
+                "displayName": "RAYE",
+                "runningTime": ""
+            },
+            {
+                "trackId": 15,
+                "trackNumber": 7,
+                "discNumber": 2,
+                "title": "Joy. (Feat. Absolutely & Amma)",
+                "displayName": "RAYE",
+                "runningTime": ""
+            },
+            {
+                "trackId": 16,
+                "trackNumber": 8,
+                "discNumber": 2,
+                "title": "Happier Times Ahead.",
+                "displayName": "RAYE",
+                "runningTime": ""
+            },
+            {
+                "trackId": 17,
+                "trackNumber": 9,
+                "discNumber": 2,
+                "title": "Fin.",
+                "displayName": "RAYE",
+                "runningTime": ""
+            }
+        ],
+        "breadcrumbDetails": [
+            {
+                "facetId": 126,
+                "description": "Vinyl",
+                "facetQuery": "01126",
+                "menuLevel": 0,
+                "url": "/Search?fq=01126"
+            },
+            {
+                "facetId": 240,
+                "description": "Rock/Pop",
+                "facetQuery": "01126-31240",
+                "menuLevel": 1,
+                "url": "/Search?fq=01126-31240"
+            }
+        ],
+        "runningTime": "",
+        "synopsis": null,
+        "artists": [
+            {
+                "role": "Artist",
+                "name": "RAYE"
+            },
+            {
+                "role": "Artist",
+                "name": "RAYE"
+            }
+        ],
+        "otherContributors": []
+    },
+    {
+        "title": "Kiss All the Time. Disco, Occasionally",
+        "price": 22.99,
+        "netPrice": 22.99,
+        "percentDiscount": 0,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "'Kiss All The Time. Disco, Occasionally' is the fourth studio album by GRAMMY-award winner Harry Styles. Executive produced by Kid Harpoon, the album contains 12 tracks.",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Vinyl / 12\" Album (Gatefold Cover)",
+        "productCode": "0199584177113",
+        "productId": 15956158,
+        "productTypeId": 7,
+        "productTypeDescription": "Vinyl",
+        "imageLocation": "//whs.dmmserver.com/media/356/01995841/0199584177113.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/01995841/0199584177113.jpg",
+                "medium": "//whs.dmmserver.com/media/356/01995841/0199584177113.jpg",
+                "large": "//whs.dmmserver.com/media/640/01995841/0199584177113.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "'Kiss All The Time. Disco, Occasionally' is the fourth studio album by GRAMMY-award winner Harry Styles. Executive produced by Kid Harpoon, the album contains 12 tracks.",
+        "urlTrailer": null,
+        "stockUnits": 146,
+        "isLimitedStock": false,
+        "starRating": 0,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Harry Styles",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2026-03-06T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "distributorName": "Columbia",
+        "diskCount": 1,
+        "mainCategory": "Rock/Pop",
+        "subCategory": "Pop",
+        "isCompilation": false,
+        "isExplicitLyrics": false,
+        "genreFacetQuery": "01126-31240",
+        "musicContributors": [
+            {
+                "role": "Artist",
+                "name": "Harry Styles"
+            }
+        ],
+        "musicTrackLists": [
+            {
+                "trackId": 1,
+                "trackNumber": 1,
+                "discNumber": 1,
+                "title": "Aperture",
+                "displayName": "Harry Styles",
+                "runningTime": "5.11"
+            },
+            {
+                "trackId": 2,
+                "trackNumber": 2,
+                "discNumber": 1,
+                "title": "American Girls",
+                "displayName": "Harry Styles",
+                "runningTime": "3.33"
+            },
+            {
+                "trackId": 3,
+                "trackNumber": 3,
+                "discNumber": 1,
+                "title": "Ready, Steady, Go!",
+                "displayName": "Harry Styles",
+                "runningTime": "2.40"
+            },
+            {
+                "trackId": 4,
+                "trackNumber": 4,
+                "discNumber": 1,
+                "title": "Are You Listening Yet?",
+                "displayName": "Harry Styles",
+                "runningTime": "3.12"
+            },
+            {
+                "trackId": 5,
+                "trackNumber": 5,
+                "discNumber": 1,
+                "title": "Taste Back",
+                "displayName": "Harry Styles",
+                "runningTime": "3.42"
+            },
+            {
+                "trackId": 6,
+                "trackNumber": 6,
+                "discNumber": 1,
+                "title": "The Waiting Game",
+                "displayName": "Harry Styles",
+                "runningTime": "2.50"
+            },
+            {
+                "trackId": 7,
+                "trackNumber": 7,
+                "discNumber": 1,
+                "title": "Season 2 Weight Loss",
+                "displayName": "Harry Styles",
+                "runningTime": "3.50"
+            },
+            {
+                "trackId": 8,
+                "trackNumber": 8,
+                "discNumber": 1,
+                "title": "Coming Up Roses",
+                "displayName": "Harry Styles",
+                "runningTime": "4.09"
+            },
+            {
+                "trackId": 9,
+                "trackNumber": 9,
+                "discNumber": 1,
+                "title": "Pop",
+                "displayName": "Harry Styles",
+                "runningTime": "3.36"
+            },
+            {
+                "trackId": 10,
+                "trackNumber": 10,
+                "discNumber": 1,
+                "title": "Dance No More",
+                "displayName": "Harry Styles",
+                "runningTime": "3.15"
+            },
+            {
+                "trackId": 11,
+                "trackNumber": 11,
+                "discNumber": 1,
+                "title": "Paint By Numbers",
+                "displayName": "Harry Styles",
+                "runningTime": "2.27"
+            },
+            {
+                "trackId": 12,
+                "trackNumber": 12,
+                "discNumber": 1,
+                "title": "Carla's Song",
+                "displayName": "Harry Styles",
+                "runningTime": "4.14"
+            }
+        ],
+        "breadcrumbDetails": [
+            {
+                "facetId": 126,
+                "description": "Vinyl",
+                "facetQuery": "01126",
+                "menuLevel": 0,
+                "url": "/Search?fq=01126"
+            },
+            {
+                "facetId": 240,
+                "description": "Rock/Pop",
+                "facetQuery": "01126-31240",
+                "menuLevel": 1,
+                "url": "/Search?fq=01126-31240"
+            }
+        ],
+        "runningTime": "",
+        "synopsis": null,
+        "artists": [
+            {
+                "role": "Artist",
+                "name": "Harry Styles"
+            }
+        ],
+        "otherContributors": []
+    },
+    {
+        "title": "The Romantic",
+        "price": 32.99,
+        "netPrice": 32.99,
+        "percentDiscount": 0,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "The fourth studio album from the global superstar and 16 time GRAMMY Award-winning artist marks Mars' first solo album release since 2017's '24k Magic' and follows chart topping collaborations with Anderson .Paak as Silk Sonic, as well as smash hits with Lady Gaga and ROSÉ.",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Vinyl / 12\" Album",
+        "productCode": "0075678590511",
+        "productId": 15951071,
+        "productTypeId": 7,
+        "productTypeDescription": "Vinyl",
+        "imageLocation": "//whs.dmmserver.com/media/356/00756785/0075678590511.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/00756785/0075678590511.jpg",
+                "medium": "//whs.dmmserver.com/media/356/00756785/0075678590511.jpg",
+                "large": "//whs.dmmserver.com/media/640/00756785/0075678590511.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "The fourth studio album from the global superstar and 16 time GRAMMY Award-winning artist marks Mars' first solo album release since 2017's '24k Magic' and follows chart topping collaborations ...",
+        "urlTrailer": null,
+        "stockUnits": 38,
+        "isLimitedStock": false,
+        "starRating": 0,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Bruno Mars",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2026-02-27T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "distributorName": "Atlantic",
+        "diskCount": 1,
+        "mainCategory": "Rock/Pop",
+        "subCategory": "Pop",
+        "isCompilation": false,
+        "isExplicitLyrics": false,
+        "genreFacetQuery": "01126-31240",
+        "musicContributors": [
+            {
+                "role": "Artist",
+                "name": "Bruno Mars"
+            }
+        ],
+        "musicTrackLists": [
+            {
+                "trackId": 1,
+                "trackNumber": 1,
+                "discNumber": 1,
+                "title": "Risk It All",
+                "displayName": "Bruno Mars",
+                "runningTime": ""
+            },
+            {
+                "trackId": 2,
+                "trackNumber": 2,
+                "discNumber": 1,
+                "title": "Cha Cha Cha",
+                "displayName": "Bruno Mars",
+                "runningTime": ""
+            },
+            {
+                "trackId": 3,
+                "trackNumber": 3,
+                "discNumber": 1,
+                "title": "I Just Might",
+                "displayName": "Bruno Mars",
+                "runningTime": ""
+            },
+            {
+                "trackId": 4,
+                "trackNumber": 4,
+                "discNumber": 1,
+                "title": "God Was Showing Off",
+                "displayName": "Bruno Mars",
+                "runningTime": ""
+            },
+            {
+                "trackId": 5,
+                "trackNumber": 5,
+                "discNumber": 1,
+                "title": "Why You Wanna Fight?",
+                "displayName": "Bruno Mars",
+                "runningTime": ""
+            },
+            {
+                "trackId": 6,
+                "trackNumber": 6,
+                "discNumber": 1,
+                "title": "On My Soul",
+                "displayName": "Bruno Mars",
+                "runningTime": ""
+            },
+            {
+                "trackId": 7,
+                "trackNumber": 7,
+                "discNumber": 1,
+                "title": "Something Serious",
+                "displayName": "Bruno Mars",
+                "runningTime": ""
+            },
+            {
+                "trackId": 8,
+                "trackNumber": 8,
+                "discNumber": 1,
+                "title": "Nothing Left",
+                "displayName": "Bruno Mars",
+                "runningTime": ""
+            },
+            {
+                "trackId": 9,
+                "trackNumber": 9,
+                "discNumber": 1,
+                "title": "Dance With Me",
+                "displayName": "Bruno Mars",
+                "runningTime": ""
+            }
+        ],
+        "breadcrumbDetails": [
+            {
+                "facetId": 126,
+                "description": "Vinyl",
+                "facetQuery": "01126",
+                "menuLevel": 0,
+                "url": "/Search?fq=01126"
+            },
+            {
+                "facetId": 240,
+                "description": "Rock/Pop",
+                "facetQuery": "01126-31240",
+                "menuLevel": 1,
+                "url": "/Search?fq=01126-31240"
+            }
+        ],
+        "runningTime": "",
+        "synopsis": null,
+        "artists": [
+            {
+                "role": "Artist",
+                "name": "Bruno Mars"
+            }
+        ],
+        "otherContributors": []
+    },
+    {
+        "title": "Locket",
+        "price": 25.99,
+        "netPrice": 25.99,
+        "percentDiscount": 0,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "Third studio album by the American singer-songwriter, featuring the singles 'Make You Mine', 'Yes Baby' and 'Bittersweet'. About the album, she stated: 'After writing the album, it feels like each song lives within this metaphorical locket for safekeeping. Each album feels like an era and once the albums are out in the world, the chapter for me, usually with what I wrote about, is closed'.",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Vinyl / 12\" Album",
+        "productCode": "0198029332216",
+        "productId": 15930638,
+        "productTypeId": 7,
+        "productTypeDescription": "Vinyl",
+        "imageLocation": "//whs.dmmserver.com/media/356/01980293/0198029332216.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/01980293/0198029332216.jpg",
+                "medium": "//whs.dmmserver.com/media/356/01980293/0198029332216.jpg",
+                "large": "//whs.dmmserver.com/media/640/01980293/0198029332216.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "Third studio album by the American singer-songwriter, featuring the singles 'Make You Mine', 'Yes Baby' and 'Bittersweet'. About the album, she stated: 'After writing the album, it feels like ...",
+        "urlTrailer": null,
+        "stockUnits": 12,
+        "isLimitedStock": false,
+        "starRating": 0,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Madison Beer",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2026-01-16T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "distributorName": "RCA",
+        "diskCount": 1,
+        "mainCategory": "Rock/Pop",
+        "subCategory": "Pop",
+        "isCompilation": false,
+        "isExplicitLyrics": false,
+        "genreFacetQuery": "01126-31240",
+        "musicContributors": [
+            {
+                "role": "Artist",
+                "name": "Madison Beer"
+            }
+        ],
+        "musicTrackLists": [
+            {
+                "trackId": 1,
+                "trackNumber": 1,
+                "discNumber": 1,
+                "title": "Locket Theme",
+                "displayName": "Madison Beer",
+                "runningTime": "1.28"
+            },
+            {
+                "trackId": 2,
+                "trackNumber": 2,
+                "discNumber": 1,
+                "title": "Yes Baby",
+                "displayName": "Madison Beer",
+                "runningTime": "2.55"
+            },
+            {
+                "trackId": 3,
+                "trackNumber": 3,
+                "discNumber": 1,
+                "title": "Angel Wings",
+                "displayName": "Madison Beer",
+                "runningTime": "4.04"
+            },
+            {
+                "trackId": 4,
+                "trackNumber": 4,
+                "discNumber": 1,
+                "title": "For the Night",
+                "displayName": "Madison Beer",
+                "runningTime": "3.08"
+            },
+            {
+                "trackId": 5,
+                "trackNumber": 5,
+                "discNumber": 1,
+                "title": "Bad Enough",
+                "displayName": "Madison Beer",
+                "runningTime": "3.42"
+            },
+            {
+                "trackId": 6,
+                "trackNumber": 6,
+                "discNumber": 1,
+                "title": "Healthy Habit",
+                "displayName": "Madison Beer",
+                "runningTime": "1.56"
+            },
+            {
+                "trackId": 7,
+                "trackNumber": 7,
+                "discNumber": 1,
+                "title": "You're Still Everything",
+                "displayName": "Madison Beer",
+                "runningTime": "3.29"
+            },
+            {
+                "trackId": 8,
+                "trackNumber": 8,
+                "discNumber": 1,
+                "title": "Bittersweet",
+                "displayName": "Madison Beer",
+                "runningTime": "3.22"
+            },
+            {
+                "trackId": 9,
+                "trackNumber": 9,
+                "discNumber": 1,
+                "title": "Complexity",
+                "displayName": "Madison Beer",
+                "runningTime": "2.37"
+            },
+            {
+                "trackId": 10,
+                "trackNumber": 10,
+                "discNumber": 1,
+                "title": "Make You Mine",
+                "displayName": "Madison Beer",
+                "runningTime": "3.41"
+            },
+            {
+                "trackId": 11,
+                "trackNumber": 11,
+                "discNumber": 1,
+                "title": "Nothing at All",
+                "displayName": "Madison Beer",
+                "runningTime": "3.08"
+            }
+        ],
+        "breadcrumbDetails": [
+            {
+                "facetId": 126,
+                "description": "Vinyl",
+                "facetQuery": "01126",
+                "menuLevel": 0,
+                "url": "/Search?fq=01126"
+            },
+            {
+                "facetId": 240,
+                "description": "Rock/Pop",
+                "facetQuery": "01126-31240",
+                "menuLevel": 1,
+                "url": "/Search?fq=01126-31240"
+            }
+        ],
+        "runningTime": "",
+        "synopsis": null,
+        "artists": [
+            {
+                "role": "Artist",
+                "name": "Madison Beer"
+            }
+        ],
+        "otherContributors": []
+    },
+    {
+        "title": "The Mountain",
+        "price": 28.99,
+        "netPrice": 28.99,
+        "percentDiscount": 0,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "'The Mountain' is Gorillaz 9th studio album. The album is a collection of 15 tracks featuring artists and collaborators including: Ajay Prasanna, Anoushka Shankar, Asha Bhosle, Asha Puthli, Bizarrap, Black Thought, Gruff Rhys, Idles, Jalen Ngonda, Johnny Marr, Kara Jackson, Omar Souleyman, Paul Simonon, Sparks, Trueno and Yasiin Bey; as well as the voices of Bobby Womack, Dave Jolicoeur, Dennis Hopper, Mark E. Smith, Proof and Tony Allen. Produced by Gorillaz, James Ford, Samuel Egglenton, Remi Kabaka Jr. and Bizarrap (Orange County). 'The Mountain' was recorded in London, Devon, Miami, Jaipur, Mumbai, New Delhi and Rishikesh; and features artists performing in five languages: Arabic, English, Hindi, Spanish and Yoruba.",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Vinyl / 12\" Album",
+        "productCode": "0199538688146",
+        "productId": 15871839,
+        "productTypeId": 7,
+        "productTypeDescription": "Vinyl",
+        "imageLocation": "//whs.dmmserver.com/media/356/01995386/0199538688146.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/01995386/0199538688146.jpg",
+                "medium": "//whs.dmmserver.com/media/356/01995386/0199538688146.jpg",
+                "large": "//whs.dmmserver.com/media/640/01995386/0199538688146.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "'The Mountain' is Gorillaz 9th studio album. The album is a collection of 15 tracks featuring artists and collaborators including: Ajay Prasanna, Anoushka Shankar, Asha Bhosle, Asha Puthli, ...",
+        "urlTrailer": null,
+        "stockUnits": 42,
+        "isLimitedStock": false,
+        "starRating": 0,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Gorillaz",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2026-02-27T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "distributorName": "Kong",
+        "diskCount": 2,
+        "mainCategory": "Rock/Pop",
+        "subCategory": "Electronic",
+        "isCompilation": false,
+        "isExplicitLyrics": false,
+        "genreFacetQuery": "01126-31240",
+        "musicContributors": [
+            {
+                "role": "Artist",
+                "name": "Gorillaz"
+            }
+        ],
+        "musicTrackLists": [
+            {
+                "trackId": 1,
+                "trackNumber": 1,
+                "discNumber": 1,
+                "title": "The Mountain (Feat. Dennis Hopper, Ajay Prasanna, Anoushka Shankar, Amaan & Ayaan Ali Bangash)",
+                "displayName": "Gorillaz",
+                "runningTime": "4.50"
+            },
+            {
+                "trackId": 2,
+                "trackNumber": 2,
+                "discNumber": 1,
+                "title": "The Moon Cave (Feat. Asha Puthli, Bobby Womack, Dave Jolicoeur, Jalen Ngonda & Black Thought)",
+                "displayName": "Gorillaz",
+                "runningTime": "4.57"
+            },
+            {
+                "trackId": 3,
+                "trackNumber": 3,
+                "discNumber": 1,
+                "title": "The Happy Dictator (Feat. Sparks)",
+                "displayName": "Gorillaz",
+                "runningTime": "4.44"
+            },
+            {
+                "trackId": 4,
+                "trackNumber": 4,
+                "discNumber": 1,
+                "title": "The Hardest Thing (Feat. Tony Allen)",
+                "displayName": "Gorillaz",
+                "runningTime": "2.18"
+            },
+            {
+                "trackId": 5,
+                "trackNumber": 5,
+                "discNumber": 1,
+                "title": "Orange County (Feat. Bizarrap, Kara Jackson & Anoushka Shankar)",
+                "displayName": "Gorillaz",
+                "runningTime": "3.28"
+            },
+            {
+                "trackId": 6,
+                "trackNumber": 6,
+                "discNumber": 1,
+                "title": "The God of Lying (Feat. IDLES)",
+                "displayName": "Gorillaz",
+                "runningTime": "3.09"
+            },
+            {
+                "trackId": 7,
+                "trackNumber": 7,
+                "discNumber": 1,
+                "title": "The Empty Dream Machine (Feat. Black Thought, Johnny Marr & Anoushka Shankar)",
+                "displayName": "Gorillaz",
+                "runningTime": "5.40"
+            },
+            {
+                "trackId": 8,
+                "trackNumber": 1,
+                "discNumber": 2,
+                "title": "The Manifesto (Feat. Trueno & Proof)",
+                "displayName": "Gorillaz",
+                "runningTime": "7.19"
+            },
+            {
+                "trackId": 9,
+                "trackNumber": 2,
+                "discNumber": 2,
+                "title": "The Plastic Guru (Feat. Johnny Marr & Anoushka Shankar)",
+                "displayName": "Gorillaz",
+                "runningTime": "3.14"
+            },
+            {
+                "trackId": 10,
+                "trackNumber": 3,
+                "discNumber": 2,
+                "title": "Delirium (Feat. Mark E. Smith)",
+                "displayName": "Gorillaz",
+                "runningTime": "3.52"
+            },
+            {
+                "trackId": 11,
+                "trackNumber": 4,
+                "discNumber": 2,
+                "title": "Damascus (Feat. Omar Souleyman & Yasiin Bey)",
+                "displayName": "Gorillaz",
+                "runningTime": "4.04"
+            },
+            {
+                "trackId": 12,
+                "trackNumber": 5,
+                "discNumber": 2,
+                "title": "The Shadowy Light (Feat. Asha Bhosle, Gruff Rhys, Ajay Prasanna, Amaan & Ayaan Ali Bangash)",
+                "displayName": "Gorillaz",
+                "runningTime": "5.39"
+            },
+            {
+                "trackId": 13,
+                "trackNumber": 6,
+                "discNumber": 2,
+                "title": "Casablanca (Feat. Paul Simonon & Johnny Marr)",
+                "displayName": "Gorillaz",
+                "runningTime": "3.46"
+            },
+            {
+                "trackId": 14,
+                "trackNumber": 7,
+                "discNumber": 2,
+                "title": "The Sweet Prince (Feat. Ajay Prasanna, Johnny Marr & Anoushka Shankar)",
+                "displayName": "Gorillaz",
+                "runningTime": "4.33"
+            },
+            {
+                "trackId": 15,
+                "trackNumber": 8,
+                "discNumber": 2,
+                "title": "The Sad God (Feat. Black Thought, Ajay Prasanna & Anoushka Shankar)",
+                "displayName": "Gorillaz",
+                "runningTime": "4.49"
+            }
+        ],
+        "breadcrumbDetails": [
+            {
+                "facetId": 126,
+                "description": "Vinyl",
+                "facetQuery": "01126",
+                "menuLevel": 0,
+                "url": "/Search?fq=01126"
+            },
+            {
+                "facetId": 240,
+                "description": "Rock/Pop",
+                "facetQuery": "01126-31240",
+                "menuLevel": 1,
+                "url": "/Search?fq=01126-31240"
+            }
+        ],
+        "runningTime": "",
+        "synopsis": null,
+        "artists": [
+            {
+                "role": "Artist",
+                "name": "Gorillaz"
+            }
+        ],
+        "otherContributors": []
+    },
+    {
+        "title": "Michael: Songs from the Motion Picture",
+        "price": 28.99,
+        "netPrice": 28.99,
+        "percentDiscount": 0,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "'Michael: Songs From the Motion Picture' is the official companion album to the 2026 biopic, 'Michael'. The album highlights 13 songs showcased in the film, spanning from The Jackson 5 to The Jacksons to Michael's chart-topping solo success with 'Off the Wall' and 'Thriller'. The collection includes smash hits like 'Billie Jean', 'Don't Stop 'Til You Get Enough', 'Human Nature' and more.",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Vinyl / 12\" Album",
+        "productCode": "0199584152912",
+        "productId": 16011323,
+        "productTypeId": 7,
+        "productTypeDescription": "Vinyl",
+        "imageLocation": "//whs.dmmserver.com/media/356/01995841/0199584152912.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/01995841/0199584152912.jpg",
+                "medium": "//whs.dmmserver.com/media/356/01995841/0199584152912.jpg",
+                "large": "//whs.dmmserver.com/media/640/01995841/0199584152912.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "'Michael: Songs From the Motion Picture' is the official companion album to the 2026 biopic, 'Michael'. The album highlights 13 songs showcased in the film, spanning from The Jackson 5 to The ...",
+        "urlTrailer": null,
+        "stockUnits": 20,
+        "isLimitedStock": false,
+        "starRating": 0,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Michael Jackson",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2026-04-24T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "distributorName": "CMG",
+        "diskCount": 2,
+        "mainCategory": "Soundtracks",
+        "subCategory": "Original Soundtrack",
+        "isCompilation": false,
+        "isExplicitLyrics": false,
+        "genreFacetQuery": "01126-31241",
+        "musicContributors": [
+            {
+                "role": "Artist",
+                "name": "Michael Jackson"
+            }
+        ],
+        "musicTrackLists": [
+            {
+                "trackId": 1,
+                "trackNumber": 1,
+                "discNumber": 1,
+                "title": "I'll Be There",
+                "displayName": "The Jackson 5",
+                "runningTime": ""
+            },
+            {
+                "trackId": 2,
+                "trackNumber": 2,
+                "discNumber": 1,
+                "title": "Never Can Say Goodbye",
+                "displayName": "The Jackson 5",
+                "runningTime": ""
+            },
+            {
+                "trackId": 3,
+                "trackNumber": 3,
+                "discNumber": 1,
+                "title": "Who's Lovin' You",
+                "displayName": "The Jackson 5",
+                "runningTime": ""
+            },
+            {
+                "trackId": 4,
+                "trackNumber": 4,
+                "discNumber": 1,
+                "title": "Medley: I Want You Back/ABC/The Love You Save",
+                "displayName": "The Jacksons",
+                "runningTime": ""
+            },
+            {
+                "trackId": 5,
+                "trackNumber": 5,
+                "discNumber": 1,
+                "title": "Ben",
+                "displayName": "The Jacksons",
+                "runningTime": ""
+            },
+            {
+                "trackId": 6,
+                "trackNumber": 6,
+                "discNumber": 1,
+                "title": "Don't Stop 'Til You Get Enough",
+                "displayName": "Michael Jackson",
+                "runningTime": ""
+            },
+            {
+                "trackId": 7,
+                "trackNumber": 7,
+                "discNumber": 1,
+                "title": "Beat It",
+                "displayName": "Michael Jackson",
+                "runningTime": ""
+            },
+            {
+                "trackId": 8,
+                "trackNumber": 1,
+                "discNumber": 2,
+                "title": "Thriller",
+                "displayName": "Michael Jackson",
+                "runningTime": ""
+            },
+            {
+                "trackId": 9,
+                "trackNumber": 2,
+                "discNumber": 2,
+                "title": "Billie Jean",
+                "displayName": "Michael Jackson",
+                "runningTime": ""
+            },
+            {
+                "trackId": 10,
+                "trackNumber": 3,
+                "discNumber": 2,
+                "title": "Wanna Be Startin' Somethin'",
+                "displayName": "Michael Jackson",
+                "runningTime": ""
+            },
+            {
+                "trackId": 11,
+                "trackNumber": 4,
+                "discNumber": 2,
+                "title": "Human Nature",
+                "displayName": "Michael Jackson",
+                "runningTime": ""
+            },
+            {
+                "trackId": 12,
+                "trackNumber": 5,
+                "discNumber": 2,
+                "title": "Working Day and Night",
+                "displayName": "Michael Jackson",
+                "runningTime": ""
+            },
+            {
+                "trackId": 13,
+                "trackNumber": 6,
+                "discNumber": 2,
+                "title": "Bad",
+                "displayName": "Michael Jackson",
+                "runningTime": ""
+            }
+        ],
+        "breadcrumbDetails": [
+            {
+                "facetId": 126,
+                "description": "Vinyl",
+                "facetQuery": "01126",
+                "menuLevel": 0,
+                "url": "/Search?fq=01126"
+            },
+            {
+                "facetId": 241,
+                "description": "Soundtracks",
+                "facetQuery": "01126-31241",
+                "menuLevel": 1,
+                "url": "/Search?fq=01126-31241"
+            }
+        ],
+        "runningTime": "",
+        "synopsis": null,
+        "artists": [
+            {
+                "role": "Artist",
+                "name": "Michael Jackson"
+            }
+        ],
+        "otherContributors": []
+    },
+    {
+        "title": "Queen II",
+        "price": 32.99,
+        "netPrice": 32.99,
+        "percentDiscount": 0,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "Over half a century after it set them on the path to superstardom, Queen's regal second album, 'Queen II', has been remixed, remastered and expanded.  Arguably the heaviest Queen album, 'Queen II' was originally released in 1974 and widely heralded as their first true masterpiece. With Brian May and Roger Taylor as executive producers, the album has been stunningly mixed by the team of Justin Shirley-Smith, Joshua J Macrae and Kris Fredriksson.",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Vinyl / 12\" Album (Limited Edition)",
+        "productCode": "0602478438523",
+        "productId": 15992074,
+        "productTypeId": 7,
+        "productTypeDescription": "Vinyl",
+        "imageLocation": "//whs.dmmserver.com/media/356/06024784/0602478438523.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/06024784/0602478438523.jpg",
+                "medium": "//whs.dmmserver.com/media/356/06024784/0602478438523.jpg",
+                "large": "//whs.dmmserver.com/media/640/06024784/0602478438523.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "Over half a century after it set them on the path to superstardom, Queen's regal second album, 'Queen II', has been remixed, remastered and expanded.  Arguably the heaviest Queen album, 'Queen ...",
+        "urlTrailer": null,
+        "stockUnits": 13,
+        "isLimitedStock": false,
+        "starRating": 0,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Queen",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2026-03-27T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "distributorName": "EMI",
+        "diskCount": 1,
+        "mainCategory": "Rock/Pop",
+        "subCategory": "Rock",
+        "isCompilation": false,
+        "isExplicitLyrics": false,
+        "genreFacetQuery": "01126-31240",
+        "musicContributors": [],
+        "musicTrackLists": [
+            {
+                "trackId": 1,
+                "trackNumber": 1,
+                "discNumber": 1,
+                "title": "Procession (2026 Mix)",
+                "displayName": "Queen",
+                "runningTime": "1.13"
+            },
+            {
+                "trackId": 2,
+                "trackNumber": 2,
+                "discNumber": 1,
+                "title": "Father to Son (2026 Mix)",
+                "displayName": "Queen",
+                "runningTime": "6.14"
+            },
+            {
+                "trackId": 3,
+                "trackNumber": 3,
+                "discNumber": 1,
+                "title": "White Queen (As It Began) [2026 Mix]",
+                "displayName": "Queen",
+                "runningTime": "4.36"
+            },
+            {
+                "trackId": 4,
+                "trackNumber": 4,
+                "discNumber": 1,
+                "title": "Some Day One Day (2026 Mix)",
+                "displayName": "Queen",
+                "runningTime": "4.22"
+            },
+            {
+                "trackId": 5,
+                "trackNumber": 5,
+                "discNumber": 1,
+                "title": "The Loser in the End (2026 Mix)",
+                "displayName": "Queen",
+                "runningTime": "4.04"
+            },
+            {
+                "trackId": 6,
+                "trackNumber": 6,
+                "discNumber": 1,
+                "title": "Ogre Battle (2026 Mix)",
+                "displayName": "Queen",
+                "runningTime": "4.08"
+            },
+            {
+                "trackId": 7,
+                "trackNumber": 7,
+                "discNumber": 1,
+                "title": "The Fairy Teller's Master-stroke (2026 Mix)",
+                "displayName": "Queen",
+                "runningTime": "2.41"
+            },
+            {
+                "trackId": 8,
+                "trackNumber": 8,
+                "discNumber": 1,
+                "title": "Nevermore (2026 Mix)",
+                "displayName": "Queen",
+                "runningTime": "1.19"
+            },
+            {
+                "trackId": 9,
+                "trackNumber": 9,
+                "discNumber": 1,
+                "title": "The March of the Black Queen (2026 Mix)",
+                "displayName": "Queen",
+                "runningTime": "6.34"
+            },
+            {
+                "trackId": 10,
+                "trackNumber": 10,
+                "discNumber": 1,
+                "title": "Funny How Love Is (2026 Mix)",
+                "displayName": "Queen",
+                "runningTime": "2.50"
+            },
+            {
+                "trackId": 11,
+                "trackNumber": 11,
+                "discNumber": 1,
+                "title": "Seven Seas of Rhye (2026 Mix)",
+                "displayName": "Queen",
+                "runningTime": "2.50"
+            }
+        ],
+        "breadcrumbDetails": [
+            {
+                "facetId": 126,
+                "description": "Vinyl",
+                "facetQuery": "01126",
+                "menuLevel": 0,
+                "url": "/Search?fq=01126"
+            },
+            {
+                "facetId": 240,
+                "description": "Rock/Pop",
+                "facetQuery": "01126-31240",
+                "menuLevel": 1,
+                "url": "/Search?fq=01126-31240"
+            }
+        ],
+        "runningTime": "",
+        "synopsis": null,
+        "artists": [],
+        "otherContributors": []
+    },
+    {
+        "title": "Californication",
+        "price": 26.99,
+        "netPrice": 26.99,
+        "percentDiscount": 0,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "Seventh studio album by the American rock band. marked the return of John Frusciante, who had previously appeared on 'Mother's Milk' and 'Blood Sugar Sex Magik', to replace Dave Navarro as the band's guitarist. Frusciante's return was credited with changing the band's sound altogether, producing a notable shift in style from the music recorded with Navarro. 'Californication' is the Chili Peppers' most commercially successful studio release internationally, with over 15 million copies sold worldwide.",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Vinyl / 12\" Album",
+        "productCode": "0093624738619",
+        "productId": 15181679,
+        "productTypeId": 7,
+        "productTypeDescription": "Vinyl",
+        "imageLocation": "//whs.dmmserver.com/media/356/00936247/0093624738619.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/00936247/0093624738619.jpg",
+                "medium": "//whs.dmmserver.com/media/356/00936247/0093624738619.jpg",
+                "large": "//whs.dmmserver.com/media/640/00936247/0093624738619.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "Seventh studio album by the American rock band. marked the return of John Frusciante, who had previously appeared on 'Mother's Milk' and 'Blood Sugar Sex Magik', to replace Dave Navarro as the ...",
+        "urlTrailer": null,
+        "stockUnits": 66,
+        "isLimitedStock": false,
+        "starRating": 0,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Red Hot Chili Peppers",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2014-07-31T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "distributorName": "Warner Bros Records",
+        "diskCount": 2,
+        "mainCategory": "Rock/Pop",
+        "subCategory": "Rock",
+        "isCompilation": false,
+        "isExplicitLyrics": false,
+        "genreFacetQuery": "01126-31240",
+        "musicContributors": [],
+        "musicTrackLists": [
+            {
+                "trackId": 1,
+                "trackNumber": 1,
+                "discNumber": 1,
+                "title": "Around the World",
+                "displayName": "Red Hot Chili Peppers",
+                "runningTime": "3.59"
+            },
+            {
+                "trackId": 2,
+                "trackNumber": 2,
+                "discNumber": 1,
+                "title": "Parallel Universe",
+                "displayName": "Red Hot Chili Peppers",
+                "runningTime": "4.30"
+            },
+            {
+                "trackId": 3,
+                "trackNumber": 3,
+                "discNumber": 1,
+                "title": "Scar Tissue",
+                "displayName": "Red Hot Chili Peppers",
+                "runningTime": "3.38"
+            },
+            {
+                "trackId": 4,
+                "trackNumber": 4,
+                "discNumber": 1,
+                "title": "Otherside",
+                "displayName": "Red Hot Chili Peppers",
+                "runningTime": "4.16"
+            },
+            {
+                "trackId": 5,
+                "trackNumber": 5,
+                "discNumber": 1,
+                "title": "Get On Top",
+                "displayName": "Red Hot Chili Peppers",
+                "runningTime": "3.18"
+            },
+            {
+                "trackId": 6,
+                "trackNumber": 6,
+                "discNumber": 1,
+                "title": "Californication",
+                "displayName": "Red Hot Chili Peppers",
+                "runningTime": "5.22"
+            },
+            {
+                "trackId": 7,
+                "trackNumber": 7,
+                "discNumber": 1,
+                "title": "Easily",
+                "displayName": "Red Hot Chili Peppers",
+                "runningTime": "3.51"
+            },
+            {
+                "trackId": 8,
+                "trackNumber": 8,
+                "discNumber": 1,
+                "title": "Porcelain",
+                "displayName": "Red Hot Chili Peppers",
+                "runningTime": "2.44"
+            },
+            {
+                "trackId": 9,
+                "trackNumber": 9,
+                "discNumber": 1,
+                "title": "Emit Remmus",
+                "displayName": "Red Hot Chili Peppers",
+                "runningTime": "4.00"
+            },
+            {
+                "trackId": 10,
+                "trackNumber": 10,
+                "discNumber": 1,
+                "title": "I Like Dirt",
+                "displayName": "Red Hot Chili Peppers",
+                "runningTime": "2.38"
+            },
+            {
+                "trackId": 11,
+                "trackNumber": 11,
+                "discNumber": 1,
+                "title": "This Velvet Glove",
+                "displayName": "Red Hot Chili Peppers",
+                "runningTime": "3.45"
+            },
+            {
+                "trackId": 12,
+                "trackNumber": 12,
+                "discNumber": 1,
+                "title": "Savior",
+                "displayName": "Red Hot Chili Peppers",
+                "runningTime": "4.53"
+            },
+            {
+                "trackId": 13,
+                "trackNumber": 13,
+                "discNumber": 1,
+                "title": "Purple Stain",
+                "displayName": "Red Hot Chili Peppers",
+                "runningTime": "4.13"
+            },
+            {
+                "trackId": 14,
+                "trackNumber": 14,
+                "discNumber": 1,
+                "title": "Right On Time",
+                "displayName": "Red Hot Chili Peppers",
+                "runningTime": "1.53"
+            },
+            {
+                "trackId": 15,
+                "trackNumber": 15,
+                "discNumber": 1,
+                "title": "Road Trippin'",
+                "displayName": "Red Hot Chili Peppers",
+                "runningTime": "3.26"
+            }
+        ],
+        "breadcrumbDetails": [
+            {
+                "facetId": 126,
+                "description": "Vinyl",
+                "facetQuery": "01126",
+                "menuLevel": 0,
+                "url": "/Search?fq=01126"
+            },
+            {
+                "facetId": 240,
+                "description": "Rock/Pop",
+                "facetQuery": "01126-31240",
+                "menuLevel": 1,
+                "url": "/Search?fq=01126-31240"
+            }
+        ],
+        "runningTime": "56.20",
+        "synopsis": null,
+        "artists": [],
+        "otherContributors": []
+    },
+    {
+        "title": "Currents",
+        "price": 32.99,
+        "netPrice": 32.99,
+        "percentDiscount": 0,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "Third studio album by the Australian psychedelic rock band. Debuting at #3 in the UK Albums Chart, the album features the singles 'Let It Happen', ''Cause I'm a Man', 'Disciples' and 'Eventually'.",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Vinyl / 12\" Album",
+        "productCode": "0602547306777",
+        "productId": 15214789,
+        "productTypeId": 7,
+        "productTypeDescription": "Vinyl",
+        "imageLocation": "//whs.dmmserver.com/media/356/06025473/0602547306777.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/06025473/0602547306777.jpg",
+                "medium": "//whs.dmmserver.com/media/356/06025473/0602547306777.jpg",
+                "large": "//whs.dmmserver.com/media/640/06025473/0602547306777.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "Third studio album by the Australian psychedelic rock band. Debuting at #3 in the UK Albums Chart, the album features the singles 'Let It Happen', ''Cause I'm a Man', 'Disciples' and 'Eventually'.",
+        "urlTrailer": null,
+        "stockUnits": 31,
+        "isLimitedStock": false,
+        "starRating": 0,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Tame Impala",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2015-07-17T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "distributorName": "Fiction",
+        "diskCount": 2,
+        "mainCategory": "Rock/Pop",
+        "subCategory": "Indie/Alternative",
+        "isCompilation": false,
+        "isExplicitLyrics": false,
+        "genreFacetQuery": "01126-31240",
+        "musicContributors": [
+            {
+                "role": "Artist",
+                "name": "Tame Impala"
+            }
+        ],
+        "musicTrackLists": [
+            {
+                "trackId": 1,
+                "trackNumber": 1,
+                "discNumber": 1,
+                "title": "Let It Happen",
+                "displayName": "Tame Impala",
+                "runningTime": "7.46"
+            },
+            {
+                "trackId": 2,
+                "trackNumber": 2,
+                "discNumber": 1,
+                "title": "Nangs",
+                "displayName": "Tame Impala",
+                "runningTime": "1.47"
+            },
+            {
+                "trackId": 3,
+                "trackNumber": 3,
+                "discNumber": 1,
+                "title": "The Moment",
+                "displayName": "Tame Impala",
+                "runningTime": "4.15"
+            },
+            {
+                "trackId": 4,
+                "trackNumber": 4,
+                "discNumber": 1,
+                "title": "Yes I'm Changing",
+                "displayName": "Tame Impala",
+                "runningTime": "4.30"
+            },
+            {
+                "trackId": 5,
+                "trackNumber": 5,
+                "discNumber": 1,
+                "title": "Eventually",
+                "displayName": "Tame Impala",
+                "runningTime": "5.19"
+            },
+            {
+                "trackId": 6,
+                "trackNumber": 6,
+                "discNumber": 1,
+                "title": "Gossip",
+                "displayName": "Tame Impala",
+                "runningTime": "0.55"
+            },
+            {
+                "trackId": 7,
+                "trackNumber": 7,
+                "discNumber": 1,
+                "title": "The Less I Know the Better",
+                "displayName": "Tame Impala",
+                "runningTime": "3.38"
+            },
+            {
+                "trackId": 8,
+                "trackNumber": 8,
+                "discNumber": 1,
+                "title": "Past Life",
+                "displayName": "Tame Impala",
+                "runningTime": "3.47"
+            },
+            {
+                "trackId": 9,
+                "trackNumber": 9,
+                "discNumber": 1,
+                "title": "Disciples",
+                "displayName": "Tame Impala",
+                "runningTime": "1.48"
+            },
+            {
+                "trackId": 10,
+                "trackNumber": 10,
+                "discNumber": 1,
+                "title": "Cause I'm a Man",
+                "displayName": "Tame Impala",
+                "runningTime": "4.01"
+            },
+            {
+                "trackId": 11,
+                "trackNumber": 11,
+                "discNumber": 1,
+                "title": "Reality in Motion",
+                "displayName": "Tame Impala",
+                "runningTime": "4.12"
+            },
+            {
+                "trackId": 12,
+                "trackNumber": 12,
+                "discNumber": 1,
+                "title": "Love/Paranoia",
+                "displayName": "Tame Impala",
+                "runningTime": "3.06"
+            },
+            {
+                "trackId": 13,
+                "trackNumber": 13,
+                "discNumber": 1,
+                "title": "New Person, Same Old Mistakes",
+                "displayName": "Tame Impala",
+                "runningTime": "6.02"
+            }
+        ],
+        "breadcrumbDetails": [
+            {
+                "facetId": 126,
+                "description": "Vinyl",
+                "facetQuery": "01126",
+                "menuLevel": 0,
+                "url": "/Search?fq=01126"
+            },
+            {
+                "facetId": 240,
+                "description": "Rock/Pop",
+                "facetQuery": "01126-31240",
+                "menuLevel": 1,
+                "url": "/Search?fq=01126-31240"
+            }
+        ],
+        "runningTime": "51.06",
+        "synopsis": null,
+        "artists": [
+            {
+                "role": "Artist",
+                "name": "Tame Impala"
+            }
+        ],
+        "otherContributors": []
+    },
+    {
+        "title": "Sweetener",
+        "price": 31.99,
+        "netPrice": 31.99,
+        "percentDiscount": 0,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "The fourth studio album by the American singer. Features the singles 'No Tears Left to Cry', 'God Is a Woman' and 'Breathin'.",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Vinyl / 12\" Album",
+        "productCode": "0602577005954",
+        "productId": 15207687,
+        "productTypeId": 7,
+        "productTypeDescription": "Vinyl",
+        "imageLocation": "//whs.dmmserver.com/media/356/06025770/0602577005954.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/06025770/0602577005954.jpg",
+                "medium": "//whs.dmmserver.com/media/356/06025770/0602577005954.jpg",
+                "large": "//whs.dmmserver.com/media/640/06025770/0602577005954.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "The fourth studio album by the American singer. Features the singles 'No Tears Left to Cry', 'God Is a Woman' and 'Breathin'.",
+        "urlTrailer": null,
+        "stockUnits": 52,
+        "isLimitedStock": false,
+        "starRating": 0,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Ariana Grande",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2018-10-26T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "distributorName": "Island Records",
+        "diskCount": 2,
+        "mainCategory": "Rock/Pop",
+        "subCategory": "Pop",
+        "isCompilation": false,
+        "isExplicitLyrics": true,
+        "genreFacetQuery": "01126-31240",
+        "musicContributors": [
+            {
+                "role": "Artist",
+                "name": "Ariana Grande"
+            }
+        ],
+        "musicTrackLists": [
+            {
+                "trackId": 1,
+                "trackNumber": 1,
+                "discNumber": 1,
+                "title": "Raindrops (An Angel Cried)",
+                "displayName": "Ariana Grande",
+                "runningTime": "0.37"
+            },
+            {
+                "trackId": 2,
+                "trackNumber": 2,
+                "discNumber": 1,
+                "title": "Blazed (Feat. Pharrell Williams)",
+                "displayName": "Ariana Grande",
+                "runningTime": "3.16"
+            },
+            {
+                "trackId": 3,
+                "trackNumber": 3,
+                "discNumber": 1,
+                "title": "The Light Is Coming (Feat. Nicki Minaj)",
+                "displayName": "Ariana Grande",
+                "runningTime": "3.48"
+            },
+            {
+                "trackId": 4,
+                "trackNumber": 4,
+                "discNumber": 1,
+                "title": "R.E.M.",
+                "displayName": "Ariana Grande",
+                "runningTime": "4.05"
+            },
+            {
+                "trackId": 5,
+                "trackNumber": 5,
+                "discNumber": 1,
+                "title": "God Is a Woman",
+                "displayName": "Ariana Grande",
+                "runningTime": "3.17"
+            },
+            {
+                "trackId": 6,
+                "trackNumber": 6,
+                "discNumber": 1,
+                "title": "Sweetener",
+                "displayName": "Ariana Grande",
+                "runningTime": "3.28"
+            },
+            {
+                "trackId": 7,
+                "trackNumber": 7,
+                "discNumber": 1,
+                "title": "Successful",
+                "displayName": "Ariana Grande",
+                "runningTime": "3.47"
+            },
+            {
+                "trackId": 8,
+                "trackNumber": 8,
+                "discNumber": 1,
+                "title": "Everytime",
+                "displayName": "Ariana Grande",
+                "runningTime": "2.52"
+            },
+            {
+                "trackId": 9,
+                "trackNumber": 9,
+                "discNumber": 1,
+                "title": "Breathin'",
+                "displayName": "Ariana Grande",
+                "runningTime": "3.18"
+            },
+            {
+                "trackId": 10,
+                "trackNumber": 10,
+                "discNumber": 1,
+                "title": "No Tears Left to Cry",
+                "displayName": "Ariana Grande",
+                "runningTime": "3.25"
+            },
+            {
+                "trackId": 11,
+                "trackNumber": 11,
+                "discNumber": 1,
+                "title": "Borderline (Feat. Missy Elliott)",
+                "displayName": "Ariana Grande",
+                "runningTime": "2.57"
+            },
+            {
+                "trackId": 12,
+                "trackNumber": 12,
+                "discNumber": 1,
+                "title": "Better Off",
+                "displayName": "Ariana Grande",
+                "runningTime": "2.51"
+            },
+            {
+                "trackId": 13,
+                "trackNumber": 13,
+                "discNumber": 1,
+                "title": "Goodnight N Go",
+                "displayName": "Ariana Grande",
+                "runningTime": "3.09"
+            },
+            {
+                "trackId": 14,
+                "trackNumber": 14,
+                "discNumber": 1,
+                "title": "Pete Davidson",
+                "displayName": "Ariana Grande",
+                "runningTime": "1.13"
+            },
+            {
+                "trackId": 15,
+                "trackNumber": 15,
+                "discNumber": 1,
+                "title": "Get Well Soon",
+                "displayName": "Ariana Grande",
+                "runningTime": "5.22"
+            }
+        ],
+        "breadcrumbDetails": [
+            {
+                "facetId": 126,
+                "description": "Vinyl",
+                "facetQuery": "01126",
+                "menuLevel": 0,
+                "url": "/Search?fq=01126"
+            },
+            {
+                "facetId": 240,
+                "description": "Rock/Pop",
+                "facetQuery": "01126-31240",
+                "menuLevel": 1,
+                "url": "/Search?fq=01126-31240"
+            }
+        ],
+        "runningTime": "",
+        "synopsis": null,
+        "artists": [
+            {
+                "role": "Artist",
+                "name": "Ariana Grande"
+            }
+        ],
+        "otherContributors": []
+    }
+]

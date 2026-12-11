@@ -1,0 +1,13 @@
+@use "../../variables/components/forms" as *;
+@use "../../variables/config" as *;
+
+$accent-color: var(--#{$colorNamePrefix}primary) !default;
+
+/// Scoped
+$input-base-props: (
+  "color": $input-base-color,
+  "bg": $input-base-bg,
+  "fs": $input-base-fs,
+  "outline-color": $input-base-outline-color,
+  "outline-color-focused": $input-base-outline-color-focused,
+);

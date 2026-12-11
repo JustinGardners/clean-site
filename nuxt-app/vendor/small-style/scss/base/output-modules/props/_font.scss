@@ -1,0 +1,5 @@
+@use "../../mixins/rules/props/font" as font;
+
+@layer base.props {
+    @include font.output-font-props();
+}

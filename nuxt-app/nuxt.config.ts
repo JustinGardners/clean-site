@@ -39,7 +39,7 @@ export default defineNuxtConfig({
     optimizeDeps: {
       include: [
         'alpinejs',
-        'bootstrap',
+        'bootstrap/dist/js/bootstrap.esm.min.js',
         '@glidejs/glide',
       ]
     }    

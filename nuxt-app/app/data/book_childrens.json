@@ -1,0 +1,2329 @@
+[
+    {
+        "title": "Fearless",
+        "price": 9.99,
+        "netPrice": 7.49,
+        "percentDiscount": 25,
+        "showPercentDiscount": true,
+        "storeFrontCatalogueDescription": "<p>THE SIZZLING FINALE TO THE NO 1 BESTSELLING* ROMANTASY TRILOGY PHENOMENON!?Paedyn Gray and Kai Azer return to the Kingdom of Ilya... ?And Paedyn has a life-altering choice to make. Whatever she decides will determine her fate – and the fate of those around her – forever. ?In the ultimate battle of love and loyalty, who wins?Be swept away by the conclusion to the smash hit, romantasy trilogy that has taken the world by storm.</p><p>Powerless, Powerful, Reckless and Fearful available now.</p><p>Follow Lauren Roberts on TikTok and Instagram @LaurenRobertsLibrary*Powerless was UK YA number 1 on TCM w/e 1st June 2024 Praise for Powerless:‘Nothing short of epic’ Rosie Talbot, bestselling author of Sixteen Souls‘A thrilling fantasy with the most delicious slow-burn romance’ M.A.</p><p>Kuzniar, bestselling author of Midnight in Everwood‘[A] titillating debut’ Publishers Weekly‘A masterpiece’ Goodreads Reader Review‘Everyone needs to read it’ TikTok Review‘The BEST book I’ve read’ NetGalley Reader Review‘A sizzling slice of fantasy romance’ Booksellers Review</p>",
+        "catalogueDescription": "",
+        "richContentDescription": "",
+        "format": "Paperback / softback",
+        "productCode": "9781398551923",
+        "productId": 15871482,
+        "productTypeId": 1,
+        "productTypeDescription": "Book",
+        "imageLocation": "//whs.dmmserver.com/media/356/97813985/9781398551923.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/97813985/9781398551923.jpg",
+                "medium": "//whs.dmmserver.com/media/356/97813985/9781398551923.jpg",
+                "large": "//whs.dmmserver.com/media/640/97813985/9781398551923.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "THE SIZZLING FINALE TO THE NO 1 BESTSELLING* ROMANTASY TRILOGY PHENOMENON!?Paedyn Gray and Kai Azer return to the Kingdom of Ilya... ?And Paedyn has a life-altering choice to make. Whatever ...",
+        "urlTrailer": null,
+        "stockUnits": 789,
+        "isLimitedStock": false,
+        "starRating": 5,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Lauren Roberts",
+        "promotionId": 46,
+        "promotionBanner": null,
+        "promotionBadge": {
+            "imageUrl": "/Content/Pages/Promo Badges/25off-trending-books-768x40.jpg",
+            "linkUrl": "/books/trending-books"
+        },
+        "releaseDate": "2026-01-29T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "language": null,
+        "series": "The Powerless Trilogy",
+        "imprint": "Simon & Schuster Ltd",
+        "publisher": "Simon & Schuster Ltd",
+        "description": null,
+        "bindingCode": "P",
+        "authors": [
+            {
+                "name": "Lauren Roberts"
+            }
+        ],
+        "bic2Codes": [
+            {
+                "description": "Fantasy romance (Teenage)",
+                "code": "YFHR"
+            },
+            {
+                "description": "Romance",
+                "code": "YFM"
+            },
+            {
+                "description": "Personal & social issues: self-awareness & self-..",
+                "code": "YXL"
+            },
+            {
+                "description": "Personal & social issues: sexuality & relationsh..",
+                "code": "YXS"
+            }
+        ],
+        "promotionDescription": null,
+        "runTime": null,
+        "fileSize": null,
+        "editedBy": [],
+        "illustratedBy": [],
+        "readBy": [],
+        "alternativeFormats": [
+            {
+                "productCode": "9781398531277",
+                "productId": 11928050,
+                "productGroupId": 1,
+                "productTypeId": 1,
+                "productTypeDescription": "Book",
+                "title": "Fearless : The epic conclusion to the trilogy taking the world by storm! Volume 3",
+                "contributor": "Lauren Roberts",
+                "starRating": 5,
+                "imageLocation": "//whs.dmmserver.com/media/356/97813985/9781398531277.jpg",
+                "thumbLocation": "//whs.dmmserver.com/media/140/97813985/9781398531277.jpg",
+                "price": 16.99,
+                "netPrice": 16.14,
+                "isPreOrder": false,
+                "isSellable": true,
+                "isComingSoon": false,
+                "format": "Hardback",
+                "stockUnits": 528,
+                "releaseDate": "2025-04-08T00:00:00",
+                "stockStatus": null,
+                "reportDate": null,
+                "productCodeClassNames": [],
+                "isLimitedStock": false
+            },
+            {
+                "productCode": "9781398567139",
+                "productId": 16066949,
+                "productGroupId": 1,
+                "productTypeId": 1,
+                "productTypeDescription": "Book",
+                "title": "The Fearless : The addictive, slow-burn romance of the summer",
+                "contributor": "Lauren Roberts",
+                "starRating": 0,
+                "imageLocation": "//whs.dmmserver.com/media/356/97813985/9781398567139.jpg",
+                "thumbLocation": "//whs.dmmserver.com/media/140/97813985/9781398567139.jpg",
+                "price": 9.99,
+                "netPrice": 9.49,
+                "isPreOrder": false,
+                "isSellable": true,
+                "isComingSoon": false,
+                "format": "Paperback",
+                "stockUnits": 284,
+                "releaseDate": "2026-07-02T00:00:00",
+                "stockStatus": null,
+                "reportDate": null,
+                "productCodeClassNames": [],
+                "isLimitedStock": false
+            }
+        ],
+        "breadcrumbUrl": "/Search?fq=01120-1200001488-1214881560-1215601568-1215683632-1215601570-1214881489-1214891500-1214891502",
+        "containsKids": true
+    },
+    {
+        "title": "Diary of a Wimpy Kid: Hot Mess (Book 19)",
+        "price": 7.99,
+        "netPrice": 5.99,
+        "percentDiscount": 25,
+        "showPercentDiscount": true,
+        "storeFrontCatalogueDescription": "<p>THE ONE WITH THE AWKWARD SUMMER HOLIDAYThe nineteenth laugh-out-loud, fully-illustrated Diary of a Wimpy Kid book from #1 international bestselling author Jeff Kinney!</p><p>A global phenomenon with 300 million copies of the series sold worldwide!The pressure is building for Greg Heffley, who discovers that when you mix heaps of family, a tiny beach house, and sweltering heat, it’s a recipe for disaster.</p><p>Speaking of recipes - the secret ingredients behind Gramma’s famous meatballs have been closely guarded for years.</p><p>Can Greg unpack all of his family’s mysteries before their vacation is over? Or will he just stir the pot?This sidesplittingly relatable summer story is the funniest Wimpy Kid book yet!WHAT'S IN DIARY OF A WIMPY KID?50% words, 50% cartoons, 100% hilarious!Stories that all readers can't wait to get their hands onLaughter guaranteed!LOOK OUT FOR:Rowley Jefferson’s Awesome Friendly Spooky Stories 2 in August 2026!Diary of a Wimpy Kid: Fight or Flight (Book 21) in October 2026!Have you read all the DIARY OF A WIMPY KID series?Diary of a Wimpy KidDiary of a Wimpy Kid: Roderick RulesDiary of a Wimpy Kid: The Last StrawDiary of a Wimpy Kid: Dog DaysDiary of a Wimpy Kid: The Ugly TruthDiary of a Wimpy Kid: Cabin FeverDiary of a Wimpy Kid: The Third WheelDiary of a Wimpy Kid: Hard LuckDiary of a Wimpy Kid: The Long HaulDiary of a Wimpy Kid: Old SchoolDiary of a Wimpy Kid: Double DownDiary of a Wimpy Kid: The GetawayDiary of a Wimpy Kid: The MeltdownDiary of a Wimpy Kid: Wrecking BallDiary of a Wimpy Kid: The Deep EndDiary of a Wimpy Kid: Big ShotDiary of a Wimpy Kid: Diper OverlodeDiary of a Wimpy Kid: No BrainerDiary of a Wimpy Kid: Hot MessDiary of a Wimpy Kid: Partypooper</p>",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Paperback / softback",
+        "productCode": "9780241583180",
+        "productId": 15708255,
+        "productTypeId": 1,
+        "productTypeDescription": "Book",
+        "imageLocation": "//whs.dmmserver.com/media/356/97802415/9780241583180.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/97802415/9780241583180.jpg",
+                "medium": "//whs.dmmserver.com/media/356/97802415/9780241583180.jpg",
+                "large": "//whs.dmmserver.com/media/640/97802415/9780241583180.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "THE ONE WITH THE AWKWARD SUMMER HOLIDAYThe nineteenth laugh-out-loud, fully-illustrated Diary of a Wimpy Kid book from #1 international bestselling author Jeff Kinney!A global ...",
+        "urlTrailer": null,
+        "stockUnits": 1000,
+        "isLimitedStock": false,
+        "starRating": 5,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Jeff Kinney",
+        "promotionId": 46,
+        "promotionBanner": null,
+        "promotionBadge": {
+            "imageUrl": "/Content/Pages/Promo Badges/25off-trending-books-768x40.jpg",
+            "linkUrl": "/books/trending-books"
+        },
+        "releaseDate": "2026-01-15T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "language": null,
+        "series": "Diary of a Wimpy Kid",
+        "imprint": "Puffin",
+        "publisher": "Penguin Random House Children's UK",
+        "description": null,
+        "bindingCode": "P",
+        "authors": [
+            {
+                "name": "Jeff Kinney"
+            }
+        ],
+        "bic2Codes": [
+            {
+                "description": "Family",
+                "code": "YFN"
+            },
+            {
+                "description": "Humorous",
+                "code": "YFQ"
+            },
+            {
+                "description": "Cartoons & comic strips (Children's/YA)",
+                "code": "YNUC"
+            }
+        ],
+        "promotionDescription": null,
+        "runTime": null,
+        "fileSize": null,
+        "editedBy": [],
+        "illustratedBy": [],
+        "readBy": [],
+        "alternativeFormats": [],
+        "breadcrumbUrl": "/Search?fq=01120-1200001488-1214881560-1215601571-1215601573-1214881515-1215151545-1215451546",
+        "containsKids": true
+    },
+    {
+        "title": "The Seriously Epic Holiday of Lottie Brooks",
+        "price": 14.99,
+        "netPrice": 7.49,
+        "percentDiscount": 50,
+        "showPercentDiscount": true,
+        "storeFrontCatalogueDescription": "<p>From hilarious MEGA-BESTSELLING author Katie Kirby comes a brand-new story in the phenomenal LOTTIE BROOKS series!Pack your bags, and put on your helmets, for Lottie’s latest hilarious diary!</p><p>She’s off on a ONCE IN A LIFETIME skiing holiday - what could possibly go wrong?!Amber has seen the light and returned to the QUEENS OF EIGHT GREEN.</p><p>PHEW! And now she’s invited Lottie on her family skiing holiday – RESULT!One tiny problem . . . Lottie’s never been skiing before and she doesn’t know her piste from her poles!</p><p>How hard can it be though?Join Lottie as she learns how to ski with old and new friends, tries fondue for the first time and discovers what the banana of destiny has in store for her.   Will this be the best holiday ever or is it all downhill from here?Readers LOVE Lottie Brooks:My daughter couldn't put it down and read it in 2 days.</p><p>Read at breakfast, walking downstairs, tea time, in the bath.</p><p>My 9-year-old daughter devoured it in two nights, and all I could hear from her was giggling and the occasional \"Mum!</p><p>Listen to this! This is SO me!\".   My 12 year old reluctant reader took this book, read 100 pages in one night and proclaimed it 'the best book ever'Katie has managed to capture the essence of what this group think and feel in a positive, life-affirming fashion'Have you read all of Lottie's embarrassing diaries?Book 1: The Extremely Embarrassing Life of Lottie BrooksBook 2: The Catastrophic Friendship Fails of Lottie BrooksBook 3: The Mega-Complicated Crushes of Lottie BrooksBook 4: Lottie Brooks's Totally Disastrous School-TripBook 5: The Completely Chaotic Christmas of Lottie BrooksBook 6: The Majorly Awkward BFF Dramas of Lottie BrooksBook 7: Lottie Brooks Vs The Ultra Mean GirlsBook 8: The Seriously Epic Holiday of Lottie BrooksOther books from the world of Lottie Brooks:Lottie Brooks's Totally Essential Guide to LifeLottie Brooks's Twelve Disasters of Christmas (coming October 2026)</p>",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Hardback",
+        "productCode": "9780241769249",
+        "productId": 15813689,
+        "productTypeId": 1,
+        "productTypeDescription": "Book",
+        "imageLocation": "//whs.dmmserver.com/media/356/97802417/9780241769249.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/97802417/9780241769249.jpg",
+                "medium": "//whs.dmmserver.com/media/356/97802417/9780241769249.jpg",
+                "large": "//whs.dmmserver.com/media/640/97802417/9780241769249.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "From hilarious MEGA-BESTSELLING author Katie Kirby comes a brand-new story in the phenomenal LOTTIE BROOKS series!Pack your bags, and put on your helmets, for Lottie’s latest hilarious ...",
+        "urlTrailer": null,
+        "stockUnits": 338,
+        "isLimitedStock": false,
+        "starRating": 5,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Katie Kirby",
+        "promotionId": 42,
+        "promotionBanner": null,
+        "promotionBadge": {
+            "imageUrl": "/Content/Pages/Promo Badges/half-price-books-768x40.jpg",
+            "linkUrl": "/books/half-price-books"
+        },
+        "releaseDate": "2026-04-09T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "language": null,
+        "series": "Lottie Brooks",
+        "imprint": "Puffin",
+        "publisher": "Penguin Random House Children's UK",
+        "description": null,
+        "bindingCode": "H",
+        "authors": [
+            {
+                "name": "Katie Kirby"
+            }
+        ],
+        "bic2Codes": [
+            {
+                "description": "Romance",
+                "code": "YFM"
+            },
+            {
+                "description": "Family",
+                "code": "YFN"
+            },
+            {
+                "description": "Humorous",
+                "code": "YFQ"
+            },
+            {
+                "description": "School",
+                "code": "YFS"
+            },
+            {
+                "description": "Personal & social issues",
+                "code": "YX"
+            }
+        ],
+        "promotionDescription": null,
+        "runTime": null,
+        "fileSize": null,
+        "editedBy": [],
+        "illustratedBy": [],
+        "readBy": [],
+        "alternativeFormats": [
+            {
+                "productCode": "9780241769263",
+                "productId": 16114969,
+                "productGroupId": 1,
+                "productTypeId": 1,
+                "productTypeDescription": "Book",
+                "title": "The Seriously Epic Holiday of Lottie Brooks",
+                "contributor": "Katie Kirby",
+                "starRating": 5,
+                "imageLocation": "",
+                "thumbLocation": "",
+                "price": 8.99,
+                "netPrice": 8.54,
+                "isPreOrder": true,
+                "isSellable": true,
+                "isComingSoon": false,
+                "format": "Paperback / softback",
+                "stockUnits": 0,
+                "releaseDate": "2027-03-25T00:00:00",
+                "stockStatus": null,
+                "reportDate": null,
+                "productCodeClassNames": [],
+                "isLimitedStock": false
+            }
+        ],
+        "breadcrumbUrl": "/Search?fq=01120-1200001488-1214881560-1215601570-1215601571-1215601573-1215601575-1214881489",
+        "containsKids": true
+    },
+    {
+        "title": "Donut Squad: Make a Mess! (a Phoenix Comic Book): the laugh-out-loud Sunday Times bestseller!",
+        "price": 9.99,
+        "netPrice": 7.49,
+        "percentDiscount": 25,
+        "showPercentDiscount": true,
+        "storeFrontCatalogueDescription": "<p>The bagels are lying low, and now the Donut Squad are enjoying making their own malarkey.</p><p>They're off camping! And hiding from bears! Anxiety Donut is on an adventure where what happens next is up to YOU! And L'il Timmy learns the Meaning of Life - so you can too!</p><p>But the bagels can't be held back for long - their plan is about to be unleashed to kick the Donut Squad out of their own book.</p><p>Will the Donuts be able to stop them?The sweet vs savoury royal rumble is back on - and it's going to get messy!</p><p>The only thing guaranteed is that it will be gleefully hilarious!</p>",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Paperback / softback",
+        "productCode": "9781788453585",
+        "productId": 15895885,
+        "productTypeId": 1,
+        "productTypeDescription": "Book",
+        "imageLocation": "//whs.dmmserver.com/media/356/97817884/9781788453585.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/97817884/9781788453585.jpg",
+                "medium": "//whs.dmmserver.com/media/356/97817884/9781788453585.jpg",
+                "large": "//whs.dmmserver.com/media/640/97817884/9781788453585.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "The bagels are lying low, and now the Donut Squad are enjoying making their own malarkey.They're off camping! And hiding from bears! Anxiety Donut is on an adventure where what happens ...",
+        "urlTrailer": null,
+        "stockUnits": 309,
+        "isLimitedStock": false,
+        "starRating": 5,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Neill Cameron",
+        "promotionId": 46,
+        "promotionBanner": null,
+        "promotionBadge": {
+            "imageUrl": "/Content/Pages/Promo Badges/25off-trending-books-768x40.jpg",
+            "linkUrl": "/books/trending-books"
+        },
+        "releaseDate": "2026-01-01T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "language": null,
+        "series": "Donut Squad",
+        "imprint": "DFB Phoenix",
+        "publisher": "David Fickling Books",
+        "description": null,
+        "bindingCode": "P",
+        "authors": [
+            {
+                "name": "Neill Cameron"
+            }
+        ],
+        "bic2Codes": [
+            {
+                "description": "Humorous",
+                "code": "YFQ"
+            },
+            {
+                "description": "Comic strip fiction / graphic novels",
+                "code": "YFW"
+            }
+        ],
+        "promotionDescription": null,
+        "runTime": null,
+        "fileSize": null,
+        "editedBy": [],
+        "illustratedBy": [],
+        "readBy": [],
+        "alternativeFormats": [],
+        "breadcrumbUrl": "/Search?fq=01120-1200001488-1214881560-1215601573-1215601578",
+        "containsKids": true
+    },
+    {
+        "title": "Megalomaniacs: The Invasion Begins! (a Phoenix Comic Book, from the multi-million-selling creative genius Jamie Smart)",
+        "price": 9.99,
+        "netPrice": 7.49,
+        "percentDiscount": 25,
+        "showPercentDiscount": true,
+        "storeFrontCatalogueDescription": "<p>There are three things you need to know about MEGALOMANIACS!</p><p>They are TERRORS from outer space!There are LOADS of them!They are TINY!Bobbletown is under attack - from the cutest, silliest and zaniest alien invasion EVER!</p><p>The super-powered Megalomaniacs have crash-landed, and they're going to do their very best to take over planet Earth!</p><p>That is, if they don't get in each other's way first . . .   Jam-packed with Jamie Smart's unique exuberant humour and artwork, Megalomaniacs is the newest extravaganza in children's comics!</p><p>You've never read ANYTHING like this before!</p>",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Paperback / softback",
+        "productCode": "9781788453844",
+        "productId": 15877180,
+        "productTypeId": 1,
+        "productTypeDescription": "Book",
+        "imageLocation": "//whs.dmmserver.com/media/356/97817884/9781788453844.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/97817884/9781788453844.jpg",
+                "medium": "//whs.dmmserver.com/media/356/97817884/9781788453844.jpg",
+                "large": "//whs.dmmserver.com/media/640/97817884/9781788453844.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "There are three things you need to know about MEGALOMANIACS!They are TERRORS from outer space!There are LOADS of them!They are TINY!Bobbletown is under attack - from the cutest, ...",
+        "urlTrailer": null,
+        "stockUnits": 278,
+        "isLimitedStock": false,
+        "starRating": 5,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Jamie Smart",
+        "promotionId": 46,
+        "promotionBanner": null,
+        "promotionBadge": {
+            "imageUrl": "/Content/Pages/Promo Badges/25off-trending-books-768x40.jpg",
+            "linkUrl": "/books/trending-books"
+        },
+        "releaseDate": "2026-03-26T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "language": null,
+        "series": "Megalomaniacs",
+        "imprint": "DFB Phoenix",
+        "publisher": "David Fickling Books",
+        "description": null,
+        "bindingCode": "P",
+        "authors": [
+            {
+                "name": "Jamie Smart"
+            }
+        ],
+        "bic2Codes": [
+            {
+                "description": "Science fiction",
+                "code": "YFG"
+            },
+            {
+                "description": "Humorous",
+                "code": "YFQ"
+            },
+            {
+                "description": "Comic strip fiction / graphic novels",
+                "code": "YFW"
+            }
+        ],
+        "promotionDescription": null,
+        "runTime": null,
+        "fileSize": null,
+        "editedBy": [],
+        "illustratedBy": [],
+        "readBy": [],
+        "alternativeFormats": [],
+        "breadcrumbUrl": "/Search?fq=01120-1200001488-1214881560-1215601567-1215601573-1215601578",
+        "containsKids": true
+    },
+    {
+        "title": "Watch Me",
+        "price": 9.99,
+        "netPrice": 7.49,
+        "percentDiscount": 25,
+        "showPercentDiscount": true,
+        "storeFrontCatalogueDescription": "<p>OVER 8 MILLION COPIES SOLD. THE GLOBALLY BESTSELLING SERIES AND TIKTOK SENSATION IS BACK!                                \"Addictive, intense, and oozing with romance” Lauren Kate, Fallen                                \"Dangerous, sexy, romantic, intense!</p><p>Kami Garcia, Beautiful Creatures                                “My favourite series of all time” Goodreads review                                “Perfection” TikTok review                    James Anderson had a plan. Or half of one. He managed to do what his older brother, the famous Aaron Warner Anderson, never did: infiltrate Ark Island, the last refuge of The Reestablishment.</p><p>No outsider has breached the stronghold of the authoritarian regime, but James is in.</p><p>In a prison cell, sure, but as far as James is concerned, a win is a win.             It’s been ten years since the notorious duo Juliette Ferrars and Aaron Warner Anderson led a worldwide rebellion and established the New Republic of the West.</p><p>But The Reestablishment is ready to make a devastating move, and they have the perfect assassin for the job.             Rosabelle Wolff had a plan. She always has a plan. On Ark Island, where constant surveillance is packaged as security, even emotions must be experienced with caution.</p><p>Her every movement is monitored—and when she’s given an order to kill, she never hesitates.             Brimming with pulse-pounding action and torturous romance, Watch Me is an explosive journey through a dystopian landscape where enemies-to-lovers has never felt more impossible.</p><p>Step into a beloved and breathtaking world that demands an answer to a desperate question—                                    Who are we when no one is watching?                                            Perfect for readers of the Shatter Me series and Sunrise on the Reaping                    *Watch Me was a Sunday Times and New York Times bestseller w/c 2025-04-21.</p>",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Paperback / softback",
+        "productCode": "9780008718145",
+        "productId": 15862451,
+        "productTypeId": 1,
+        "productTypeDescription": "Book",
+        "imageLocation": "//whs.dmmserver.com/media/356/97800087/9780008718145.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/97800087/9780008718145.jpg",
+                "medium": "//whs.dmmserver.com/media/356/97800087/9780008718145.jpg",
+                "large": "//whs.dmmserver.com/media/640/97800087/9780008718145.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "OVER 8 MILLION COPIES SOLD. THE GLOBALLY BESTSELLING SERIES AND TIKTOK SENSATION IS BACK!                                \"Addictive, intense, and oozing with romance” Lauren Kate, Fallen       ...",
+        "urlTrailer": null,
+        "stockUnits": 205,
+        "isLimitedStock": false,
+        "starRating": 5,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Tahereh Mafi",
+        "promotionId": 46,
+        "promotionBanner": null,
+        "promotionBadge": {
+            "imageUrl": "/Content/Pages/Promo Badges/25off-trending-books-768x40.jpg",
+            "linkUrl": "/books/trending-books"
+        },
+        "releaseDate": "2026-01-01T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "language": null,
+        "series": "Shatter Me: The New Republic",
+        "imprint": "Electric Monkey",
+        "publisher": "HarperCollins Publishers",
+        "description": null,
+        "bindingCode": "P",
+        "authors": [
+            {
+                "name": "Tahereh Mafi"
+            }
+        ],
+        "bic2Codes": [
+            {
+                "description": "General",
+                "code": "YFB"
+            },
+            {
+                "description": "Thrillers (Children's/YA)",
+                "code": "YFCB"
+            },
+            {
+                "description": "Science fiction",
+                "code": "YFG"
+            },
+            {
+                "description": "Fantasy romance (Teenage)",
+                "code": "YFHR"
+            },
+            {
+                "description": "Romance",
+                "code": "YFM"
+            },
+            {
+                "description": "Family",
+                "code": "YFN"
+            }
+        ],
+        "promotionDescription": null,
+        "runTime": null,
+        "fileSize": null,
+        "editedBy": [],
+        "illustratedBy": [],
+        "readBy": [],
+        "alternativeFormats": [
+            {
+                "productCode": "9780063419018",
+                "productId": 16120418,
+                "productGroupId": 1,
+                "productTypeId": 1,
+                "productTypeDescription": "Book",
+                "title": "Watch Me",
+                "contributor": "Tahereh Mafi",
+                "starRating": 0,
+                "imageLocation": "//whs.dmmserver.com/media/356/97800634/9780063419018.jpg",
+                "thumbLocation": "//whs.dmmserver.com/media/140/97800634/9780063419018.jpg",
+                "price": 18.99,
+                "netPrice": 18.04,
+                "isPreOrder": false,
+                "isSellable": true,
+                "isComingSoon": false,
+                "format": "Paperback",
+                "stockUnits": 0,
+                "releaseDate": "2026-06-30T00:00:00",
+                "stockStatus": null,
+                "reportDate": null,
+                "productCodeClassNames": [],
+                "isLimitedStock": false
+            },
+            {
+                "productCode": "9780063497641",
+                "productId": 16120687,
+                "productGroupId": 1,
+                "productTypeId": 1,
+                "productTypeDescription": "Book",
+                "title": "Watch Me Paperback Deluxe Limited Edition",
+                "contributor": "Tahereh Mafi",
+                "starRating": 0,
+                "imageLocation": "//whs.dmmserver.com/media/356/97800634/9780063497641.jpg",
+                "thumbLocation": "//whs.dmmserver.com/media/140/97800634/9780063497641.jpg",
+                "price": 18.99,
+                "netPrice": 18.04,
+                "isPreOrder": false,
+                "isSellable": true,
+                "isComingSoon": false,
+                "format": "Paperback",
+                "stockUnits": 0,
+                "releaseDate": "2026-06-30T00:00:00",
+                "stockStatus": null,
+                "reportDate": null,
+                "productCodeClassNames": [],
+                "isLimitedStock": false
+            },
+            {
+                "productCode": "9780008718138",
+                "productId": 15644179,
+                "productGroupId": 1,
+                "productTypeId": 1,
+                "productTypeDescription": "Book",
+                "title": "Watch Me",
+                "contributor": "Tahereh Mafi",
+                "starRating": 5,
+                "imageLocation": "//whs.dmmserver.com/media/356/97800087/9780008718138.jpg",
+                "thumbLocation": "//whs.dmmserver.com/media/140/97800087/9780008718138.jpg",
+                "price": 16.99,
+                "netPrice": 16.14,
+                "isPreOrder": false,
+                "isSellable": true,
+                "isComingSoon": false,
+                "format": "Hardback",
+                "stockUnits": 0,
+                "releaseDate": "2025-04-15T00:00:00",
+                "stockStatus": null,
+                "reportDate": null,
+                "productCodeClassNames": [],
+                "isLimitedStock": false
+            }
+        ],
+        "breadcrumbUrl": "/Search?fq=01120-1200001488-1214881560-1215601562-1215601563-1215631564-1215601567-1215601568-1215683632-1215601570-1215601571",
+        "containsKids": true
+    },
+    {
+        "title": "Finn's Epic Fails : The hilarious new series packed with school fails, friendship, pranks and chaos!",
+        "price": 7.99,
+        "netPrice": 7.59,
+        "percentDiscount": 5,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "<p>A hilarious new series by award-winning author Phil Earle which introduces Finn N.</p><p>O. Hope and his life of epic failure! Perfect for readers of Diary of a Wimpy Kid, Loki and Tom Gates. ‘A riotous tale about the biggest loser since Wimpy Kid – you’ll be laughing from beginning to end.’ Jamie Smart, creator of Bunny vs Monkey?Finn just wants to survive Year 7, but his life is destined to be a series of epic fails.</p><p>It's only Tuesday and his scheming, unicorn-obsessed little sister has already stuck a horn to his head (with superglue) and his properly evil older brother has wedgied him 278 times. And don't even ask what happened at swimming, in front of the WHOLE CLASS.</p><p>At least he has best friends Laszlo (a hopeless romantic) and Google (ask her anything) by his side as he attempts to turn failure into victory in his very own book that is definitely not a diary. ‘A comedy classic and hilarious page-turner from a genuinely brilliant writer.’ Liz Pichon, author of Tom Gates series‘Pure comedy genius – Finn's Epic Fails will have you howling with laughter and cheering for more!</p><p>This book belongs on every kid's bookshelf!’ – Jenny Pearson, author of The Super Miraculous Journey of Freddie Yates‘Failure has never been this funny.</p><p>Finn is my new hero!’ – Rob Biddulph, author of Draw With Rob WHAT TO EXPECT:Illustrations by the brilliant and hilarious AL MURPHYMortifying momentsLaughter guaranteedDisastrous supply teachersA stinky stray dog who may just be the PERFECT best friendPRANKS!Mates who save the dayOFF THE SCALE FAILOMETERS!!!And much more…!When the Sky Falls by Phil Earle won the 2022 British Book Award for Children's Fiction Book of the Year, the Books Are My Bag Readers Award and the Times Children's Book of the Year.</p>",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Paperback / softback",
+        "productCode": "9781398546165",
+        "productId": 15861978,
+        "productTypeId": 1,
+        "productTypeDescription": "Book",
+        "imageLocation": "//whs.dmmserver.com/media/356/97813985/9781398546165.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/97813985/9781398546165.jpg",
+                "medium": "//whs.dmmserver.com/media/356/97813985/9781398546165.jpg",
+                "large": "//whs.dmmserver.com/media/640/97813985/9781398546165.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "A hilarious new series by award-winning author Phil Earle which introduces Finn N.O. Hope and his life of epic failure! Perfect for readers of Diary of a Wimpy Kid, Loki and Tom ...",
+        "urlTrailer": null,
+        "stockUnits": 285,
+        "isLimitedStock": false,
+        "starRating": 5,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Phil Earle",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2026-01-29T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "language": null,
+        "series": "",
+        "imprint": "Simon & Schuster Ltd",
+        "publisher": "Simon & Schuster Ltd",
+        "description": null,
+        "bindingCode": "P",
+        "authors": [
+            {
+                "name": "Phil Earle"
+            }
+        ],
+        "bic2Codes": [
+            {
+                "description": "General",
+                "code": "YFB"
+            },
+            {
+                "description": "Humorous",
+                "code": "YFQ"
+            },
+            {
+                "description": "School",
+                "code": "YFS"
+            }
+        ],
+        "promotionDescription": null,
+        "runTime": null,
+        "fileSize": null,
+        "editedBy": [],
+        "illustratedBy": [],
+        "readBy": [],
+        "alternativeFormats": [],
+        "breadcrumbUrl": "/Search?fq=01120-1200001488-1214881560-1215601562-1215601573-1215601575",
+        "containsKids": true
+    },
+    {
+        "title": "InvestiGators: Case Files",
+        "price": 9.99,
+        "netPrice": 9.49,
+        "percentDiscount": 5,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "<p>OVER FOUR MILLION INVESTIGATORS BOOKS SOLD WORLDWIDE!Laugh yourself silly with the latest hilarious adventure in the InvestiGators series!</p><p>InvestiGators: Case Files is a special solve-along edition of the full colour comic book series by John Patrick Green.</p><p>Find clues, spot suspects and crack six new cases alongside the InvestiGators!</p><p>Perfect for fans of Dog Man and Bunny vs Monkey.   Immersive mystery-solving fun – the perfect book for holidays, car journeys and rainy days!Mango and Brash are back, and this time they’re asking you to help them crack the case!</p><p>The InvestiGators have been given the G.R.I.D., a brand-new tool to help gather evidence and clues.</p><p>Using the prompts in each chapter, readers can make their own deductions alongside the Gators and solve the case!</p><p>Featuring plenty of familiar faces from investigations past, and packed full of hilarious hijinks, join Mango and Brash as they get to the bottom of cases big and small!Collect all the books in the InvestiGators series by John Patrick Green: InvestiGators, Take the Plunge, Off the Hook and tons more.</p><p>Don't miss Agents of S.U.I.T., the spin-off series featuring Mango and Brash's colourful coworkers.</p>",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Paperback / softback",
+        "productCode": "9781035068043",
+        "productId": 15661131,
+        "productTypeId": 1,
+        "productTypeDescription": "Book",
+        "imageLocation": "//whs.dmmserver.com/media/356/97810350/9781035068043.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/97810350/9781035068043.jpg",
+                "medium": "//whs.dmmserver.com/media/356/97810350/9781035068043.jpg",
+                "large": "//whs.dmmserver.com/media/640/97810350/9781035068043.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "OVER FOUR MILLION INVESTIGATORS BOOKS SOLD WORLDWIDE!Laugh yourself silly with the latest hilarious adventure in the InvestiGators series!InvestiGators: Case Files is a special ...",
+        "urlTrailer": null,
+        "stockUnits": 132,
+        "isLimitedStock": false,
+        "starRating": 5,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "John Patrick Green",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2026-01-15T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "language": null,
+        "series": "InvestiGators!",
+        "imprint": "Macmillan Children's Books",
+        "publisher": "Pan Macmillan",
+        "description": null,
+        "bindingCode": "P",
+        "authors": [
+            {
+                "name": "John Patrick Green"
+            }
+        ],
+        "bic2Codes": [
+            {
+                "description": "Adventure",
+                "code": "YFC"
+            },
+            {
+                "description": "Crime & mystery fiction (Children's/YA)",
+                "code": "YFCF"
+            },
+            {
+                "description": "Humorous",
+                "code": "YFQ"
+            },
+            {
+                "description": "Comic strip fiction / graphic novels",
+                "code": "YFW"
+            }
+        ],
+        "promotionDescription": null,
+        "runTime": null,
+        "fileSize": null,
+        "editedBy": [],
+        "illustratedBy": [
+            "Steve Behling"
+        ],
+        "readBy": [],
+        "alternativeFormats": [],
+        "breadcrumbUrl": "/Search?fq=01120-1200001488-1214881560-1215601563-1215631565-1215601573-1215601578",
+        "containsKids": true
+    },
+    {
+        "title": "Beth is Dead",
+        "price": 8.99,
+        "netPrice": 8.54,
+        "percentDiscount": 5,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "<p>       Beth March has been murdered, and all her sisters are      suspects...</p><p>But the March girls aren't the only ones with a story      to tell.         \"A gripping, cleverly rendered puzzle box of a book      brimming with heart and sisterhood.</p><p>The mystery makes the story      impossible to put down\" Stephanie Garber, author of Caraval            \"This twisty, addictive spin on the classic Little      Women is a messy, jaw-dropping and unpredictable love letter      to sisterhood and suspense.</p><p>It'll have you craving more with      every turned page\" Busayo Matuluko, author of 'Till Death            \"An electrifying twist on a beloved classic, Beth      is Dead gripped me from the very first page and never let      go\" Bill Wood, author of Let's Split Up      \"A deliciously twisty murder mystery      that turns Little Women      on its head.</p><p>Addictive from page one.\"      Louise O'Neill, author of Idol      \"A tense, inventive and twisty reimagining      of Little Women      that will satisfy fans of the original and draw in new readers.\"      Amy McCaw, author of They Own The Night            After a New Years Eve party, Beth is found dead.         All the March sisters see Beth's body and wonder how – and      who – could have killed their sweet little sister. And what      was their motive?      The March sisters have always been close, but will Beth's murder      bring them closer together, or further apart?</p><p>As each of the girls'      motives are uncovered, the March sisters might not be quite      as sweet as they seem...         This is cult-classic Louisa May Alcott's Little Women      meets Karen M.McManus's One of Us is Lying.               Perfect for fans of Little Women ready for a fresh new spin on      the iconic story      A contemporary take on the famous March sisters with brilliant      writing, a gripping plot, and many twists and turns      Turns the murder-mystery genre on its head and keeps you guessing      until the very end...                      \"One need not be familiar with Louisa May Alcott's      work to appreciate debut author Bernet's brilliantly snappy contemporary      riff on Little Women\" Publisher's Weekly      \"Beth is Dead flips the script on a well-loved favourite      and delivers something bold, brilliant and brand new.\"      The Nerd Daily       \"Highly recommend that any curious classics lovers      give it a go.' School Reading List\" School Reading List</p>",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Paperback / softback",
+        "productCode": "9780702343445",
+        "productId": 15774509,
+        "productTypeId": 1,
+        "productTypeDescription": "Book",
+        "imageLocation": "//whs.dmmserver.com/media/356/97807023/9780702343445.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/97807023/9780702343445.jpg",
+                "medium": "//whs.dmmserver.com/media/356/97807023/9780702343445.jpg",
+                "large": "//whs.dmmserver.com/media/640/97807023/9780702343445.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "       Beth March has been murdered, and all her sisters are      suspects...But the March girls aren't the only ones with a story      to tell.         \"A gripping, cleverly rendered ...",
+        "urlTrailer": null,
+        "stockUnits": 405,
+        "isLimitedStock": false,
+        "starRating": 5,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Katie Bernet",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2026-01-15T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "language": null,
+        "series": "",
+        "imprint": "Scholastic",
+        "publisher": "Scholastic",
+        "description": null,
+        "bindingCode": "P",
+        "authors": [
+            {
+                "name": "Katie Bernet"
+            }
+        ],
+        "bic2Codes": [
+            {
+                "description": "Crime & mystery",
+                "code": "FF"
+            },
+            {
+                "description": "Thriller / suspense",
+                "code": "FH"
+            },
+            {
+                "description": "Fiction: special features",
+                "code": "FY"
+            },
+            {
+                "description": "Crime & mystery fiction (Children's/YA)",
+                "code": "YFCF"
+            }
+        ],
+        "promotionDescription": null,
+        "runTime": null,
+        "fileSize": null,
+        "editedBy": [],
+        "illustratedBy": [],
+        "readBy": [],
+        "alternativeFormats": [
+            {
+                "productCode": "9781665988698",
+                "productId": 16118222,
+                "productGroupId": 1,
+                "productTypeId": 1,
+                "productTypeDescription": "Book",
+                "title": "Beth Is Dead",
+                "contributor": "Katie Bernet",
+                "starRating": 0,
+                "imageLocation": "//whs.dmmserver.com/media/356/97816659/9781665988698.jpg",
+                "thumbLocation": "//whs.dmmserver.com/media/140/97816659/9781665988698.jpg",
+                "price": 19.99,
+                "netPrice": 18.99,
+                "isPreOrder": false,
+                "isSellable": true,
+                "isComingSoon": false,
+                "format": "Hardback",
+                "stockUnits": 0,
+                "releaseDate": "2026-01-06T00:00:00",
+                "stockStatus": null,
+                "reportDate": null,
+                "productCodeClassNames": [],
+                "isLimitedStock": false
+            }
+        ],
+        "breadcrumbUrl": "/Search?fq=01120-1200001488-1214881560-1215601563-1215631565",
+        "containsKids": true
+    },
+    {
+        "title": "KPop Demon Hunters: The Official Junior Novelization",
+        "price": 7.99,
+        "netPrice": 5.99,
+        "percentDiscount": 25,
+        "showPercentDiscount": true,
+        "storeFrontCatalogueDescription": "<p>A junior novelization that retells Netflix’s KPop Demon Hunters!Rumi, Mira, and Zoey are the world-famous girl group HUNTR/X.</p><p>When they aren’t selling out stadiums, they protect the world from a force of powerful demons that have threatened the world for centuries.</p><p>But have they met their match with the arrival of Saja Boys, an infuriatingly cute boy band who happen to be demons in disguise?</p><p>This junior novelization is the official retelling of Netflix’s KPop Demon Hunters.   Based on the screenplay by Danya Jimenez & Hannah McMechan and Maggie Kang and Chris AppelhansBased on KPop Demon Hunters, the film Directed by Maggie Kang and Chris Appelhans</p>",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Paperback / softback",
+        "productCode": "9780241835456",
+        "productId": 15967874,
+        "productTypeId": 1,
+        "productTypeDescription": "Book",
+        "imageLocation": "//whs.dmmserver.com/media/356/97802418/9780241835456.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/97802418/9780241835456.jpg",
+                "medium": "//whs.dmmserver.com/media/356/97802418/9780241835456.jpg",
+                "large": "//whs.dmmserver.com/media/640/97802418/9780241835456.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "A junior novelization that retells Netflix’s KPop Demon Hunters!Rumi, Mira, and Zoey are the world-famous girl group HUNTR/X.When they aren’t selling out stadiums, they protect the ...",
+        "urlTrailer": null,
+        "stockUnits": 68,
+        "isLimitedStock": false,
+        "starRating": 0,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Jessica Yoon",
+        "promotionId": 46,
+        "promotionBanner": null,
+        "promotionBadge": {
+            "imageUrl": "/Content/Pages/Promo Badges/25off-trending-books-768x40.jpg",
+            "linkUrl": "/books/trending-books"
+        },
+        "releaseDate": "2026-04-09T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "language": null,
+        "series": "KPop Demon Hunters",
+        "imprint": "Puffin",
+        "publisher": "Penguin Random House Children's UK",
+        "description": null,
+        "bindingCode": "P",
+        "authors": [
+            {
+                "name": "Jessica Yoon"
+            }
+        ],
+        "bic2Codes": [
+            {
+                "description": "Adventure",
+                "code": "YFC"
+            },
+            {
+                "description": "Fantasy",
+                "code": "YFH"
+            },
+            {
+                "description": "Music: general interest (Children's/YA)",
+                "code": "YNC"
+            }
+        ],
+        "promotionDescription": null,
+        "runTime": null,
+        "fileSize": null,
+        "editedBy": [],
+        "illustratedBy": [],
+        "readBy": [],
+        "alternativeFormats": [
+            {
+                "productCode": "9780241836729",
+                "productId": 15967875,
+                "productGroupId": 1,
+                "productTypeId": 1,
+                "productTypeDescription": "Book",
+                "title": "KPop Demon Hunters: The Official Junior Novelization : Deluxe Edition",
+                "contributor": "Jessica Yoon",
+                "starRating": 5,
+                "imageLocation": "//whs.dmmserver.com/media/356/97802418/9780241836729.jpg",
+                "thumbLocation": "//whs.dmmserver.com/media/140/97802418/9780241836729.jpg",
+                "price": 14.99,
+                "netPrice": 14.24,
+                "isPreOrder": false,
+                "isSellable": true,
+                "isComingSoon": false,
+                "format": "Hardback",
+                "stockUnits": 635,
+                "releaseDate": "2026-09-24T00:00:00",
+                "stockStatus": null,
+                "reportDate": null,
+                "productCodeClassNames": [],
+                "isLimitedStock": false
+            }
+        ],
+        "breadcrumbUrl": "/Search?fq=01120-1200001488-1214881560-1215601563-1215601568-1214881515-1215151517",
+        "containsKids": true
+    },
+    {
+        "title": "The Magic Faraway Tree: The Magic Faraway Tree FILM NOVELISATION : The official story of the biggest new family film, The Magic Faraway Tree",
+        "price": 7.99,
+        "netPrice": 5.99,
+        "percentDiscount": 25,
+        "showPercentDiscount": true,
+        "storeFrontCatalogueDescription": "<p>Discover the magic! This incredible story is based on the movie written by Simon Farnaby (a writer of Paddington 2 and Wonka) and inspired by Enid Blyton's The Magic Faraway Tree.   When Fran's mum loses her big city job, her parents move the whole family to a ramshackle barn on the edge of a wood.</p><p>It's bad enough that they've had to downsize, but now their phones have no signal and they actually have to interact with nature!But then they stumble across the Faraway Tree, meet all those who live there, including Silky the fairy, Moonface and Saucepan Man, and discover magical worlds.</p><p>Are you ready to visit the Land of Goodies and the Land of Birthdays with them?The movie features an exceptional cast including Andrew Garfield and Claire Foy as the parents, Nicola Coughlan as beloved woodland fairy Silky, Nonso Anozie as Moonface, Jessica Gunning as Dame Washalot, Dustin Demri-Burns as Saucepan Man, Mark Heap as Mr. Oom Boom Boom, Oliver Chris as Mr. Watzisname, Rebecca Ferguson as Dame Snap, Jennifer Saunders as the kids' ruthless Grandma, and Sirs Lenny Henry, Michael Palin and Simon Russell Beale as a trio of mystical wise men from the Land of Know-Alls.</p>",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Paperback / softback",
+        "productCode": "9781444952247",
+        "productId": 15805493,
+        "productTypeId": 1,
+        "productTypeDescription": "Book",
+        "imageLocation": "//whs.dmmserver.com/media/356/97814449/9781444952247.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/97814449/9781444952247.jpg",
+                "medium": "//whs.dmmserver.com/media/356/97814449/9781444952247.jpg",
+                "large": "//whs.dmmserver.com/media/640/97814449/9781444952247.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "Discover the magic! This incredible story is based on the movie written by Simon Farnaby (a writer of Paddington 2 and Wonka) and inspired by Enid Blyton's The Magic Faraway Tree.   When ...",
+        "urlTrailer": null,
+        "stockUnits": 32,
+        "isLimitedStock": false,
+        "starRating": 4,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Enid Blyton",
+        "promotionId": 46,
+        "promotionBanner": null,
+        "promotionBadge": {
+            "imageUrl": "/Content/Pages/Promo Badges/25off-trending-books-768x40.jpg",
+            "linkUrl": "/books/trending-books"
+        },
+        "releaseDate": "2026-03-12T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "language": null,
+        "series": "The Magic Faraway Tree",
+        "imprint": "Hodder Children's Books",
+        "publisher": "Hachette Children's Group",
+        "description": null,
+        "bindingCode": "P",
+        "authors": [
+            {
+                "name": "Enid Blyton"
+            }
+        ],
+        "bic2Codes": [
+            {
+                "description": "Classic",
+                "code": "YFA"
+            },
+            {
+                "description": "Adventure",
+                "code": "YFC"
+            },
+            {
+                "description": "Fantasy",
+                "code": "YFH"
+            },
+            {
+                "description": "Family",
+                "code": "YFN"
+            },
+            {
+                "description": "Television & film (Children's/YA)",
+                "code": "YNF"
+            }
+        ],
+        "promotionDescription": null,
+        "runTime": null,
+        "fileSize": null,
+        "editedBy": [],
+        "illustratedBy": [],
+        "readBy": [],
+        "alternativeFormats": [],
+        "breadcrumbUrl": "/Search?fq=01120-1200001488-1214881560-1215601561-1215601563-1215601568-1215601571-1214881515-1215151522",
+        "containsKids": true
+    },
+    {
+        "title": "The Magic Faraway Tree: The Magic Faraway Tree FILM NOVELISATION : The official story of the biggest new family film, The Magic Faraway Tree",
+        "price": 7.99,
+        "netPrice": 5.99,
+        "percentDiscount": 25,
+        "showPercentDiscount": true,
+        "storeFrontCatalogueDescription": "<p>Discover the magic! This incredible story is based on the movie written by Simon Farnaby (a writer of Paddington 2 and Wonka) and inspired by Enid Blyton's The Magic Faraway Tree.   When Fran's mum loses her big city job, her parents move the whole family to a ramshackle barn on the edge of a wood.</p><p>It's bad enough that they've had to downsize, but now their phones have no signal and they actually have to interact with nature!But then they stumble across the Faraway Tree, meet all those who live there, including Silky the fairy, Moonface and Saucepan Man, and discover magical worlds.</p><p>Are you ready to visit the Land of Goodies and the Land of Birthdays with them?The movie features an exceptional cast including Andrew Garfield and Claire Foy as the parents, Nicola Coughlan as beloved woodland fairy Silky, Nonso Anozie as Moonface, Jessica Gunning as Dame Washalot, Dustin Demri-Burns as Saucepan Man, Mark Heap as Mr. Oom Boom Boom, Oliver Chris as Mr. Watzisname, Rebecca Ferguson as Dame Snap, Jennifer Saunders as the kids' ruthless Grandma, and Sirs Lenny Henry, Michael Palin and Simon Russell Beale as a trio of mystical wise men from the Land of Know-Alls.</p>",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Paperback / softback",
+        "productCode": "9781444952247",
+        "productId": 15805493,
+        "productTypeId": 1,
+        "productTypeDescription": "Book",
+        "imageLocation": "//whs.dmmserver.com/media/356/97814449/9781444952247.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/97814449/9781444952247.jpg",
+                "medium": "//whs.dmmserver.com/media/356/97814449/9781444952247.jpg",
+                "large": "//whs.dmmserver.com/media/640/97814449/9781444952247.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "Discover the magic! This incredible story is based on the movie written by Simon Farnaby (a writer of Paddington 2 and Wonka) and inspired by Enid Blyton's The Magic Faraway Tree.   When ...",
+        "urlTrailer": null,
+        "stockUnits": 32,
+        "isLimitedStock": false,
+        "starRating": 4,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Enid Blyton",
+        "promotionId": 46,
+        "promotionBanner": null,
+        "promotionBadge": {
+            "imageUrl": "/Content/Pages/Promo Badges/25off-trending-books-768x40.jpg",
+            "linkUrl": "/books/trending-books"
+        },
+        "releaseDate": "2026-03-12T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "language": null,
+        "series": "The Magic Faraway Tree",
+        "imprint": "Hodder Children's Books",
+        "publisher": "Hachette Children's Group",
+        "description": null,
+        "bindingCode": "P",
+        "authors": [
+            {
+                "name": "Enid Blyton"
+            }
+        ],
+        "bic2Codes": [
+            {
+                "description": "Classic",
+                "code": "YFA"
+            },
+            {
+                "description": "Adventure",
+                "code": "YFC"
+            },
+            {
+                "description": "Fantasy",
+                "code": "YFH"
+            },
+            {
+                "description": "Family",
+                "code": "YFN"
+            },
+            {
+                "description": "Television & film (Children's/YA)",
+                "code": "YNF"
+            }
+        ],
+        "promotionDescription": null,
+        "runTime": null,
+        "fileSize": null,
+        "editedBy": [],
+        "illustratedBy": [],
+        "readBy": [],
+        "alternativeFormats": [],
+        "breadcrumbUrl": "/Search?fq=01120-1200001488-1214881560-1215601561-1215601563-1215601568-1215601571-1214881515-1215151522",
+        "containsKids": true
+    },
+    {
+        "title": "K-Pop Academy: The Stage of Shadows : Unofficial adventure stories for KPop Demon Hunters fans Volume 1",
+        "price": 7.99,
+        "netPrice": 5.99,
+        "percentDiscount": 25,
+        "showPercentDiscount": true,
+        "storeFrontCatalogueDescription": "<p>The action-packed new series for fans who can’t get enough of K-Pop Demon Hunters!Twelve-year-old Hana Kim has always dreamed of becoming singing, dancing, and dazzling the world on stage as a Kpop idol.</p><p>When she earns a scholarship to K-Pop Academy, Seoul’s most prestigious training school, she’s ready for hard work, long hours, and intense competition.</p><p>But, what she’s not expecting are the shadows – dark, whispering demons that slink into rehearsal rooms and feed on the students’ fears of failure.   With the help of her new friends, Hana must confront her own insecurities: that she’s not good enough, that she doesn’t belong, that she’ll always be in the background, whilst saving the school from dangerous demons!Including:Heart-pumping actionCatchy K-Pop tunesForever friendsReturn to the stage and dance your way into the Huntr/x fandom with a fresh new crew of soul-searching, demon-fighting performers.   Coming soon in the K-POP ACADEMY series:Book 2: The Cursed SpotlightBook 3: The Crystal BeatBook 4: The Guardians' GlowBook 5: The Tiger's EyeBook 6: The Song of Tomorrow</p>",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Paperback / softback",
+        "productCode": "9781398561144",
+        "productId": 15897960,
+        "productTypeId": 1,
+        "productTypeDescription": "Book",
+        "imageLocation": "//whs.dmmserver.com/media/356/97813985/9781398561144.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/97813985/9781398561144.jpg",
+                "medium": "//whs.dmmserver.com/media/356/97813985/9781398561144.jpg",
+                "large": "//whs.dmmserver.com/media/640/97813985/9781398561144.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "The action-packed new series for fans who can’t get enough of K-Pop Demon Hunters!Twelve-year-old Hana Kim has always dreamed of becoming singing, dancing, and dazzling the world on stage as a ...",
+        "urlTrailer": null,
+        "stockUnits": 80,
+        "isLimitedStock": false,
+        "starRating": 0,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Mina Finch",
+        "promotionId": 46,
+        "promotionBanner": null,
+        "promotionBadge": {
+            "imageUrl": "/Content/Pages/Promo Badges/25off-trending-books-768x40.jpg",
+            "linkUrl": "/books/trending-books"
+        },
+        "releaseDate": "2026-01-29T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "language": null,
+        "series": "K-Pop Academy",
+        "imprint": "Arcade",
+        "publisher": "Simon & Schuster Ltd",
+        "description": null,
+        "bindingCode": "P",
+        "authors": [
+            {
+                "name": "Mina Finch"
+            }
+        ],
+        "bic2Codes": [
+            {
+                "description": "General",
+                "code": "YFB"
+            }
+        ],
+        "promotionDescription": null,
+        "runTime": null,
+        "fileSize": null,
+        "editedBy": [],
+        "illustratedBy": [],
+        "readBy": [],
+        "alternativeFormats": [],
+        "breadcrumbUrl": "/Search?fq=01120-1200001488-1214881560-1215601562",
+        "containsKids": true
+    },
+    {
+        "title": "KPop Demon Hunters: For the Fans! : The Official Storybook",
+        "price": 7.99,
+        "netPrice": 5.99,
+        "percentDiscount": 25,
+        "showPercentDiscount": true,
+        "storeFrontCatalogueDescription": "<p>Based on Netflix's hit animated film KPop Demon Hunters!Rumi, Mira, and Zoey are pop stars by day and hunters by night!</p><p>Meet them along with Saja Boys, the hottest new demon-boy band on the scene, Derpy Tiger, Sussie, and more beloved characters from KPop Demon Hunters in this Little Golden Book.</p><p>Featuring adorable, stylised artwork, this must-have, official storybook will entertain and excite fans of all ages.</p><p>Happy fans, happy Honmoon!Based on the screenplay by Danya Jimenez & Hannah McMechan and Maggie Kang and Chris Appelhans.   Based on KPop Demon Hunters, the film Directed by Maggie Kang and Chris Appelhans.</p>",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Hardback",
+        "productCode": "9780241833292",
+        "productId": 15943382,
+        "productTypeId": 1,
+        "productTypeDescription": "Book",
+        "imageLocation": "//whs.dmmserver.com/media/356/97802418/9780241833292.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/97802418/9780241833292.jpg",
+                "medium": "//whs.dmmserver.com/media/356/97802418/9780241833292.jpg",
+                "large": "//whs.dmmserver.com/media/640/97802418/9780241833292.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "Based on Netflix's hit animated film KPop Demon Hunters!Rumi, Mira, and Zoey are pop stars by day and hunters by night!Meet them along with Saja Boys, the hottest new demon-boy band on ...",
+        "urlTrailer": null,
+        "stockUnits": 39,
+        "isLimitedStock": false,
+        "starRating": 0,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Angela Song",
+        "promotionId": 46,
+        "promotionBanner": null,
+        "promotionBadge": {
+            "imageUrl": "/Content/Pages/Promo Badges/25off-trending-books-768x40.jpg",
+            "linkUrl": "/books/trending-books"
+        },
+        "releaseDate": "2026-03-26T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "language": null,
+        "series": "KPop Demon Hunters",
+        "imprint": "Puffin",
+        "publisher": "Penguin Random House Children's UK",
+        "description": null,
+        "bindingCode": "H",
+        "authors": [
+            {
+                "name": "Angela Song"
+            }
+        ],
+        "bic2Codes": [
+            {
+                "description": "Adventure",
+                "code": "YFC"
+            },
+            {
+                "description": "Fantasy",
+                "code": "YFH"
+            },
+            {
+                "description": "Music: general interest (Children's/YA)",
+                "code": "YNC"
+            },
+            {
+                "description": "Children's stationery",
+                "code": "YZ"
+            }
+        ],
+        "promotionDescription": null,
+        "runTime": null,
+        "fileSize": null,
+        "editedBy": [],
+        "illustratedBy": [],
+        "readBy": [],
+        "alternativeFormats": [
+            {
+                "productCode": "9780241863619",
+                "productId": 16206362,
+                "productGroupId": 1,
+                "productTypeId": 1,
+                "productTypeDescription": "Book",
+                "title": "KPop Demon Hunters: For the Fans!: Ultimate Fan Edition : The Official Storybook",
+                "contributor": "KPop Demon Hunters",
+                "starRating": 0,
+                "imageLocation": "",
+                "thumbLocation": "",
+                "price": 8.99,
+                "netPrice": 8.54,
+                "isPreOrder": true,
+                "isSellable": true,
+                "isComingSoon": false,
+                "format": "Hardback",
+                "stockUnits": 0,
+                "releaseDate": "2027-06-17T00:00:00",
+                "stockStatus": null,
+                "reportDate": null,
+                "productCodeClassNames": [],
+                "isLimitedStock": false
+            }
+        ],
+        "breadcrumbUrl": "/Search?fq=01120-1200001488-1214881560-1215601563-1215601568-1214881515-1215151517-1200003591-1235913592",
+        "containsKids": true
+    },
+    {
+        "title": "Skandar and the Spirit War : Unmissable finale to the adventure series that everyone is talking about! Volume 5",
+        "price": 7.99,
+        "netPrice": 7.59,
+        "percentDiscount": 5,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "<p>BLOODTHIRSTY UNICORNS. UNLIKELY HEROES. A MORTAL ENEMY.   Don’t miss this epic final adventure in the number 1 bestselling SKANDAR series, for fans of Harry Potter, Percy Jackson, Eragon and Impossible Creatures.</p><p>Pre-order THE FIRST UNICORN RIDER now to be one of the first to read an unmissable new magical adventure set in the incredible WORLD OF SKANDARSkandar is in hiding after the Chaos Cup where Rex Manning revealed a game-changing secret.</p><p>But as Rex prepares to invade the Mainland, the Islanders are not sure who to trust.   With one of Skandar’s closest friends now fighting for the enemy, Skandar must build new alliances – including an uneasy truce with Kenna.</p><p>To defeat Rex, Skandar and his friends will need to look back to the origins of the Island, and harness the full power of their elemental magic.   Can Skandar become the leader he needs to be – to save the Mainland and the heart of the Island itself?Get ready for unlikely heroes, elemental magic, sky battles, ancient secrets and ferocious unicorns in this highly anticipated adventure that will keep you reading after lights out!Praise for the SKANDAR series:‘The most popular children’s fantasy hero since Harry Potter’ – Telegraph‘Steadman has a vast imagination, her world-building is a joy, the battle scenes are thrilling and her characters charm.’ – The Times Children's Book of the Week‘Deft, dazzling and breathlessly exciting – it’s a joy to enter Skandar’s World.’ – Jonathan Stroud, author of Lockwood and Co. seriesSkandar and the Unicorn Thief was WATERSTONES CHILDREN'S BOOK OF THE YEAR 2022 and WINNER OF THE INDIE BOOK AWARDS 2023!Skandar and the Phantom Rider was one of THE SUNDAY TIMES BEST BOOKS FOR CHILDREN 2023.   *Skandar and the Chaos Trials was the Number 1 bestseller in the UK Nielsen Bookscan chart, 27th April 2024*Skandar and the Spirit War was the Children’s Number 1 besteller in the UK Nielsen Bookscan Chart 30th August 2025</p>",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Paperback / softback",
+        "productCode": "9781398524774",
+        "productId": 15724775,
+        "productTypeId": 1,
+        "productTypeDescription": "Book",
+        "imageLocation": "//whs.dmmserver.com/media/356/97813985/9781398524774.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/97813985/9781398524774.jpg",
+                "medium": "//whs.dmmserver.com/media/356/97813985/9781398524774.jpg",
+                "large": "//whs.dmmserver.com/media/640/97813985/9781398524774.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "BLOODTHIRSTY UNICORNS. UNLIKELY HEROES. A MORTAL ENEMY.   Don’t miss this epic final adventure in the number 1 bestselling SKANDAR series, for fans of Harry Potter, Percy Jackson, Eragon and ...",
+        "urlTrailer": null,
+        "stockUnits": 300,
+        "isLimitedStock": false,
+        "starRating": 5,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "A.F. Steadman",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2026-01-15T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "language": null,
+        "series": "Skandar",
+        "imprint": "Simon & Schuster Ltd",
+        "publisher": "Simon & Schuster Ltd",
+        "description": null,
+        "bindingCode": "P",
+        "authors": [
+            {
+                "name": "A.F. Steadman"
+            }
+        ],
+        "bic2Codes": [
+            {
+                "description": "Equestrian & animal sports",
+                "code": "WSN"
+            },
+            {
+                "description": "Adventure",
+                "code": "YFC"
+            },
+            {
+                "description": "Fantasy",
+                "code": "YFH"
+            },
+            {
+                "description": "Family",
+                "code": "YFN"
+            },
+            {
+                "description": "Animal stories",
+                "code": "YFP"
+            }
+        ],
+        "promotionDescription": null,
+        "runTime": null,
+        "fileSize": null,
+        "editedBy": [],
+        "illustratedBy": [],
+        "readBy": [],
+        "alternativeFormats": [
+            {
+                "productCode": "9781398524743",
+                "productId": 15639980,
+                "productGroupId": 1,
+                "productTypeId": 1,
+                "productTypeDescription": "Book",
+                "title": "Skandar and the Spirit War : Unmissable finale to the adventure series that everyone is talking about! Volume 5",
+                "contributor": "A.F. Steadman",
+                "starRating": 5,
+                "imageLocation": "//whs.dmmserver.com/media/356/97813985/9781398524743.jpg",
+                "thumbLocation": "//whs.dmmserver.com/media/140/97813985/9781398524743.jpg",
+                "price": 14.99,
+                "netPrice": 14.24,
+                "isPreOrder": false,
+                "isSellable": true,
+                "isComingSoon": false,
+                "format": "Hardback",
+                "stockUnits": 38,
+                "releaseDate": "2025-08-28T00:00:00",
+                "stockStatus": null,
+                "reportDate": null,
+                "productCodeClassNames": [],
+                "isLimitedStock": false
+            }
+        ],
+        "breadcrumbUrl": "/Search?fq=01120-1200001488-1214881560-1215601563-1215601568-1215601571-1215601572",
+        "containsKids": true
+    },
+    {
+        "title": "Unicornia: Rainbow Roller Skates : The bestselling illustrated magical unicorn series for kids aged 5-8, perfect as a Christmas gift or stocking filler",
+        "price": 7.99,
+        "netPrice": 7.59,
+        "percentDiscount": 5,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "<p>THE GLOBALLY BESTSELLING CHAPTER-BOOK SERIES ABOUT THE UNICORNIA ACADEMY OF MAGIC – PERFECT FOR FANS OF ISADORA MOON!Welcome to Unicornia, where unicorns are your best friends!</p><p>Here you'll discover potions, spells and so much more!It’s the day of the Magical Unicorn Show and Claudia is super excited to watch Chai and the other unicorns perform.</p><p>But – oh no! – she and her friends have missed the flying bus! How will they ever get there in time? Find out in this whizzy airborne adventure, filled with unicorn acrobatics, sparkling skies and zooming skates.   With colour illustrations, this magical chapter-book series is great for building confidence in newly independent readers.   There’s a whole world of Unicornia to discover:Unicornia: Learning to Fly – perfect for talking to children who are worried about starting schoolUnicornia: A Magical Birthday – perfect for birthdays and celebrationsUnicornia: The Cupcake Contest – perfect for budding bakers and for talking to children about teamworkUnicornia: The Dance Show – perfect for talking to children about stage fright and nervesUnicornia: The Frozen Palace – perfect for encouraging problem-solvingUnicornia: Rainbow Roller Skates – perfect for encouraging new skills and active outdoor funUnicornia: Camping in the Clouds – perfect for talking to children about anxieties, fears and first trips away from home Unicornia: A Snowy Surprise - perfect as a festive read or stocking fillerUnicornia: The Pyjama Party - PRE-ORDER NOW - perfect for talking to children about promises and making amendsUnicornia Colouring Book – perfect for nurturing creativity and keeping children occupied at home or on the move</p>",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Paperback / softback",
+        "productCode": "9781529529937",
+        "productId": 15885565,
+        "productTypeId": 1,
+        "productTypeDescription": "Book",
+        "imageLocation": "//whs.dmmserver.com/media/356/97815295/9781529529937.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/97815295/9781529529937.jpg",
+                "medium": "//whs.dmmserver.com/media/356/97815295/9781529529937.jpg",
+                "large": "//whs.dmmserver.com/media/640/97815295/9781529529937.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "THE GLOBALLY BESTSELLING CHAPTER-BOOK SERIES ABOUT THE UNICORNIA ACADEMY OF MAGIC – PERFECT FOR FANS OF ISADORA MOON!Welcome to Unicornia, where unicorns are your best friends!Here ...",
+        "urlTrailer": null,
+        "stockUnits": 185,
+        "isLimitedStock": false,
+        "starRating": 5,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Ana Punset",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2026-02-12T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "language": null,
+        "series": "Unicornia",
+        "imprint": "Walker Books Ltd",
+        "publisher": "Walker Books Ltd",
+        "description": null,
+        "bindingCode": "P",
+        "authors": [
+            {
+                "name": "Ana Punset"
+            }
+        ],
+        "bic2Codes": [
+            {
+                "description": "Fantasy",
+                "code": "YFH"
+            },
+            {
+                "description": "Romance",
+                "code": "YFM"
+            },
+            {
+                "description": "Mysteries & the supernatural (Children's/YA)",
+                "code": "YNX"
+            }
+        ],
+        "promotionDescription": null,
+        "runTime": null,
+        "fileSize": null,
+        "editedBy": [],
+        "illustratedBy": [
+            "Diana Vicedo"
+        ],
+        "readBy": [],
+        "alternativeFormats": [],
+        "breadcrumbUrl": "/Search?fq=01120-1200001488-1214881560-1215601568-1215601570-1214881515-1215151557",
+        "containsKids": true
+    },
+    {
+        "title": "Mouse by the Sea",
+        "price": 8.99,
+        "netPrice": 8.54,
+        "percentDiscount": 5,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "<p>Alice Melvin's award-winning Mouse is back for another mindful adventure in nature.     Join Mouse on his summer holiday by the seaside.</p><p>Each day brings new excitement, from sandcastles on the beach to ice creams on the promenade, sunbathing on the sand dunes to looking for treasures amongst the rock pools!</p><p>Beautifully detailed illustrations feature many plants and animals to identify, and the atmospheric rhyming text sets the scene for this perfect summer holiday.     The book also features a nature guide with fascinating facts about the different habitats and wildlife that Mouse has come across.</p>",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Paperback / softback",
+        "productCode": "9780500660379",
+        "productId": 15832749,
+        "productTypeId": 1,
+        "productTypeDescription": "Book",
+        "imageLocation": "//whs.dmmserver.com/media/356/97805006/9780500660379.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/97805006/9780500660379.jpg",
+                "medium": "//whs.dmmserver.com/media/356/97805006/9780500660379.jpg",
+                "large": "//whs.dmmserver.com/media/640/97805006/9780500660379.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "Alice Melvin's award-winning Mouse is back for another mindful adventure in nature.     Join Mouse on his summer holiday by the seaside.Each day brings new excitement, from sandcastles ...",
+        "urlTrailer": null,
+        "stockUnits": 74,
+        "isLimitedStock": false,
+        "starRating": 0,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Alice Melvin",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2026-01-15T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "language": null,
+        "series": "Mouse’s Adventures",
+        "imprint": "Thames & Hudson Ltd",
+        "publisher": "Thames & Hudson Ltd",
+        "description": null,
+        "bindingCode": "P",
+        "authors": [
+            {
+                "name": "Alice Melvin"
+            }
+        ],
+        "bic2Codes": [
+            {
+                "description": "Animal stories",
+                "code": "YFP"
+            }
+        ],
+        "promotionDescription": null,
+        "runTime": null,
+        "fileSize": null,
+        "editedBy": [],
+        "illustratedBy": [],
+        "readBy": [],
+        "alternativeFormats": [
+            {
+                "productCode": "9780500653654",
+                "productId": 10377071,
+                "productGroupId": 1,
+                "productTypeId": 1,
+                "productTypeDescription": "Book",
+                "title": "Mouse by the Sea : A Holiday in Nature",
+                "contributor": "Alice Melvin",
+                "starRating": 5,
+                "imageLocation": "//whs.dmmserver.com/media/356/97805006/9780500653654.jpg",
+                "thumbLocation": "//whs.dmmserver.com/media/140/97805006/9780500653654.jpg",
+                "price": 14.99,
+                "netPrice": 14.24,
+                "isPreOrder": false,
+                "isSellable": true,
+                "isComingSoon": false,
+                "format": "Hardback",
+                "stockUnits": 0,
+                "releaseDate": "2025-03-06T00:00:00",
+                "stockStatus": null,
+                "reportDate": null,
+                "productCodeClassNames": [],
+                "isLimitedStock": false
+            }
+        ],
+        "breadcrumbUrl": "/Search?fq=01120-1200001488-1214881560-1215601572",
+        "containsKids": true
+    },
+    {
+        "title": "Release Me",
+        "price": 16.99,
+        "netPrice": 16.14,
+        "percentDiscount": 5,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "<p>The searing second volume in a new series set in the #1 global bestselling Shatter Me universe ten years after the fall of The Reestablishment.                                   Pre-order the stunning Special First Edition of Release Me which features a limited edition blue foiled board design beneath the dust jacket – exclusive to the first print run.</p><p>Available while stock lasts!                    Rosabelle Wolff had a plan. Now she wants revenge. To save her sister she needs to get back home and destroy the system that created her.</p><p>Rosabelle’s greatest strength is her ability to deaden her mind and body; it’s the only way to survive the surveillance state of Ark Island.</p><p>But lately her heart has been beating harder; her thoughts are spiraling; her defenses are coming undone.             And there’s only one person to blame.             James Anderson had a plan. Now he has nothing but problems. Rosabelle might be the ally they need in a fight against The Reestablishment, but no one wants to trust an enemy assassin.</p><p>It doesn’t help that Rosabelle’s not much of a talker, doesn’t work well in groups, and kills people on instinct.</p><p>Taking her side has cost James nearly everything—but keeping her alive might help save his world.             If only he could convince his older brother.             Aaron Warner Anderson has a headache. Something dark is coming, and Rosabelle’s arrival is just a prelude.</p><p>In her, he sees shades of himself he can’t trust, and worse: he can no longer get a read on the girl.</p><p>She’s a dead battery, emanating no emotional feedback.</p><p>At least not until James walks into a room…          Volcanic tension, breathless reveals, breakneck action—and a dystopian world that never stops raising the stakes:                                    Welcome back to The New Republic.</p>",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Hardback",
+        "productCode": "9780008718176",
+        "productId": 15929755,
+        "productTypeId": 1,
+        "productTypeDescription": "Book",
+        "imageLocation": "//whs.dmmserver.com/media/356/97800087/9780008718176.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/97800087/9780008718176.jpg",
+                "medium": "//whs.dmmserver.com/media/356/97800087/9780008718176.jpg",
+                "large": "//whs.dmmserver.com/media/640/97800087/9780008718176.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "The searing second volume in a new series set in the #1 global bestselling Shatter Me universe ten years after the fall of The Reestablishment.                                   Pre-order the ...",
+        "urlTrailer": null,
+        "stockUnits": 91,
+        "isLimitedStock": false,
+        "starRating": 5,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Tahereh Mafi",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2026-04-07T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "language": null,
+        "series": "Shatter Me: The New Republic",
+        "imprint": "Electric Monkey",
+        "publisher": "HarperCollins Publishers",
+        "description": null,
+        "bindingCode": "H",
+        "authors": [
+            {
+                "name": "Tahereh Mafi"
+            }
+        ],
+        "bic2Codes": [
+            {
+                "description": "General",
+                "code": "YFB"
+            },
+            {
+                "description": "Thrillers (Children's/YA)",
+                "code": "YFCB"
+            },
+            {
+                "description": "Science fiction",
+                "code": "YFG"
+            },
+            {
+                "description": "Fantasy romance (Teenage)",
+                "code": "YFHR"
+            },
+            {
+                "description": "Romance",
+                "code": "YFM"
+            },
+            {
+                "description": "Family",
+                "code": "YFN"
+            }
+        ],
+        "promotionDescription": null,
+        "runTime": null,
+        "fileSize": null,
+        "editedBy": [],
+        "illustratedBy": [],
+        "readBy": [],
+        "alternativeFormats": [
+            {
+                "productCode": "9780008718183",
+                "productId": 16199017,
+                "productGroupId": 1,
+                "productTypeId": 1,
+                "productTypeDescription": "Book",
+                "title": "Release Me",
+                "contributor": "Tahereh Mafi",
+                "starRating": 5,
+                "imageLocation": "//whs.dmmserver.com/media/356/97800087/9780008718183.jpg",
+                "thumbLocation": "//whs.dmmserver.com/media/140/97800087/9780008718183.jpg",
+                "price": 9.99,
+                "netPrice": 9.49,
+                "isPreOrder": true,
+                "isSellable": true,
+                "isComingSoon": false,
+                "format": "Paperback / softback",
+                "stockUnits": 0,
+                "releaseDate": "2027-02-11T00:00:00",
+                "stockStatus": null,
+                "reportDate": null,
+                "productCodeClassNames": [],
+                "isLimitedStock": false
+            }
+        ],
+        "breadcrumbUrl": "/Search?fq=01120-1200001488-1214881560-1215601562-1215601563-1215631564-1215601567-1215601568-1215683632-1215601570-1215601571",
+        "containsKids": true
+    },
+    {
+        "title": "Our Infinite Fates",
+        "price": 9.99,
+        "netPrice": 9.49,
+        "percentDiscount": 5,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "<p>THE NUMBER ONE NEW YORK TIMES BESTSELLER'Impossible to put down' V.E.</p><p>Schwab, international bestselling author of The Invisible Life of Addie LaRueA star-crossed lovers romance that spans a millennia, for fans of The Invisible Life of Addie LaRue, They Both Die at the End and One DayThey've loved each other in every lifetime.</p><p>They've killed each other in every one.   Evelyn can remember all her past lives. She can also remember that in every single one, she’s been murdered before her eighteenth birthday.   The problem is that she’s quite fond of the one she’s in now, and more importantly, her sister needs her for bone marrow transplants to stay alive.</p><p>So now she has to:find the centuries-old enemy who hunts her through each life and destroy them foreverfigure out exactly why she’s being hunted in the first place,try quite hard not to fall in love with them…again.   This edition features an exclusive bonus chapter!Everyone's falling for Our Infinite Fates . . .   'Utter magnificence' - Marian Keyes, international bestselling author of My Friend Rachel‘Vividly beautiful and brilliantly transcendent’ – Amélie Wen Zhao, New York Times bestselling author of the Song of the Last Kingdom duology‘An iridescent ode to love, life and humanity’ – Bea Fitzgerald, Sunday Times bestselling author of Girl, Goddess, Queen'Evelyn and Arden are a pair for the ages' - Ayana Gray, New York Times bestselling author Beasts of Prey'Our Infinite Fates demands to be read in one sitting.' – M.</p><p>K. Lobb, Sunday Times bestselling author of Seven Faceless Saints'Our Infinite Fates is the kind of book that only comes around once in a lifetime.</p><p>Gives enemies to lovers a whole new meaning.' – Kara A.</p><p>Kennedy, author of I Will Never Leave You'One of the best books I've ever read.' – Rachel Greenlaw, author of Compass and Blade</p>",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Paperback / softback",
+        "productCode": "9780241671115",
+        "productId": 15718305,
+        "productTypeId": 1,
+        "productTypeDescription": "Book",
+        "imageLocation": "//whs.dmmserver.com/media/356/97802416/9780241671115.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/97802416/9780241671115.jpg",
+                "medium": "//whs.dmmserver.com/media/356/97802416/9780241671115.jpg",
+                "large": "//whs.dmmserver.com/media/640/97802416/9780241671115.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "THE NUMBER ONE NEW YORK TIMES BESTSELLER'Impossible to put down' V.E.Schwab, international bestselling author of The Invisible Life of Addie LaRueA star-crossed lovers romance that ...",
+        "urlTrailer": null,
+        "stockUnits": 68,
+        "isLimitedStock": false,
+        "starRating": 5,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Laura Steven",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2026-01-29T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "language": null,
+        "series": "",
+        "imprint": "Penguin Books Ltd",
+        "publisher": "Penguin Random House Children's UK",
+        "description": null,
+        "bindingCode": "P",
+        "authors": [
+            {
+                "name": "Laura Steven"
+            }
+        ],
+        "bic2Codes": [
+            {
+                "description": "Fantasy romance (Teenage)",
+                "code": "YFHR"
+            },
+            {
+                "description": "Romance",
+                "code": "YFM"
+            }
+        ],
+        "promotionDescription": null,
+        "runTime": null,
+        "fileSize": null,
+        "editedBy": [],
+        "illustratedBy": [],
+        "readBy": [],
+        "alternativeFormats": [
+            {
+                "productCode": "9780241833575",
+                "productId": 16094127,
+                "productGroupId": 1,
+                "productTypeId": 1,
+                "productTypeDescription": "Book",
+                "title": "Our Infinite Fates",
+                "contributor": "Laura Steven",
+                "starRating": 5,
+                "imageLocation": "//whs.dmmserver.com/media/356/97802418/9780241833575.jpg",
+                "thumbLocation": "//whs.dmmserver.com/media/140/97802418/9780241833575.jpg",
+                "price": 30,
+                "netPrice": 28.5,
+                "isPreOrder": false,
+                "isSellable": true,
+                "isComingSoon": false,
+                "format": "Hardback",
+                "stockUnits": 465,
+                "releaseDate": "2026-09-24T00:00:00",
+                "stockStatus": null,
+                "reportDate": null,
+                "productCodeClassNames": [],
+                "isLimitedStock": false
+            }
+        ],
+        "breadcrumbUrl": "/Search?fq=01120-1200001488-1214881560-1215601568-1215683632-1215601570",
+        "containsKids": true
+    },
+    {
+        "title": "Cruel is the Light",
+        "price": 9.99,
+        "netPrice": 9.49,
+        "percentDiscount": 5,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "<p>AN INSTANT NUMBER ONE BESTSELLER THE EPIC AND SIZZLING YA ROMANTASY THAT EVERYONE IS TALKING ABOUT.</p><p>SOON TO BE YOUR NEXT OBSESSION . . .   *Features map artwork by Virginia Allyn*THEY SAY LOVE CONQUERS ALL . . .   BUT CAN LOVE WIN IN A WAR BETWEEN DEMONS AND EXORCISTS?OR WILL IT JUST TEAR THEM ALL APART . . . ?A brutal war between demons and humanity has raged across Europe for over a century.</p><p>At its heart are two elite soldiers: Selene Alleva, a powerful exorcist trained at the prestigious Vatican Academy, and foot soldier, Jules Lacroix, unrivalled in battle.   When their paths cross, despite initial distrust – then unwelcome attraction – Jules and Selene discover a terrible secret at the heart of the holy Vatican City . . .   Soon Jules is forced to question everything he’s ever known – including himself. And Selene, unable to ignore her growing feelings for Jules, must make an impossible choice between love and duty.   Serpent and Dove meets Empire of the Vampire, with a star-crossed, enemies-to-lovers romance at its heart.</p><p>Perfect for fans of Powerless, Fourth Wing and Divine Rivals.   PRAISE FOR CRUEL IS THE LIGHT:‘Sinister magic, crackling banter, and sizzling tension’ Emily Thiede, author of This Vicious Grace‘A masterclass in romantasy . . . Thoroughly scorching’ Bea Fitzgerald, bestselling author of Girl, Goddess, Queen‘A story of forbidden love with yearning so keen it cut. . . Bound to be your next obsession.’ Eliza Chan, bestselling author of Fathomfolk‘Drenched with dark magic, woven with complex morals and sprinkled with true love.’ Kika Hatzopoulou, bestselling author of Threads That Bind‘A powerhouse debut . . . Gripping, vivid and beautifully written’ Vanessa Len, bestselling author of Only a Monster‘A beautifully crafted fantasy.</p><p>I could not put it down. Dark and romantic, twisting and full of tension.’ Imani Erriu, bestselling author of Heavenly Bodies‘I'm obsessed . . . and I'm going to need to join an emotional support group in the wait for book two.’‘This book is for sure to be a new romantasy obsession, and I am hooked.</p><p>The ending left me itching for more and I cannot wait for the continuation of the story.’‘It completely consumed me.’‘I loved everything about this book, from the world building and politics to the lead and side characters, the tension, the simping… ugh so good.’‘My new obsession, I will never stop recommending this book!’‘WOW!!!!! . . . This book is PERFECTION!!! A captivating, swoon-worthy perfection that I can't get enough of!’Please note: stock may differ depending on availability.</p>",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Paperback / softback",
+        "productCode": "9780241635315",
+        "productId": 15701103,
+        "productTypeId": 1,
+        "productTypeDescription": "Book",
+        "imageLocation": "//whs.dmmserver.com/media/356/97802416/9780241635315.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/97802416/9780241635315.jpg",
+                "medium": "//whs.dmmserver.com/media/356/97802416/9780241635315.jpg",
+                "large": "//whs.dmmserver.com/media/640/97802416/9780241635315.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "AN INSTANT NUMBER ONE BESTSELLER THE EPIC AND SIZZLING YA ROMANTASY THAT EVERYONE IS TALKING ABOUT.SOON TO BE YOUR NEXT OBSESSION . . .   *Features map artwork by Virginia Allyn*THEY ...",
+        "urlTrailer": null,
+        "stockUnits": 76,
+        "isLimitedStock": false,
+        "starRating": 5,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Sophie Clark",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2026-01-01T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "language": null,
+        "series": "Cruel is the Light",
+        "imprint": "Penguin Books Ltd",
+        "publisher": "Penguin Random House Children's UK",
+        "description": null,
+        "bindingCode": "P",
+        "authors": [
+            {
+                "name": "Sophie Clark"
+            }
+        ],
+        "bic2Codes": [
+            {
+                "description": "Adventure",
+                "code": "YFC"
+            },
+            {
+                "description": "Thrillers (Children's/YA)",
+                "code": "YFCB"
+            },
+            {
+                "description": "Fantasy romance (Teenage)",
+                "code": "YFHR"
+            },
+            {
+                "description": "Romance",
+                "code": "YFM"
+            }
+        ],
+        "promotionDescription": null,
+        "runTime": null,
+        "fileSize": null,
+        "editedBy": [],
+        "illustratedBy": [],
+        "readBy": [],
+        "alternativeFormats": [],
+        "breadcrumbUrl": "/Search?fq=01120-1200001488-1214881560-1215601563-1215631564-1215601568-1215683632-1215601570",
+        "containsKids": true
+    },
+    {
+        "title": "The Sun and the Starmaker : The Spellbinding Romantasy Sensation from the Author of The Nature of Witches",
+        "price": 16.99,
+        "netPrice": 16.14,
+        "percentDiscount": 5,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "<p>There once was a village so far north that most considered it the top of the world... and in that village, the Sun fell in love with her Starmaker.</p><p>From the New York Times bestselling author of The Nature of Witches comes a whimsical and sweeping romantic fantasy.   Nestled deep in the snowy mountains of the Lost Range, the village of Reverie is a small miracle.</p><p>Beyond the reach of the Sun, Reverie is dependent upon the magic of the mysterious Starmaker: every morning, he trudges across a vast glacier and pulls in sunlight over the peaks, providing the village with the light it needs to survive.   Aurora Finch grew up on tales of the Starmaker’s magic, never imagining she’d one day meet him.</p><p>But on the morning of her wedding, a fateful encounter in the frostbitten woods changes everything.</p><p>The Starmaker senses a powerful magic within her and demands she come study under his guidance.</p><p>With her newfound abilities tied to the survival of the village, Aurora is swept away to his ice-covered castle and far from everything she’s ever known.   The Starmaker is as cold and distant as the mountain itself, leaving Aurora to explore his enchanted castle alone.</p><p>Yet the more she discovers about the sorcerer, the stronger their attraction grows, pulling her closer to the secrets he refuses to share.</p><p>But a deadly frost approaches and Aurora must uncover what the Starmaker is hiding before she is left in an endless winter that even the Sun cannot touch.   Rachel Griffin delivers a spellbinding and original young adult romantasy tale, with captivating romance and incredible world-building that is sure to ignite the hearts and minds of genre fans.   TropesRomantasyEnemies to Lovers RomanceMagical FantasyYoung Adult</p>",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Hardback",
+        "productCode": "9781464272509",
+        "productId": 15727834,
+        "productTypeId": 1,
+        "productTypeDescription": "Book",
+        "imageLocation": "//whs.dmmserver.com/media/356/97814642/9781464272509.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/97814642/9781464272509.jpg",
+                "medium": "//whs.dmmserver.com/media/356/97814642/9781464272509.jpg",
+                "large": "//whs.dmmserver.com/media/640/97814642/9781464272509.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "There once was a village so far north that most considered it the top of the world... and in that village, the Sun fell in love with her Starmaker.From the New York Times bestselling ...",
+        "urlTrailer": null,
+        "stockUnits": 43,
+        "isLimitedStock": false,
+        "starRating": 5,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Rachel Griffin",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2026-02-17T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "language": null,
+        "series": "",
+        "imprint": "Sourcebooks Fire",
+        "publisher": "Sourcebooks, Inc",
+        "description": null,
+        "bindingCode": "H",
+        "authors": [
+            {
+                "name": "Rachel Griffin"
+            }
+        ],
+        "bic2Codes": [
+            {
+                "description": "Fantasy",
+                "code": "YFH"
+            },
+            {
+                "description": "Witches & ghosts (Children's/YA)",
+                "code": "YNXW"
+            }
+        ],
+        "promotionDescription": null,
+        "runTime": null,
+        "fileSize": null,
+        "editedBy": [],
+        "illustratedBy": [],
+        "readBy": [],
+        "alternativeFormats": [
+            {
+                "productCode": "9781464264290",
+                "productId": 16051879,
+                "productGroupId": 1,
+                "productTypeId": 1,
+                "productTypeDescription": "Book",
+                "title": "The Sun and the Starmaker : The Spellbinding Romantasy Sensation from the Author of The Nature of Witches",
+                "contributor": "Rachel Griffin",
+                "starRating": 0,
+                "imageLocation": "//whs.dmmserver.com/media/356/97814642/9781464264290.jpg",
+                "thumbLocation": "//whs.dmmserver.com/media/140/97814642/9781464264290.jpg",
+                "price": 8.99,
+                "netPrice": 8.54,
+                "isPreOrder": true,
+                "isSellable": true,
+                "isComingSoon": false,
+                "format": "Paperback / softback",
+                "stockUnits": 0,
+                "releaseDate": "2027-05-04T00:00:00",
+                "stockStatus": null,
+                "reportDate": null,
+                "productCodeClassNames": [],
+                "isLimitedStock": false
+            }
+        ],
+        "breadcrumbUrl": "/Search?fq=01120-1200001488-1214881560-1215601568-1214881515-1215151557-1215571559",
+        "containsKids": true
+    },
+    {
+        "title": "The Swan's Daughter : discover the New York Times bestseller about an enchanting, fairy-tale inspired curse",
+        "price": 20,
+        "netPrice": 19,
+        "percentDiscount": 5,
+        "showPercentDiscount": false,
+        "storeFrontCatalogueDescription": "<p>**#1  SUNDAY TIMES BESTSELLER** NEW YORK TIMES BESTSELLER**  Get swept away by bestselling sensation, Roshani Chokshi's new fantasy standalone brimming with cursed love.</p><p>Prince Arris knows that marriage means murder. After poorly wording a wish to a sea witch, all one needs to rule the Isle of Malys is the heart and hand in marriage of the kingdom's heir.</p><p>Thus, Arris expects that the day of his marriage will be the one of his murdering.</p><p>His only chance at a long life is finding true and lasting love.   When Arris's parents announce a tournament of brides to compete for the throne, a slew of eligible, lovely and (possibly murderous) bachelorettes make their way to Rathe Castle.</p><p>But Arris cannot tell who is here out of love for him . . . or lust for power.   Until he meets Demelza. As a veritas swan, Demelza's song wrings out the truth.</p><p>Forced into hiding, Demelza strikes a deal. Arris will provide her with safekeeping in exchange for her truth-telling song to sort through his potential brides.   While Arris is used to dodging death threats and Demelza is accustomed to fighting for her voice to be heard, to survive the tournament of brides requires a different kind of bravery. And perhaps the bravest thing one can do is not merely protect one's life but find the courage to chase a life worth living.   TropesFairy tale  Ballroom dance Enchantments and spells Star Crossed romance Proximity READERS LOVE THE SWAN'S DAUGHTER!'Gorgeously whimsical, witty, and laugh-out-loud hilarious fairytale that's a feast for the imaginable might just become your newest obsession!'  ????? 'The friendship and blossoming romance were so sweet and rewarding.'   ????? 'An incredible read'    ????? 'This book is cosy, strange, romantic, funny, and quietly devastating.</p><p>I didn't want it to end. I will absolutely be thinking about it at 2am.' ????? 'I am absolutely in love with the way Chokshi writes.</p><p>This book is dark, whimsical, lush and romantic.' ????? 'This was everything. Whimsical and magical with a solid plot and such lovable characters.</p><p>I adored this book!' ?????</p>",
+        "catalogueDescription": null,
+        "richContentDescription": null,
+        "format": "Hardback",
+        "productCode": "9781399717564",
+        "productId": 15826691,
+        "productTypeId": 1,
+        "productTypeDescription": "Book",
+        "imageLocation": "//whs.dmmserver.com/media/356/97813997/9781399717564.jpg",
+        "prodImages": [
+            {
+                "small": "//whs.dmmserver.com/media/140/97813997/9781399717564.jpg",
+                "medium": "//whs.dmmserver.com/media/356/97813997/9781399717564.jpg",
+                "large": "//whs.dmmserver.com/media/640/97813997/9781399717564.jpg",
+                "type": 0
+            }
+        ],
+        "isFeefoEnabled": false,
+        "isLibraryThingEnabled": false,
+        "libraryThingStarRating": 0,
+        "libraryThingReviewCount": 0,
+        "smallDescription": "**#1  SUNDAY TIMES BESTSELLER** NEW YORK TIMES BESTSELLER**  Get swept away by bestselling sensation, Roshani Chokshi's new fantasy standalone brimming with cursed love.Prince Arris ...",
+        "urlTrailer": null,
+        "stockUnits": 18,
+        "isLimitedStock": false,
+        "starRating": 5,
+        "isPreOrder": false,
+        "isSellable": true,
+        "isComingSoon": false,
+        "contributor": "Roshani Chokshi",
+        "promotionId": 0,
+        "promotionBanner": null,
+        "promotionBadge": null,
+        "releaseDate": "2026-01-08T00:00:00",
+        "availability": [
+            "instock"
+        ],
+        "isInWishlist": false,
+        "isWishlistEnabled": false,
+        "wasAddedToWishlist": false,
+        "isAlternativeFormatsEnabled": true,
+        "stockStatus": null,
+        "reportDate": null,
+        "productCodeClassNames": [],
+        "language": null,
+        "series": "",
+        "imprint": "Hodderscape",
+        "publisher": "Hodder & Stoughton",
+        "description": null,
+        "bindingCode": "H",
+        "authors": [
+            {
+                "name": "Roshani Chokshi"
+            }
+        ],
+        "bic2Codes": [
+            {
+                "description": "Fantasy",
+                "code": "FM"
+            },
+            {
+                "description": "Fantasy",
+                "code": "YFH"
+            },
+            {
+                "description": "Personal & social issues: sexuality & relationsh..",
+                "code": "YXS"
+            }
+        ],
+        "promotionDescription": null,
+        "runTime": null,
+        "fileSize": null,
+        "editedBy": [],
+        "illustratedBy": [],
+        "readBy": [],
+        "alternativeFormats": [
+            {
+                "productCode": "9781399717601",
+                "productId": 16213394,
+                "productGroupId": 1,
+                "productTypeId": 1,
+                "productTypeDescription": "Book",
+                "title": "The Swan's Daughter : discover the New York Times bestseller about an enchanting, fairy-tale inspired curse",
+                "contributor": "Roshani Chokshi",
+                "starRating": 4,
+                "imageLocation": "//whs.dmmserver.com/media/356/97813997/9781399717601.jpg",
+                "thumbLocation": "//whs.dmmserver.com/media/140/97813997/9781399717601.jpg",
+                "price": 10.99,
+                "netPrice": 10.44,
+                "isPreOrder": true,
+                "isSellable": true,
+                "isComingSoon": false,
+                "format": "Paperback / softback",
+                "stockUnits": 0,
+                "releaseDate": "2027-01-21T00:00:00",
+                "stockStatus": null,
+                "reportDate": null,
+                "productCodeClassNames": [],
+                "isLimitedStock": false
+            }
+        ],
+        "breadcrumbUrl": "/Search?fq=01120-1200001488-1214881560-1215601568-1214881489-1214891502",
+        "containsKids": true
+    }
+]

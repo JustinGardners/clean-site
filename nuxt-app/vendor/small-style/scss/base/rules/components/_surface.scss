@@ -1,0 +1,69 @@
+@use "../../../theme" as *;
+@use "../../variables/props/colors" as color-props;
+@use "../../variables/components/buttons" as buttons-vars;
+@use "../../mixins/rules/components/buttons" as buttons;
+
+$_color-prefix: getColorPrefix();
+
+  // @debug $_color-prefix;
+  $button-color-variations: ();
+  @each $color in $colorIncludes {
+    $button-color-variations: append($button-color-variations, unquote('.button--#{$color}'), comma);
+  }
+
+@include output-rules-with-scope() {
+  [data-surface] {
+    $default-surface-color: get-contrast();
+    $default-surface-color-muted: get-contrast-muted();
+    --color: var(--surface-color, #{$default-surface-color});
+    --color-muted: var(--surface-color-muted, #{$default-surface-color-muted});
+    --bg-color: var(--surface-bg-color, var(--color-light, var(--root-bg, #fff)));
+    color: var(--color);
+    --field-border-color: color-mix(in oklab, var(--bg-color), var(--field-border-color-tint,#000) calc(var(--surface-depth, 1) * 5%) );
+    background-color: var(--bg-color);
+
+    @layer base {
+      :where(#{buttons-vars.$button-selectors}) {
+        &:not(:is(#{$button-color-variations})) {
+          @include buttons.inverted-rules();
+        }        
+      }
+    }
+  }
+
+  @each $color in $surface-colors {
+    @layer base {
+      [data-surface="#{$color}"] {
+        --surface-bg-color: var(--#{$_color-prefix}#{$color});
+        --surface-color: var(--#{$_color-prefix}#{$color}-contrast);
+        :where(#{buttons-vars.$button-selectors}) {
+          // --button-background-color: var(--surface-color);
+          // --button-color: var(--surface-bg-color);
+          &:not(:is(#{$button-color-variations})) {
+            @include buttons.gen-button-color($color);
+            &:hover {
+              @include buttons.inverted-state-rule-output(hover);
+              @include buttons.inverted-state-color-variation($color, hover);
+            }
+            &:focus {
+              @include buttons.inverted-state-rule-output(focus);
+              @include buttons.inverted-state-color-variation($color, focus);
+            }
+          }
+          &.button--outline {
+            --button-color: var(--surface-color);
+            --button-background-color: transparent;
+            --button-border-color: var(
+              --button-color
+            ); /// this should be baked into button rules
+          }          
+        }
+      }
+    }
+  }
+
+  :where([class*="border"]):not(#{buttons-vars.$button-selectors}) {
+      border-color: var(--field-border-color, var(--color-grey-10, #d1d5db));
+  }
+
+}

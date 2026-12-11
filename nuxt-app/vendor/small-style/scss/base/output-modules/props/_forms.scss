@@ -1,0 +1,5 @@
+@use "../../mixins/rules/props/forms" as forms;
+
+@layer base.props {
+    @include forms.output-forms-props();
+}

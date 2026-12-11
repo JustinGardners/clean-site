@@ -1,0 +1,31 @@
+@use "../../mixins/rules/components/layout" as *;
+@use "../../mixins/output-rules-with-scope" as *;
+
+@mixin all-layout-styles() {
+
+    .wrapper {
+      @include wrapper();
+    }
+
+    .wrapper-grid {
+      @include wrapper-grid();
+    }
+
+    .layout-grid {
+      @include layout-grid();
+
+      &.layout-grid--column-count {
+        @include layout-grid-column-count();
+      }
+    }
+
+    .flex-layout-grid {
+      @include flex-layout-grid();
+    }
+}
+
+@include output-rules-with-scope() {
+  @layer base {
+    @include all-layout-styles();
+  }
+}
