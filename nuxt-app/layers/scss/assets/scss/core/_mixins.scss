@@ -318,3 +318,72 @@ $btn-hover: #002262;
   margin-right: 4px;
   overflow: clip;
 }
+
+/// New mixins from George
+@mixin lineclamp($l: 2) {
+  display: -webkit-box;
+  -webkit-line-clamp: $l;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+@mixin product-corner-tag {
+  position: relative;
+
+  &::before,
+  &::after {
+    position: absolute;
+    display: block;
+    z-index: $z-overlay;
+  }
+
+  &::before {
+    content: "";
+    top: -0.125rem;
+    left: -0.125rem;
+    width: 4.5rem;
+    height: 4.5rem;
+    background: var(--corner-bg);
+    border-radius: $radius-lg $radius-sm $radius-sm $radius-sm;
+    clip-path: polygon(0 0, 100% 0, 0 100%);
+  }
+
+  &::after {
+    content: var(--corner-text);
+    top: 0.5rem;
+    left: 0.5rem;
+    transform: rotate(-45deg);
+    color: var(--corner-colour);
+    min-width: 4cap;
+    aspect-ratio: 1;
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1;
+    text-box-edge: text alphabetic;
+    text-box-trim: trim-both;
+    white-space: pre-wrap;
+  }
+}
+
+@mixin product-badge-tag {
+  position: relative;
+
+  &::after {
+    content: var(--badge-text);
+    position: absolute;
+    right: 50%;
+    bottom: 0;
+    transform: translate(50%, 35%);
+    width: max-content;
+    padding: 0.5rem 1rem;
+    background: var(--badge-bg);
+    color: var(--badge-colour);
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1;
+    text-box-edge: cap alphabetic;
+    text-box-trim: trim-both;
+    border-radius: $radius-sm;
+    z-index: $z-overlay;
+  }
+}

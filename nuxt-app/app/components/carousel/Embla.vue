@@ -3,11 +3,10 @@ import useEmblaCarousel from "embla-carousel-vue";
 
 const props = defineProps<{
   slides?: unknown[];
+  options?: Parameters<typeof useEmblaCarousel>[0];
 }>();
 
-const [emblaRef, emblaApi] = useEmblaCarousel({
-  loop: true,
-});
+const [emblaRef, emblaApi] = useEmblaCarousel(props.options ?? {});
 
 const goToPrev = () => emblaApi.value?.scrollPrev();
 const goToNext = () => emblaApi.value?.scrollNext();
@@ -17,6 +16,7 @@ const slots = useSlots();
 </script>
 
 <template>
+  
   <div class="embla">
     <div ref="emblaRef" class="embla__viewport">
       <div class="embla__container">
@@ -30,9 +30,7 @@ const slots = useSlots();
         </template>
       </div>
     </div>
-
-    <button v-if="(slides && slides.length > 1) || (slots.slides && slots.slides().length > 1)" class="embla-btn js-prev" @click="goToPrev">◀</button>
-
-    <button v-if="(slides && slides.length > 1) || (slots.slides && slots.slides().length > 1)" class="embla-btn js-next" @click="goToNext">▶</button>
+    <button v-if="(slides && slides.length > 1) || (slots.slides && slots.slides().length > 1)" class="embla-btn" @click="goToPrev">◀</button>
+    <button v-if="(slides && slides.length > 1) || (slots.slides && slots.slides().length > 1)" class="embla-btn" @click="goToNext">▶</button>
   </div>
 </template>

@@ -12,6 +12,9 @@ const heroBannerSlides: HeroProps[] = [
       label: "Explore",
       href: "/search?category=fantasy"
     },
+    classes: {
+      pictureImage: 'tw:mix-blend-luminosity',
+    },    
     config: {
       backdrop: true,
       showAllSlots: false,
@@ -166,57 +169,6 @@ const chunkArray = (array: any[], size: number) => {
       <button x-on:click="count++">Increment</button>
     </div>
   </section> -->
-  <!-- <Hero
-    title="Hero"
-    :classes="{
-      pictureImage: 'tw:mix-blend-luminosity',
-    }"
-    :config="{
-      backdrop: true,
-      directionLayout: {
-        col: {
-          backdropDirection: 'to-left',
-          backdropAnchorToPicture: true,
-        },
-        row: {
-          backdropDirection: 'to-top',
-          backdropAnchorToPicture: true,
-        },
-      },
-      title: {
-        size: 'display-lg',
-      },
-    }"
-  /> -->
-
-<!-- <Hero
-    title="Hero"
-    :classes="{
-      pictureImage: 'tw:mix-blend-luminosity',
-    }"
-    subtitle="Subtitle goes here"
-    :ctas="{
-      label: 'Explore',
-      href: '#'
-    }"
-    :config="{
-      backdrop: true,
-      showAllSlots: false,
-      directionLayout: {
-        col: {
-          backdropDirection: 'to-left',
-          backdropAnchorToPicture: true,
-        },
-        row: {
-          backdropDirection: 'to-top',
-          backdropAnchorToPicture: true,
-        },
-      },
-      title: {
-        size: 'display-lg',
-      },
-    }"
-  />    -->
 
   <CarouselHeroCarousel :banners="heroBannerSlides" />
 
@@ -746,15 +698,12 @@ const chunkArray = (array: any[], size: number) => {
     </LayoutGrid>
   </Block>
 
-  <!-- <CarouselProductRail
-    title="Bestsellers"
-    :products="populateProductArray(8)"
-    view-more-url="/books/bestsellers"
-  /> -->
 
+    <Block>
       <CarouselEmbla
-        class="js-product-rail product-rail__carousel"
-        :slides="populateProductArray(8)"
+        :slides="populateProductArray(8)"        
+        :options="{}"
+        class="tw:[--embla-slide-width:20%]"
       >
         <template #slides>
           <template v-for="(slide, index) in populateProductArray(8)" :key="index">
@@ -771,5 +720,6 @@ const chunkArray = (array: any[], size: number) => {
           </template>
         </template>
       </CarouselEmbla>
+    </Block>
 
 </template>

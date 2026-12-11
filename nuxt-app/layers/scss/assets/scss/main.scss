@@ -42,8 +42,6 @@ $tw-prefix: "tw-"!default;
 
 
 @layer framework.modules {
-  @import "@glidejs/glide/src/assets/sass/glide.core";
-  @import "@glidejs/glide/src/assets/sass/glide.theme";
   @import "./modules/modules";
 }
 

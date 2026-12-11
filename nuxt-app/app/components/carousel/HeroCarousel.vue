@@ -12,7 +12,7 @@ defineProps<{
 </script>
 
 <template>
-  <section class="hero-carousel">
+  <section class="hero-carousel tw:overflow-clip">
     <Embla class="js-hero-carousel" :slides="banners">
       <template #slide="{ slide }">
         <HeroBanner :banner="slide as Hero" />
