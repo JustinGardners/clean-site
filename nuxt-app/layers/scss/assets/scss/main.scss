@@ -37,7 +37,6 @@ $tw-prefix: "tw-"!default;
 // $grid-breakpoints: map.set($grid-breakpoints, "md", 790px);
 
 // @debug map-get($grid-breakpoints , 'md' );
-@import "./framework/modules/variables";
 
 @import "./core/variables";
 
@@ -45,7 +44,7 @@ $tw-prefix: "tw-"!default;
 @layer framework.modules {
   @import "@glidejs/glide/src/assets/sass/glide.core";
   @import "@glidejs/glide/src/assets/sass/glide.theme";
-  @import "./framework/modules";
+  @import "./modules/modules";
 }
 
 @layer framework.bs {

@@ -23,6 +23,14 @@
     }
 }
 
+.refineItem {
+    border-top: 1px solid var(--field-border-color);
+
+    &:first-child {
+        border-top: none;
+    }
+}
+
 .refineItem .facetDetailList {
     overflow: clip;
 
@@ -52,10 +60,15 @@
 }
 
 .refineItem>h5 {
-    --marker-size: 1em;
+    --marker-size: 1.25em;
     display: grid;
     grid-template-columns: 1fr var(--marker-size);
     font-size: calc(var(--base-default-font-size) * 1rem);
+    font-weight: normal;
+    align-items: center;
+    min-height: calc(1em + (var(--space-xs) * 2));
+    display: flex;
+    justify-content: space-between;    
 }
 
 .refineItem>h5:after {

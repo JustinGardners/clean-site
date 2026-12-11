@@ -37,6 +37,9 @@
   }
   #refineBy {
     .refineItem {
+      + .refineItem {
+        margin-top: var(--flow-space);
+      }      
       // border-bottom: 1px solid $subtle-background;
       &:last-child {
         border-bottom: 0;
@@ -48,7 +51,7 @@
         cursor: pointer;
         position: relative;
         color: var(--bs-primary);
-        font-weight: 700;
+        font-weight: normal;
         // font-family: $text-font-stack;
       }
       ul {

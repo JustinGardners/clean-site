@@ -39,8 +39,8 @@ $use-new-header: false;
                 "logo menu account wishlist basket"
                 "search search search search search");
         background: var(--core-header-bg, var(--root-bg));
-        padding-block-start: var(--core-header-padding-block-start, clamp(var(--space-sm), 5vi, var(--space-md)));
-        padding-block-end: var(--core-header-padding-block-end, clamp(var(--space-sm), 5vi, var(--space-md)));
+        padding-block-start: var(--core-header-padding-block-start, clamp(var(--space-xs), 2vmin, var(--space-md)));
+        padding-block-end: var(--core-header-padding-block-end, clamp(var(--space-xs), 2vmin, var(--space-md)));
         border-bottom: 1px solid var(--core-nav-border-color, var(--field-border-color));
         z-index: 13;
         anchor-name: --header;

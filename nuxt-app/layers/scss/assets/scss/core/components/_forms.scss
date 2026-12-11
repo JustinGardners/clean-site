@@ -1,121 +1,184 @@
-/* === CORE INPUT STYLES ============================= */
-// :where(
-//   input[type="text"],
-//   input[type="email"],
-//   input[type="password"],
-//   input[type="tel"],
-//   input[type="url"],
-//   input[type="search"],
-//   input[type="number"],
-//   input[type="date"],
-//   input[type="time"],
-//   input[type="datetime-local"],
-//   textarea,
-//   select
-// ) {
-//   width: 100%;
-//   padding: 0.75rem 1rem;
-//   font-size: 1rem;
-//   line-height: 1.5;
-//   color: var(--bs-body-color, #212529);
-//   background-color: var(--bs-body-bg, #fff);
-//   border: 1px solid #dee2e6;
-//   border-radius: 0.375rem;
-//   transition:
-//     border-color 0.15s ease-in-out,
-//     box-shadow 0.15s ease-in-out;
-//   appearance: none;
+@use "../../framework/base/mixins/buttons" as *;
 
-//   &:focus {
-//     outline: 0;
-//     border-color: #86b7fe;
-//     box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
-//   }
+@layer revised.pages.base {
+    .form-group {
+        --field-gap-y: min(max(calc(var(--layout-gap) / 3), 3px), 0.75rem);
+        // this should extend from small-style ideally
+        display: grid;
+        grid-auto-flow: row;
+        gap: var(--field-gap-y);
+        position: relative;
+        label {
+            // font-size: calc(var(--base-sm-font-size) * var(--unit, var(--font-size-base, 1rem)));
+            // color: var(--label-color, var(--color, var(--base-primary)));
+        }
+    }
 
-//   &::placeholder {
-//     color: #6c757d;
-//     opacity: 1;
-//   }
+    // .form-group+.form-group {
+    //     margin-top: var(--space-xs);
+    // }
 
-//   &:disabled,
-//   &[readonly] {
-//     background-color: #e9ecef;
-//     opacity: 1;
-//     cursor: not-allowed;
-//   }
-// }
+    :where(#main-section button[type="submit"], #main-section input[type="submit"], #main-section input[type="button"]) {
+        @include button-rules();
+        /// map button styles to input props from the form mixins
+        --input-color: var(--bs-btn-color);
+        --input-bg: var(--bs-btn-bg);
+        --input-text-frame-x: var(--bs-btn-padding-x);
+        --input-text-frame-y: var(--bs-btn-padding-y);
+        --input-font-size: var(--bs-btn-font-size, calc(var(--base-default-font-size-px) / var(--font-size-root-px, 16) * var(--unit, 1rem)));
+        --input-text-radius: var(--bs-btn-border-radius, var(--radius));
+        outline: none;
+    }
 
-// :where(input[type="checkbox"], input[type="radio"]) {
-//   width: 1.125rem;
-//   height: 1.125rem;
-//   margin-top: 0.25rem;
-//   vertical-align: top;
-//   appearance: none;
-//   background-color: #fff;
-//   background-repeat: no-repeat;
-//   background-position: center;
-//   background-size: contain;
-//   border: 1px solid rgba(0, 0, 0, 0.25);
-//   print-color-adjust: exact;
-//   cursor: pointer;
+    :where(.custom-checkbox, .custom-radio) {
+        display: grid;
+        grid-template-columns: min-content 1fr;
+        column-gap: var(--space-2xs);
+        label {
+            --field-label-font-size: font-size(default);
+        }
+        .description {
+            grid-column: 2 / -1;
+            font-size: font-size(xs);
+        }
+    }
 
-//   &:focus {
-//     outline: 0;
-//     border-color: #86b7fe;
-//     box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
-//   }
+    :where(.radioOptions) {
+        display: grid;
+        grid-auto-flow: row;
+        gap: var(--layout-grid-gap);        
+    }
 
-//   &:checked {
-//     background-color: #0d6efd;
-//     border-color: #0d6efd;
-//   }
+    :where(input[type="radio"], .radio) {
+        --input-accent-color: var(--color, var(--base-primary));
+        background-color: var(--root-bg);
+        appearance: none;
+        display: grid;
+        place-content: center;        
+        --input-fs: calc(var(--base-xl-font-size) * var(--input-size-unit, 1rem));
+        --input-box-frame-x: 0;
+        --input-box-frame-y: 0;
+        --_outline-color: var(--input-accent-color);
+        outline: 1px solid var(--_outline-color);
+        --radio-marker-color: transparent;
+        --radio-checked-marker-color: var(--input-accent-color);
+        --radio-marker-scale: 0.8;
+        --radio-checked-marker-scale: 1;
+        --radio-marker-outer-shadow: 0 0 0 1px oklch(from var(--radio-marker-color, var(--input-accent-color)) calc(l - 0.080) c h);
+        --radio-marker-inset-light-shadow: 0px 1px 0px 0px oklch(from var(--base-light) l c h / 0.6);
+        --radio-marker-inset-dark-shadow: var(--radio-marker-outer-shadow);        
+        // light-dark(var(--radio-marker-inset-light-shadow), var(--radio-marker-inset-dark-shadow)), light-dark(var(--radio-marker-inset-dark-shadow), var(--radio-marker-inset-light-shadow)), var(--radio-marker-outer-shadow)
+        --radio-marker-box-shadow: none;
+        --radio-marker-transition: scale 0.2s ease-in-out;
+        &:before {
+            content: var(--tw-content, '');
+            background-color: var(--radio-marker-color);
+            border-radius: 100%;
+            width: calc(var(--input-fs) * var(--radio-marker-size, 0.675));
+            height: calc(var(--input-fs) * var(--radio-marker-size, 0.675));
+            box-shadow: var(--radio-marker-box-shadow);
+            transition: var(--radio-marker-transition);
 
-//   &:disabled {
-//     opacity: 0.5;
-//     cursor: not-allowed;
-//   }
-// }
 
-// :where(input[type="checkbox"]) {
-//   border-radius: 0.25rem;
+            // 0px 1px 0px 0px oklch(from var(--base-light) l c h / 0.6) inset, 0 0 1px 1px oklch(from var(--radio-marker-color,var(--input-accent-color)) calc(l - .08) c h) inset, 0 0 1px 1px oklch(from var(--radio-marker-color,var(--input-accent-color)) calc(l - .08) c h) 
 
-//   &:checked {
-//     background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
-//   }
-// }
+            display: block;        
+            scale: var(--radio-marker-scale, 0.8);    
+            transition: var(--radio-marker-transition);
+        }
+        &:checked {
+            --radio-marker-color: var(--radio-checked-marker-color);
+            --radio-marker-scale: var(--radio-checked-marker-scale);
+            --radio-marker-box-shadow: var(--radio-marker-inset-light-shadow) inset, var(--radio-marker-inset-dark-shadow) inset, var(--radio-marker-outer-shadow);
+            @media (--OSdark) {
+                // --radio-marker-light-shadow: 0px 3px 0px 0px oklch(from var(--base-light) l c h / 1);
+                --radio-marker-box-shadow: var(--radio-marker-outer-shadow), var(--radio-marker-inset-light-shadow);
+            }            
+        }
+    }
 
-// :where(input[type="radio"]) {
-//   border-radius: 50%;
+    @container style(--label-stacked:true) {
+        :is(#deliveryFields,.addressFields) {
+            row-gap: min(calc(var(--layout-gap) * 2), var(--space-xl));
+        }
+        .form-group {
+            align-content: flex-end;
+            > * {
+                grid-column: 1/-1;
+                grid-row: 1/-1;
+            }
+            > label {
+                align-self: start;
+                transform: translateY(calc(-100% - var(--field-gap-y)));
+                margin-inline-start: var(--text-frame-x);
+                z-index: 1;
+                transition: transform 0.3s ease, color 0.3s ease, font-size 0.3s ease;  
+                $font-size: font-size('xxs');
+                --field-label-font-size: #{$font-size};                                 
+            }
+            label.required + input {
+                &::placeholder {
+                    color: transparent;
+                }
+            }
+            label.required:has(+ input:placeholder-shown:not(:focus)) {                
+                color: theme-color("grey");
+                transform: translateY(0);
+                align-self: center;       
+                $font-size: font-size('xs');
+                --field-label-font-size: #{$font-size};                               
+            }          
+        }
+        @container style(--label-in-form:true) {
+            :is(#deliveryFields,.addressFields) {
+                row-gap: min(calc(var(--layout-gap) * 1), var(--space-xl));
+                @include text-frame-y(0.725rem);
+                @include text-frame-x(); 
+            }
+            .form-group {
+                > label {
+                    align-self: center;
+                    &:has(+ select) {
+                        transform: none;
+                    }
+                }
+                :is(input) {
+                    padding-block-start: calc(var(--input-text-frame-y,var(--text-frame-y)) + font-size('xxs'));
+                }
+                :is(select) {
+                    $label-font-size: font-size('xxs');                    
+                    --input-text-frame-y: calc(var(--text-frame-y) + (#{$label-font-size} / 2));
+                    grid-row: 2/2;
+                }
+            }
+        }
+    }
 
-//   &:checked {
-//     background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='2' fill='%23fff'/%3e%3c/svg%3e");
-//   }
-// }
+}
 
-// :where(textarea) {
-//   min-height: 6rem;
-//   resize: vertical;
-// }
 
-// :where(select) {
-//   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23343a40' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
-//   background-repeat: no-repeat;
-//   background-position: right 0.75rem center;
-//   background-size: 16px 12px;
-//   padding-right: 2.5rem;
+// CHECKBOX BEFORE STYLING
+// content: var(--tw-content);
+//     opacity: 0;
+//     clip-path: polygon(20% 100%, 20% 80%, 50% 80%, 50% 80%, 70% 80%, 70% 100%);
+//     width: 100%;
+//     height: 100%;
+//     box-shadow: 0px 3px 0 0px oklch(100% 0 0 / calc(var(--depth) * .1)) inset;
+//     background-color: currentColor;
+//     font-size: 1rem;
+//     line-height: .75;
+//     transition: clip-path .3s .1s, opacity .1s .1s, rotate .3s .1s, translate .3s .1s;
+//     display: block;
+//     rotate: 45deg;
 
-//   &:focus {
-//     background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%2386b7fe' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
-//   }
 
-//   &[multiple] {
-//     padding-right: 1rem;
-//     background-image: none;
-//   }
-// }
 
-// :where(input),
-// :where(select),
-// :where(textarea) {
-//   font-variant-numeric: lining-nums;
-// }
+//// RADIO BEFORE
+    // content: var(--tw-content);
+    // background-size: auto, calc(var(--noise) * 100%);
+    // background-image: none, var(--fx-noise);
+    // border-radius: 2147483647px;
+    // width: 100%;
+    // height: 100%;
+    // display: block;
+
