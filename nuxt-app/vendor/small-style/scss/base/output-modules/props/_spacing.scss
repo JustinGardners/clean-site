@@ -1,0 +1,5 @@
+@use "../../mixins/rules/props/spacing" as spacing;
+
+@layer base.props {
+    @include spacing.output-spacing-props();
+}

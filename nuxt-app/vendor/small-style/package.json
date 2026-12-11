@@ -1,0 +1,47 @@
+{
+  "name": "small-style",
+  "version": "1.1.7",
+  "description": "Small styling framework - customizable SCSS framework",
+  "license": "MIT",
+  "keywords": [
+    "scss",
+    "sass",
+    "css",
+    "design-system",
+    "tokens",
+    "utilities"
+  ],
+  "homepage": "https://github.com/jslinky/gardners-styles#readme",
+  "bugs": {
+    "url": "https://github.com/jslinky/gardners-styles/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jslinky/gardners-styles.git"
+  },
+  "main": "dist/style.css",
+  "sass": "scss/index.scss",
+  "style": "dist/style.css",
+  "exports": {
+    ".": "./dist/style.css",
+    "./dist/*": "./dist/*",
+    "./scss/*": "./scss/*",
+    "./scripts/*": "./scripts/*",
+    "./templates/*": "./templates/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist/",
+    "scss/",
+    "scripts/",
+    "templates/"
+  ],
+  "scripts": {},
+  "devDependencies": {
+    "sass": "^1.70.0"
+  },
+  "packageManager": "pnpm@10.11.0+sha512.6540583f41cc5f628eb3d9773ecee802f4f9ef9923cc45b69890fb47991d4b092964694ec3a4f738a420c918a333062c8b925d312f42e4f0c263eb603551f977",
+  "dependencies": {
+    "open-props-scss": "^0.8.0"
+  }
+}

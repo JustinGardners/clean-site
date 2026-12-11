@@ -1,0 +1,7 @@
+// Forward open props
+@forward "open-props-scss";
+
+// Forward framework core
+@forward "../base/variables";
+@forward "../base/mixins";
+@forward "../base/functions";

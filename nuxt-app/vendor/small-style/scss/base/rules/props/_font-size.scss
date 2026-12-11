@@ -1,0 +1,3 @@
+@use "../../mixins/rules/props/font-size" as fs;
+
+@include fs.output-font-size-props();

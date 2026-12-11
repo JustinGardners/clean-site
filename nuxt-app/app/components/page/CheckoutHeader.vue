@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import storeLogo from '~~/assets/sprite/svg/storefront-logo.svg?raw';
+import storeLogo from '~/assets/sprite/svg/storefront-logo.svg?raw';
 
 const { activeStep } = useCheckout();
 

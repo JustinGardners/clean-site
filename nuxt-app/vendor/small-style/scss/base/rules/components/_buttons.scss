@@ -1,0 +1,87 @@
+// @use "../../variables" as *;
+@use "../../../theme" as *;
+@use "../../variables/components/buttons" as buttons-vars;
+@use "../../mixins/rules/components/buttons" as buttons;
+
+@mixin all-button-styles() {
+  :where(#{buttons-vars.$button-selectors}) {
+    // Component base layer
+    @layer base {
+      @include buttons.base-rules();
+      :where(.button__icon, .button__text) {
+        display: inline-flex;
+        align-items: center
+      }
+      &:has(.button__icon + .button__text), :has(.button__text + .button__icon) {
+        gap: 0.5em;
+      }
+    }
+    // Component modifiers layer
+    @layer modifiers {
+      @include buttons.gen-button-size-variations();      
+      @include buttons.gen-button-color-variations();   
+      &.button--inverted {
+        @include buttons.inverted-rules();
+      }            
+      &.button--outline {
+        @include buttons.outline-rules();
+      }
+      &.button--soft {
+        @include buttons.soft-rules();
+      }
+      &.button--ghost {
+        @include buttons.ghost-rules();
+      }
+      &.button--link {
+        @include buttons.link-rules();
+      }
+      &.button--wide {
+        @include buttons.wide-rules();
+      }
+      &.button--block {
+        flex-basis: 100%;;
+      }
+      &.button--square {
+        --button-padding-inline-start: 0;
+        --button-padding-inline-end: 0;
+        width: 3em;
+        aspect-ratio: 1 / 1;
+        align-self: center;
+      }
+      &.button--circle {
+        --button-padding-inline-start: 0;
+        --button-padding-inline-end: 0;
+        width: 3em;
+        aspect-ratio: 1 / 1;
+        border-radius: 50%;
+        align-self: center;
+      }
+    }
+    // Component states layer
+    @layer states {
+      @include buttons.base-state-rules($hover: hover, $focus: focus);
+      @include buttons.base-state-color-variations($hover: hover, $focus: focus);
+      &.button--inverted {
+        @include buttons.inverted-state-rules($hover: hover, $focus: focus);
+        @include buttons.inverted-state-color-variations($hover: hover, $focus: focus);
+      }
+      &.button--soft {
+        @include buttons.soft-state-color-variations($hover: hover, $focus: focus);
+      }
+      &.button--outline {
+        @include buttons.outline-state-color-variations($hover: hover, $focus: focus);    
+      }
+      &.button--ghost {
+        @include buttons.ghost-state-color-variations($hover: hover, $focus: focus);
+      }
+      &.button--link {
+        @include buttons.link-state-rules($hover: hover, $focus: focus);
+      }
+    }
+  }
+}
+
+// https://css-tricks.com/organizing-design-system-component-patterns-with-css-cascade-layers/?utm_source=CSS-Weekly&utm_campaign=Issue-606&utm_medium=web
+@include output-rules-with-scope() {
+  @include all-button-styles();
+}

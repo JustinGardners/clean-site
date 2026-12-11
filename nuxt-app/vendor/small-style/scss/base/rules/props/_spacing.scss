@@ -1,0 +1,3 @@
+@use "../../mixins/rules/props/spacing" as spacing;
+
+@include spacing.output-spacing-props();

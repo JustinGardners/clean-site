@@ -1,0 +1,21 @@
+@use "sass:meta";
+@use "../../../../theme" as *;
+@use "../../../variables" as *;
+@use "../../../variables/props/forms" as forms;
+
+$_forms: meta.module-variables("forms");
+
+@mixin forms-props() {
+    @include output-props(pick-keys($_forms, accent-color)...); 
+}
+
+// Font family related variables
+@mixin output-forms-props($with-scope: true) {
+     @if $with-scope {
+        @include output-rules-with-scope() {
+            @include forms-props(); 
+        }
+    } @else {
+        @include forms-props();
+    }
+}

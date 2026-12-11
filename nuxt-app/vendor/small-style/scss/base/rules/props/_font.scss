@@ -1,0 +1,3 @@
+@use "../../mixins/rules/props/font" as font;
+
+@include font.output-font-props();

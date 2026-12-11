@@ -1,0 +1,39 @@
+@use "../theme" as *;
+@use "./variables/config" as config;
+
+$baseResetRulesScopeClassName: config.$baseResetRulesScopeClassName;
+
+// @debug 'base.scss $baseResetRulesScopeClassName: #{$baseResetRulesScopeClassName}';
+
+@use "./rules/layers" as *;
+
+@layer base.reset {
+
+    #{$baseResetRulesScopeClassName} {
+        @import "./rules/reset";        
+    }
+
+    @import "./rules/base";    
+}
+
+@layer base.props {
+    @import "./rules/props/colors";
+    @import "./rules/props/font-size";
+    @import "./rules/props/layout";
+    @import "./rules/props/spacing";
+    @import "./rules/props/font";
+    @import "./rules/props/forms";    
+}
+
+@layer base.components {
+    @import "./rules/components/typography/headings";    
+    @import "./rules/components/typography/fluid-type";
+    @import "./rules/components/layout";
+    @import "./rules/components/buttons";
+    @import "./rules/components/forms";
+    @import "./rules/components/flow";
+    @import "./rules/components/surface";
+    @import "./rules/components/card";
+    @import "./rules/components/timeline";
+    @import "./rules/components/collapse";
+}

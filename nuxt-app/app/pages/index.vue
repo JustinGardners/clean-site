@@ -1,64 +1,165 @@
 <script setup lang="ts">
+import type { Banner } from "~/types/embla";
+
+const heroBannerSlides: Banner[] = [
+  {
+    image: "https://picsum.photos/id/168/1600/500",
+    mobileImage: "https://picsum.photos/id/168/1080/680",
+    heading: "Fantasy Bestsellers",
+    text: "Discover Sarah J. Maas and more",
+    cta: "Explore",
+    href: "/search?category=fantasy",
+    slideBackground: "#5095c3",
+    slideFontColour: "",
+    slideAlpha: "90%",
+    slideActionBackground: "",
+    slideActionFontColour: "",
+    headingStyle: "lines",
+    textPosition: "left",
+  },
+  {
+    image: "https://picsum.photos/id/26/1600/500",
+    mobileImage: "https://picsum.photos/id/26/1080/680",
+    heading: "BIG BLACK FRIDAY DEALS",
+    text: "",
+    cta: "",
+    href: "/search?category=crime",
+    slideBackground: "#000",
+    slideFontColour: "#E20069",
+    slideAlpha: "90%",
+    slideActionBackground: "",
+    slideActionFontColour: "",
+    headingStyle: "block",
+    textPosition: "center",
+  },
+  {
+    image: "https://picsum.photos/id/252/1600/500",
+    mobileImage: "https://picsum.photos/id/252/1080/680",
+    heading: "",
+    text: "",
+    cta: "",
+    href: "/search?category=crime",
+    slideBackground: "",
+    slideFontColour: "",
+    slideAlpha: "100%",
+    slideActionBackground: "",
+    slideActionFontColour: "",
+    headingStyle: "block",
+    textPosition: "center",
+  },
+  {
+    image: "https://picsum.photos/id/111/1600/500",
+    mobileImage: "https://picsum.photos/id/111/1080/680",
+    heading: "Our Top Books of the Year",
+    text: "",
+    cta: "Shop Now",
+    href: "/search?category=crime",
+    slideBackground: "#921c09",
+    slideFontColour: "",
+    slideAlpha: "90%",
+    slideActionBackground: "",
+    slideActionFontColour: "",
+    headingStyle: "block",
+    textPosition: "right",
+  },
+  {
+    image: "https://picsum.photos/id/209/1600/500",
+    mobileImage: "https://picsum.photos/id/209/1080/680",
+    heading: "",
+    text: "&ldquo;A wise, funny, and moving novel about growing up and finding your way&rdquo;",
+    cta: "Order Now",
+    href: "/product/michael",
+    slideBackground: "#282828",
+    slideFontColour: "#fff",
+    slideAlpha: "90%",
+    slideActionBackground: "#f34039",
+    slideActionFontColour: "#f5d75b",
+    headingStyle: "block",
+    textPosition: "right",
+  },
+];
 
 // Dummy products with no strict type right now
-const popularRightNowProducts = [{
-  title: "A Thousand Feasts",
-  price: 22.99,
-  prodImages: [{
-    medium: '/heated-rivialry.png'
-  }],
-  prodUrl: 'Product/Richard-Osman/The-Impossible-Fortune'
-},
-{
-  title: "What's For Dinner? Slow Cooker",
-  price: 22.99,
-  prodImages: [{
-    medium: '/birds.png'
-  }],
-  prodUrl: 'Product/Richard-Osman/The-Impossible-Fortune'
-},
-{
-  title: "Pinch of Nom Slow Cooker",
-  price: 22.99,
-  prodImages: [{
-    medium: '/court-of-thorns.png'
-  }],
-  prodUrl: 'Product/Richard-Osman/The-Impossible-Fortune'
-},
-{
-  title: "What's For Dinner? Slow Cooker",
-  price: 22.99,
-  prodImages: [{
-    medium: '/releasing-10.png'
-  }],
-  prodUrl: 'Product/Richard-Osman/The-Impossible-Fortune'
-},
-{
-  title: "What's For Dinner? Slow Cooker",
-  price: 22.99,
-  prodImages: [{
-    medium: '/salads.png'
-  }],
-  prodUrl: 'Product/Richard-Osman/The-Impossible-Fortune'
-},
-{
-  title: "What's For Dinner? Slow Cooker",
-  price: 22.99,
-  prodImages: [{
-    medium: '/yesteryear.png'
-  }],
-  prodUrl: 'Product/Richard-Osman/The-Impossible-Fortune'
-}]
+const popularRightNowProducts = [
+  {
+    title: "A Thousand Feasts",
+    price: 22.99,
+    prodImages: [
+      {
+        medium: "/heated-rivialry.png",
+      },
+    ],
+    prodUrl: "Product/Richard-Osman/The-Impossible-Fortune",
+  },
+  {
+    title: "What's For Dinner? Slow Cooker",
+    price: 22.99,
+    prodImages: [
+      {
+        medium: "/birds.png",
+      },
+    ],
+    prodUrl: "Product/Richard-Osman/The-Impossible-Fortune",
+  },
+  {
+    title: "Pinch of Nom Slow Cooker",
+    price: 22.99,
+    prodImages: [
+      {
+        medium: "/court-of-thorns.png",
+      },
+    ],
+    prodUrl: "Product/Richard-Osman/The-Impossible-Fortune",
+  },
+  {
+    title: "What's For Dinner? Slow Cooker",
+    price: 22.99,
+    prodImages: [
+      {
+        medium: "/releasing-10.png",
+      },
+    ],
+    prodUrl: "Product/Richard-Osman/The-Impossible-Fortune",
+  },
+  {
+    title: "What's For Dinner? Slow Cooker",
+    price: 22.99,
+    prodImages: [
+      {
+        medium: "/salads.png",
+      },
+    ],
+    prodUrl: "Product/Richard-Osman/The-Impossible-Fortune",
+  },
+  {
+    title: "What's For Dinner? Slow Cooker",
+    price: 22.99,
+    prodImages: [
+      {
+        medium: "/yesteryear.png",
+      },
+    ],
+    prodUrl: "Product/Richard-Osman/The-Impossible-Fortune",
+  },
+];
 
 const populateProductArray = (count: number) => {
   const products = [];
   for (let i = 0; i < count; i++) {
     products.push({
-      title: i < popularRightNowProducts.length ? popularRightNowProducts[i]?.title : `Product ${i + 1}`,
+      title:
+        i < popularRightNowProducts.length
+          ? popularRightNowProducts[i]?.title
+          : `Product ${i + 1}`,
       price: 22.99,
-      prodImages: [{
-        medium: i < popularRightNowProducts.length ? popularRightNowProducts[i]?.prodImages[0]?.medium : '/heated-rivialry.png'
-      }]
+      prodImages: [
+        {
+          medium:
+            i < popularRightNowProducts.length
+              ? popularRightNowProducts[i]?.prodImages[0]?.medium
+              : "/heated-rivialry.png",
+        },
+      ],
     });
   }
   return products;
@@ -71,7 +172,6 @@ const chunkArray = (array: any[], size: number) => {
   }
   return chunkedArray;
 };
-
 </script>
 
 <template>
@@ -85,126 +185,183 @@ const chunkArray = (array: any[], size: number) => {
       <button x-on:click="count++">Increment</button>
     </div>
   </section> -->
-  <Hero title="Hero" :classes="{
-    pictureImage: 'tw:mix-blend-luminosity'
-  }" :config="{
-    backdrop: true,
-    directionLayout: {
-      col: {
-        backdropDirection: 'to-left',
-        backdropAnchorToPicture: true
+  <!-- <Hero
+    title="Hero"
+    :classes="{
+      pictureImage: 'tw:mix-blend-luminosity',
+    }"
+    :config="{
+      backdrop: true,
+      directionLayout: {
+        col: {
+          backdropDirection: 'to-left',
+          backdropAnchorToPicture: true,
+        },
+        row: {
+          backdropDirection: 'to-top',
+          backdropAnchorToPicture: true,
+        },
       },
-      row: {
-        backdropDirection: 'to-top',
-        backdropAnchorToPicture: true
-      }
-    },
-    title: {
-      size: 'display-lg'
-    }
-  }" />
+      title: {
+        size: 'display-lg',
+      },
+    }"
+  /> -->
+
+  <CarouselHeroCarousel :banners="heroBannerSlides" />
 
   <Block paddingY="xl" :classes="'tw:[--wrapper-padding-min:var(--space-2xl)]'">
-    <LayoutGrid minColumnWidth="10" type="grid" :columns="6" class="tw:[--card-top-row:100cqi]">
-      <CardsCircleImageWithInfo :link="'/'" title="Crime &amp; Thriller" :bordered="true"
+    <LayoutGrid
+      minColumnWidth="10"
+      type="grid"
+      :columns="6"
+      class="tw:[--card-top-row:100cqi]"
+    >
+      <CardsCircleImageWithInfo
+        :link="'/'"
+        title="Crime &amp; Thriller"
+        :bordered="true"
         :picture="{
           src: '/heated-rivialry.png',
-          source: [{
-            srcset: '/court-of-thorns.png',
-            type: 'image/png',
-            media: '(max-width: 600px)'
-          }]
-        }" :classes="{
+          source: [
+            {
+              srcset: '/court-of-thorns.png',
+              type: 'image/png',
+              media: '(max-width: 600px)',
+            },
+          ],
+        }"
+        :classes="{
           card: 'fluid-type-relative',
           body: 'tw:px-0 tw:justify-center',
           picture: 'tw:rounded-full tw:overflow-clip tw:bg-grey-10',
-          pictureImage: 'tw:object-contain tw:-rotate-22 tw:translate-y-[3rem] tw:translate-x-[1rem] tw:rounded-none tw:drop-shadow-2xl',
-          caption: 'tw:*:text-primary'
-        }" :config="{
-        showAllSlots: false,
-        title: {
-          fluid: true,
-          size: 'default'
-        }
-      }" />
-      <CardsCircleImageWithInfo :link="'/'" title="Mystery &amp; Suspense" :bordered="true"
+          pictureImage:
+            'tw:object-contain tw:-rotate-22 tw:translate-y-[3rem] tw:translate-x-[1rem] tw:rounded-none tw:drop-shadow-2xl',
+          caption: 'tw:*:text-primary',
+        }"
+        :config="{
+          showAllSlots: false,
+          title: {
+            fluid: true,
+            size: 'default',
+          },
+        }"
+      />
+      <CardsCircleImageWithInfo
+        :link="'/'"
+        title="Mystery &amp; Suspense"
+        :bordered="true"
         :picture="{
           src: '/heated-rivialry.png',
-        }" :classes="{
+        }"
+        :classes="{
           card: 'fluid-type-relative',
           body: 'tw:px-0 tw:justify-center',
           picture: 'tw:rounded-full tw:overflow-clip tw:bg-grey-10',
-          pictureImage: 'tw:object-contain tw:-rotate-22 tw:translate-y-[3rem] tw:translate-x-[1rem] tw:rounded-none tw:drop-shadow-2xl',
-          caption: 'tw:*:text-primary'
-        }" :config="{
-        showAllSlots: false,
-        title: {
-          fluid: true,
-          size: 'default'
-        }
-      }" />
-      <CardsCircleImageWithInfo :link="'/'" title="Psychological Thriller" :bordered="true"
+          pictureImage:
+            'tw:object-contain tw:-rotate-22 tw:translate-y-[3rem] tw:translate-x-[1rem] tw:rounded-none tw:drop-shadow-2xl',
+          caption: 'tw:*:text-primary',
+        }"
+        :config="{
+          showAllSlots: false,
+          title: {
+            fluid: true,
+            size: 'default',
+          },
+        }"
+      />
+      <CardsCircleImageWithInfo
+        :link="'/'"
+        title="Psychological Thriller"
+        :bordered="true"
         :picture="{
           src: '/heated-rivialry.png',
-        }" :classes="{
+        }"
+        :classes="{
           card: 'fluid-type-relative',
           body: 'tw:px-0 tw:justify-center',
           picture: 'tw:rounded-full tw:overflow-clip tw:bg-grey-10',
-          pictureImage: 'tw:object-contain tw:-rotate-22 tw:translate-y-[3rem] tw:translate-x-[1rem] tw:rounded-none tw:drop-shadow-2xl',
-          caption: 'tw:*:text-primary'
-        }" :config="{
-        showAllSlots: false,
-        title: {
-          fluid: true,
-          size: 'default'
-        }
-      }" />
-      <CardsCircleImageWithInfo :link="'/'" title="Detective Fiction" :bordered="true"
+          pictureImage:
+            'tw:object-contain tw:-rotate-22 tw:translate-y-[3rem] tw:translate-x-[1rem] tw:rounded-none tw:drop-shadow-2xl',
+          caption: 'tw:*:text-primary',
+        }"
+        :config="{
+          showAllSlots: false,
+          title: {
+            fluid: true,
+            size: 'default',
+          },
+        }"
+      />
+      <CardsCircleImageWithInfo
+        :link="'/'"
+        title="Detective Fiction"
+        :bordered="true"
         :picture="{
           src: '/heated-rivialry.png',
-        }" :classes="{
+        }"
+        :classes="{
           card: 'fluid-type-relative',
           body: 'tw:px-0 tw:justify-center',
           picture: 'tw:rounded-full tw:overflow-clip tw:bg-grey-10',
-          pictureImage: 'tw:object-contain tw:-rotate-22 tw:translate-y-[3rem] tw:translate-x-[1rem] tw:rounded-none tw:drop-shadow-2xl',
-          caption: 'tw:*:text-primary'
-        }" :config="{
-        showAllSlots: false,
-        title: {
-          fluid: true,
-          size: 'default'
-        }
-      }" />
-      <CardsCircleImageWithInfo :link="'/'" title="Legal Thriller" :bordered="true" :picture="{
-        src: '/heated-rivialry.png',
-      }" :classes="{
-        card: 'fluid-type-relative',
-        body: 'tw:px-0 tw:justify-center',
-        picture: 'tw:rounded-full tw:overflow-clip tw:bg-grey-10',
-        pictureImage: 'tw:object-contain tw:-rotate-22 tw:translate-y-[3rem] tw:translate-x-[1rem] tw:rounded-none tw:drop-shadow-2xl',
-        caption: 'tw:*:text-primary'
-      }" :config="{
-        showAllSlots: false,
-        title: {
-          fluid: true,
-          size: 'default'
-        }
-      }" />
-      <CardsCircleImageWithInfo :link="'/'" title="Noir Fiction" :bordered="true" :picture="{
-        src: '/heated-rivialry.png',
-      }" :classes="{
-        card: 'fluid-type-relative',
-        body: 'tw:px-0 tw:justify-center',
-        picture: 'tw:rounded-full tw:overflow-clip tw:bg-grey-10',
-        pictureImage: 'tw:object-contain tw:-rotate-22 tw:translate-y-[3rem] tw:translate-x-[1rem] tw:rounded-none',
-        caption: 'tw:*:text-primary'
-      }" :config="{
-        showAllSlots: false,
-        title: {
-          fluid: true,
-          size: 'default'
-        }
-      }" />
+          pictureImage:
+            'tw:object-contain tw:-rotate-22 tw:translate-y-[3rem] tw:translate-x-[1rem] tw:rounded-none tw:drop-shadow-2xl',
+          caption: 'tw:*:text-primary',
+        }"
+        :config="{
+          showAllSlots: false,
+          title: {
+            fluid: true,
+            size: 'default',
+          },
+        }"
+      />
+      <CardsCircleImageWithInfo
+        :link="'/'"
+        title="Legal Thriller"
+        :bordered="true"
+        :picture="{
+          src: '/heated-rivialry.png',
+        }"
+        :classes="{
+          card: 'fluid-type-relative',
+          body: 'tw:px-0 tw:justify-center',
+          picture: 'tw:rounded-full tw:overflow-clip tw:bg-grey-10',
+          pictureImage:
+            'tw:object-contain tw:-rotate-22 tw:translate-y-[3rem] tw:translate-x-[1rem] tw:rounded-none tw:drop-shadow-2xl',
+          caption: 'tw:*:text-primary',
+        }"
+        :config="{
+          showAllSlots: false,
+          title: {
+            fluid: true,
+            size: 'default',
+          },
+        }"
+      />
+      <CardsCircleImageWithInfo
+        :link="'/'"
+        title="Noir Fiction"
+        :bordered="true"
+        :picture="{
+          src: '/heated-rivialry.png',
+        }"
+        :classes="{
+          card: 'fluid-type-relative',
+          body: 'tw:px-0 tw:justify-center',
+          picture: 'tw:rounded-full tw:overflow-clip tw:bg-grey-10',
+          pictureImage:
+            'tw:object-contain tw:-rotate-22 tw:translate-y-[3rem] tw:translate-x-[1rem] tw:rounded-none',
+          caption: 'tw:*:text-primary',
+        }"
+        :config="{
+          showAllSlots: false,
+          title: {
+            fluid: true,
+            size: 'default',
+          },
+        }"
+      />
     </LayoutGrid>
   </Block>
 
@@ -251,118 +408,163 @@ const chunkArray = (array: any[], size: number) => {
   </Block> -->
 
   <Block class="flow tw:flow--lg">
-    <Heading size="2xl" color="primary">
-      Popular Right Now
-    </Heading>
+    <Heading size="2xl" color="primary"> Popular Right Now </Heading>
 
-    <LayoutGrid minColumnWidth="15" columnCount="6" type="grid" class="tw:gap-y-[calc(var(--layout-grid-gap)*2)]">
+    <LayoutGrid
+      minColumnWidth="15"
+      columnCount="6"
+      type="grid"
+      class="tw:gap-y-[calc(var(--layout-grid-gap)*2)]"
+    >
       <template v-for="(product, i) in popularRightNowProducts" :key="i">
-        <CardsImageWithInfo :link="product.prodUrl" :title="product.title" :picture="{
-          src: product.prodImages[0]?.medium,
-        }" :price="{
-          rrp: {
-            value: product.price.toString()
-          }
-        }" :ctas="{
-          label: 'Add',
-          href: '/',
-          size: 'sm',
-          type: 'outline', // fix
-          classes: {
-            base: 'tw:px-3 tw:py-1 btn-sm tw:w-fit',
-          },
-        }" :classes="{
-          card: 'tw:grid-rows-subgrid tw:[--card-picture-aspect:2/3] tw:row-span-4 tw:flow--1',
-          caption: 'tw:min-h-[2lh] tw:mt-cq-md',
-          pictureImage: 'tw:object-contain tw:object-bottom tw:drop-shadow-lg',
-          body: 'tw:py-0 tw:px-xs tw:gap-y-1',
-          content: 'tw:contents',
-          contentSlot: 'tw:basis-1/2 tw:flow--0',
-          price: 'heading-lg fluid tw:text-primary',
-          title: 'tw:line-clamp-2',
-          ctas: 'tw:flow--0 tw:basis-1/2 tw:flex tw:justify-end'
-        }" :config="{
-              mergeConfig: true,
-              showAllSlots: false,
-              ctaCover: false,
-              title: {
-                size: 'sm',
-                color: 'primary'
-              }
-            }">
+        <CardsImageWithInfo
+          :link="product.prodUrl"
+          :title="product.title"
+          :picture="{
+            src: product.prodImages[0]?.medium,
+          }"
+          :price="{
+            rrp: {
+              value: product.price.toString(),
+            },
+          }"
+          :ctas="{
+            label: 'Add',
+            href: '/',
+            size: 'sm',
+            type: 'outline', // fix
+            classes: {
+              base: 'tw:px-3 tw:py-1 btn-sm tw:w-fit',
+            },
+          }"
+          :classes="{
+            card: 'tw:grid-rows-subgrid tw:[--card-picture-aspect:2/3] tw:row-span-4 tw:flow--1',
+            caption: 'tw:min-h-[2lh] tw:mt-cq-md',
+            pictureImage:
+              'tw:object-contain tw:object-bottom tw:drop-shadow-lg',
+            body: 'tw:py-0 tw:px-xs tw:gap-y-1',
+            content: 'tw:contents',
+            contentSlot: 'tw:basis-1/2 tw:flow--0',
+            price: 'heading-lg fluid tw:text-primary',
+            title: 'tw:line-clamp-2',
+            ctas: 'tw:flow--0 tw:basis-1/2 tw:flex tw:justify-end',
+          }"
+          :config="{
+            mergeConfig: true,
+            showAllSlots: false,
+            ctaCover: false,
+            title: {
+              size: 'sm',
+              color: 'primary',
+            },
+          }"
+        >
         </CardsImageWithInfo>
       </template>
     </LayoutGrid>
-  </Block>  
+  </Block>
 
   <Block class="flow tw:flow--lg" paddingY="2xl">
-    <Heading size="2xl" color="primary">
-      Top Paid
-    </Heading>
+    <Heading size="2xl" color="primary"> Top Paid </Heading>
     <div class="tw:overflow-x-auto">
-      <LayoutGrid minColumnWidth="20" columnCount="5" type="grid"
-        class="products-counter tw:min-w-[calc((var(--root-max-wrapper-width)*1px)-var(--layout-gap))]">
-        <template v-for="(product, i) in chunkArray(populateProductArray(15), 3)" :key="i">
+      <LayoutGrid
+        minColumnWidth="20"
+        columnCount="5"
+        type="grid"
+        class="products-counter tw:min-w-[calc((var(--root-max-wrapper-width)*1px)-var(--layout-gap))]"
+      >
+        <template
+          v-for="(product, i) in chunkArray(populateProductArray(15), 3)"
+          :key="i"
+        >
           <!-- <pre>{{ product }}</pre> -->
-          <div class="tw:flex tw:flex-col tw:gap-md tw:row-rule-solid tw:row-rule-[1px] tw:row-rule-grey-10">
-            <div v-for="(subProduct, j) in product" :key="j" :style="{ '--product-index': i * 3 + j + 1 }">
-              <CardsImageWithInfo :link="subProduct.prodUrl"
-                :title="subProduct.title" :picture="{
+          <div
+            class="tw:flex tw:flex-col tw:gap-md tw:row-rule-solid tw:row-rule-[1px] tw:row-rule-grey-10"
+          >
+            <div
+              v-for="(subProduct, j) in product"
+              :key="j"
+              :style="{ '--product-index': i * 3 + j + 1 }"
+            >
+              <CardsImageWithInfo
+                :link="subProduct.prodUrl"
+                :title="subProduct.title"
+                :picture="{
                   src: subProduct.prodImages[0]?.medium,
-                }" :classes="{
+                }"
+                :classes="{
                   card: 'tw:grid-rows-subgrid tw:[--card-picture-aspect:2/3] tw:[--card-left-col:55px] tw:row-span-4 tw:flow--1',
                   caption: 'tw:min-h-[2lh] tw:mt-cq-md',
                   picture: 'tw:self-center',
-                  pictureImage: 'tw:object-contain tw:object-bottom tw:drop-shadow-lg',
+                  pictureImage:
+                    'tw:object-contain tw:object-bottom tw:drop-shadow-lg',
                   price: 'heading-lg fluid tw:text-primary',
-                  title: 'tw:*:line-clamp-2 tw:grid tw:grid-cols-[min-content_1fr] tw:place-items-center',
-                  ctas: 'tw:flow--cq-lg'
-                }" :config="{
-              mergeConfig: true,
-              showAllSlots: false,
-              fixedLayout: 'col',
-              ctaCover: false,
-              title: {
-                size: 'sm',
-                color: 'primary'
-              }
-            }">
+                  title:
+                    'tw:*:line-clamp-2 tw:grid tw:grid-cols-[min-content_1fr] tw:place-items-center',
+                  ctas: 'tw:flow--cq-lg',
+                }"
+                :config="{
+                  mergeConfig: true,
+                  showAllSlots: false,
+                  fixedLayout: 'col',
+                  ctaCover: false,
+                  title: {
+                    size: 'sm',
+                    color: 'primary',
+                  },
+                }"
+              >
               </CardsImageWithInfo>
             </div>
           </div>
-
         </template>
       </LayoutGrid>
     </div>
   </Block>
 
-  <Block class="flow tw:flow--lg tw:overflow-clip" paddingTop="xl" data-surface="primary">
+  <Block
+    class="flow tw:flow--lg tw:overflow-clip"
+    paddingTop="xl"
+    data-surface="primary"
+  >
     <!-- <Heading size="xl" color="primary">
       Books we love
     </Heading> -->
     <div>
-      <LayoutGrid minColumnWidth="20" columnCount="5" type="grid" class="tw:[--image-offset-multiplier:5]">
-        <CardsImageWithInfo link="/" title="Books we love" :classes="{
-          card: 'tw:grid-rows-subgrid tw:[--card-picture-aspect:2/3] tw:row-span-4 tw:flow--1 tw:overflow-visible tw:[--card-gap-column:var(--space-xl)]',
-          picture: 'tw:self-center tw:grid tw:*:relative tw:justify-start tw:@container tw:grid-cols-1',
-          pictureImage: 'tw:object-contain tw:object-bottom tw:drop-shadow-lg',
-          price: 'heading-lg fluid tw:text-primary',
-          title: 'tw:*:line-clamp-2',
-          ctas: 'tw:flow--cq-lg'
-        }" :config="{
-          mergeConfig: true,
-          showAllSlots: false,
-          ctaCover: false,
-          title: {
-            size: '2xl',
-            color: 'primary'
-          },
-          directionLayout: {
-            'row': {
-              reverseOrder: true
-            }
-          }
-        }">
+      <LayoutGrid
+        minColumnWidth="20"
+        columnCount="5"
+        type="grid"
+        class="tw:[--image-offset-multiplier:5]"
+      >
+        <CardsImageWithInfo
+          link="/"
+          title="Books we love"
+          :classes="{
+            card: 'tw:grid-rows-subgrid tw:[--card-picture-aspect:2/3] tw:row-span-4 tw:flow--1 tw:overflow-visible tw:[--card-gap-column:var(--space-xl)]',
+            picture:
+              'tw:self-center tw:grid tw:*:relative tw:justify-start tw:@container tw:grid-cols-1',
+            pictureImage:
+              'tw:object-contain tw:object-bottom tw:drop-shadow-lg',
+            price: 'heading-lg fluid tw:text-primary',
+            title: 'tw:*:line-clamp-2',
+            ctas: 'tw:flow--cq-lg',
+          }"
+          :config="{
+            mergeConfig: true,
+            showAllSlots: false,
+            ctaCover: false,
+            title: {
+              size: '2xl',
+              color: 'primary',
+            },
+            directionLayout: {
+              row: {
+                reverseOrder: true,
+              },
+            },
+          }"
+        >
           <!-- <template #picture>
             <template v-for="(data, i) in popularRightNowProducts" :key="i">
                      <img
@@ -373,12 +575,20 @@ const chunkArray = (array: any[], size: number) => {
                   </template>
           </template> -->
           <template #picture>
-            <div class="book-wave tw:translate-y-[10%]" :style="{ '--total': popularRightNowProducts.length }">
-              <img v-for="(data, i) in popularRightNowProducts" :key="i" :src="data.prodImages[0]?.medium"
-                :alt="data.title" :style="{
+            <div
+              class="book-wave tw:translate-y-[10%]"
+              :style="{ '--total': popularRightNowProducts.length }"
+            >
+              <img
+                v-for="(data, i) in popularRightNowProducts"
+                :key="i"
+                :src="data.prodImages[0]?.medium"
+                :alt="data.title"
+                :style="{
                   '--i': i,
-                  '--z': popularRightNowProducts.length - i
-                }" />
+                  '--z': popularRightNowProducts.length - i,
+                }"
+              />
             </div>
           </template>
           <template #content>
@@ -390,136 +600,23 @@ const chunkArray = (array: any[], size: number) => {
   </Block>
 
   <Block class="flow tw:flow--lg" paddingY="2xl">
-    <Heading size="2xl">
-      Popular Right Now
-    </Heading>
+    <Heading size="2xl"> Popular Right Now </Heading>
 
     <LayoutGrid type="grid" minColumnWidth="5" :columns="8">
       <template v-for="(product, i) in populateProductArray(8)" :key="i">
-        <CardsImageWithInfo link="/" :title="product.title || ''" :picture="{
-          src: product.prodImages[0]?.medium,
-          lazy: true
-        }" :price="{
-          rrp: {
-            value: product.price.toString()
-          }
-        }" :ctas="{
-          label: 'Add to basket',
-          href: '/',
-          type: 'outline',
-          size: 'sm',
-          classes: {
-            base: 'btn',
-          },
-        }" :classes="{
-          card: 'tw:grid-rows-subgrid tw:[--card-picture-aspect:2/3] tw:row-span-4 tw:flow--1',
-          caption: 'tw:min-h-[2lh] tw:text-default tw:mt-cq-md',
-          body: 'tw:contents',
-          pictureImage: 'tw:object-contain tw:object-bottom tw:drop-shadow-lg',
-          content: 'tw:contents',
-          price: 'tw:text-md'
-        }" :config="{
-              mergeConfig: true,
-              showAllSlots: false,
-              ctaCover: false,
-              title: {
-                size: 'sm'
-              }
-            }">
-        </CardsImageWithInfo>
-      </template>
-    </LayoutGrid>
-  </Block>
-
-  <Block class="flow tw:flow--lg" paddingBottom="2xl">
-    <Heading size="2xl">
-      Popular Right Now
-    </Heading>
-
-    <LayoutGrid type="grid" :minColumnWidth="40" :columns="2">
-      <template v-for="(product, i) in populateProductArray(2)" :key="i">
-        <CardsImageWithInfo link="/" :title="product.title || ''" :picture="{
-          src: product.prodImages[0]?.medium
-        }" :price="{
-          rrp: {
-            value: product.price.toString()
-          }
-        }" :ctas="{
-          label: 'Add to basket',
-          href: '/',
-          type: 'outline',
-          size: 'sm',
-          classes: {
-            base: 'btn',
-          },
-        }" :classes="{
-          card: 'tw:[--card-left-col:max-content]',
-          picture: 'tw:*:max-w-[150px] tw:*:m-cq-lg tw:bg-grey-10'
-        }" :config="{
-              mergeConfig: true,
-              showAllSlots: false,
-              ctaCover: false,
-              fixedLayout: 'col',
-              title: {
-                size: 'default'
-              }
-            }">
-        </CardsImageWithInfo>
-      </template>
-    </LayoutGrid>
-  </Block>
-
-  <Block class="flow tw:flow--lg" paddingBottom="2xl">
-    <Heading size="2xl">
-      Trending Authors
-    </Heading>
-
-    <LayoutGrid type="flex">
-      <template v-for="(color, i) in ['primary', 'secondary', 'tertiary', 'light', 'dark', 'grey', 'primary', 'secondary']" :key="i">
-        <Card title="John Ternus" :picture="{
-          src: '/profile.png',
-          ratio: '3/2' /// needs fixing
-        }" :classes="{
-          pictureImage: 'tw:mix-blend-luminosity tw:aspect-[3/2] tw:object-contain tw:-translate-y-[10px]',
-          body: 'tw:p-cq-xl'
-        }" :config="{
-          showAllSlots: false,
-          surface: color,
-          backdrop: true,
-          directionLayout: {
-            row: {
-              backdropDirection: 'to-top',
-              backdropAnchorToPicture: true
-            }
-          }
-        }" />
-      </template>
-    </LayoutGrid>
-  </Block>
-
-  <Block class="flow" paddingY="2xl">
-    <Glide data-glide='{"type":"carousel","perView":8,"gap":0,"breakpoints":{"1024":{"perView":4},"800":{"perView":2}}}'
-      class="tw:mt-0">
-      <template #title>
-        <Heading size="2xl">
-          Featured Products
-        </Heading>
-      </template>
-      <template v-for="(product, i) in populateProductArray(8)" :key="i">
-        <GlideSlide>
-          <CardsImageWithInfo :title="product.title || ''" :picture="{
-            src: product.prodImages[0]?.medium
-          }" :classes="{
-            card: 'tw:mx-[calc(var(--layout-gap)/2)] tw:grid-rows-subgrid tw:[--card-picture-aspect:2/3] tw:row-span-4 tw:flow--1',
-            caption: 'tw:min-h-[2lh] tw:text-default tw:mt-cq-md',
-            body: 'tw:contents',
-            content: 'tw:contents',
-            price: 'tw:text-md'
-          }" :price="{
+        <CardsImageWithInfo
+          link="/"
+          :title="product.title || ''"
+          :picture="{
+            src: product.prodImages[0]?.medium,
+            lazy: true,
+          }"
+          :price="{
             rrp: {
-              value: product.price.toString()
-            }
-          }" :ctas="{
+              value: product.price.toString(),
+            },
+          }"
+          :ctas="{
             label: 'Add to basket',
             href: '/',
             type: 'outline',
@@ -527,18 +624,121 @@ const chunkArray = (array: any[], size: number) => {
             classes: {
               base: 'btn',
             },
-          }" :config="{
-                title: {
-                  size: 'sm'
-                },
-                fixedLayout: 'row'
-              }" />
-        </GlideSlide>
+          }"
+          :classes="{
+            card: 'tw:grid-rows-subgrid tw:[--card-picture-aspect:2/3] tw:row-span-4 tw:flow--1',
+            caption: 'tw:min-h-[2lh] tw:text-default tw:mt-cq-md',
+            body: 'tw:contents',
+            pictureImage:
+              'tw:object-contain tw:object-bottom tw:drop-shadow-lg',
+            content: 'tw:contents',
+            price: 'tw:text-md',
+          }"
+          :config="{
+            mergeConfig: true,
+            showAllSlots: false,
+            ctaCover: false,
+            title: {
+              size: 'sm',
+            },
+          }"
+        >
+        </CardsImageWithInfo>
       </template>
-    </Glide>
+    </LayoutGrid>
   </Block>
 
+  <Block class="flow tw:flow--lg" paddingBottom="2xl">
+    <Heading size="2xl"> Popular Right Now </Heading>
 
+    <LayoutGrid type="grid" :minColumnWidth="40" :columns="2">
+      <template v-for="(product, i) in populateProductArray(2)" :key="i">
+        <CardsImageWithInfo
+          link="/"
+          :title="product.title || ''"
+          :picture="{
+            src: product.prodImages[0]?.medium,
+          }"
+          :price="{
+            rrp: {
+              value: product.price.toString(),
+            },
+          }"
+          :ctas="{
+            label: 'Add to basket',
+            href: '/',
+            type: 'outline',
+            size: 'sm',
+            classes: {
+              base: 'btn',
+            },
+          }"
+          :classes="{
+            card: 'tw:[--card-left-col:max-content]',
+            picture: 'tw:*:max-w-[150px] tw:*:m-cq-lg tw:bg-grey-10',
+          }"
+          :config="{
+            mergeConfig: true,
+            showAllSlots: false,
+            ctaCover: false,
+            fixedLayout: 'col',
+            title: {
+              size: 'default',
+            },
+          }"
+        >
+        </CardsImageWithInfo>
+      </template>
+    </LayoutGrid>
+  </Block>
 
+  <Block class="flow tw:flow--lg" paddingBottom="2xl">
+    <Heading size="2xl"> Trending Authors </Heading>
 
+    <LayoutGrid type="flex">
+      <template
+        v-for="(color, i) in [
+          'primary',
+          'secondary',
+          'tertiary',
+          'light',
+          'dark',
+          'grey',
+          'primary',
+          'secondary',
+        ]"
+        :key="i"
+      >
+        <Card
+          title="John Ternus"
+          :picture="{
+            src: '/profile.png',
+            ratio: '3/2', /// needs fixing
+          }"
+          :classes="{
+            pictureImage:
+              'tw:mix-blend-luminosity tw:aspect-[3/2] tw:object-contain tw:-translate-y-[10px]',
+            body: 'tw:p-cq-xl',
+          }"
+          :config="{
+            showAllSlots: false,
+            surface: color,
+            backdrop: true,
+            directionLayout: {
+              row: {
+                backdropDirection: 'to-top',
+                backdropAnchorToPicture: true,
+              },
+            },
+          }"
+        />
+      </template>
+    </LayoutGrid>
+  </Block>
+
+  <CarouselProductRail
+    title="Bestsellers"
+    :products="populateProductArray(8)"
+    view-more-url="/books/bestsellers"
+  />
 </template>
