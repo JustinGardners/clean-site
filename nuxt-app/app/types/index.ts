@@ -26,7 +26,7 @@ export type CardImageProps = Pick<CardProps, 'picture' | 'shadow'> & {
     roundedImage?: 'none' | 'sm' | 'md' | 'lg' | 'full' | 'default';
 };
 
-export type HeroProps = Pick<CardProps, 'title' | 'picture' | 'classes' | 'config'>;
+export type HeroProps = Pick<CardProps, 'title' | 'picture' | 'classes' | 'subtitle' | 'ctas' | 'config'>;
 
 export type ImageWithInfoPropsNewClasses = (typeof itemWithInfoClasses)
 export type HeroPropsClasses = (typeof heroClasses)

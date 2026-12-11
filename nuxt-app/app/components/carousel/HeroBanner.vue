@@ -1,26 +1,17 @@
 <script setup lang="ts">
-import { computed } from "vue";
-import type { Banner } from "~/types/embla";
+import Hero from "~/components/Hero.vue";
+import type { HeroProps } from "~/types";
 
 const props = defineProps<{
-  banner: Banner;
+  banner: HeroProps;
 }>();
 
-const bannerStyles = computed(() =>
-  Object.fromEntries(
-    Object.entries({
-      "--clr-hero-background": props.banner.slideBackground,
-      "--clr-hero-font": props.banner.slideFontColour,
-      "--clr-hero-alpha": props.banner.slideAlpha,
-      "--clr-action-background": props.banner.slideActionBackground,
-      "--clr-action-font": props.banner.slideActionFontColour,
-    }).filter(([, value]) => value),
-  ),
-);
+
 </script>
 
 <template>
-  <a :href="banner.href">
+  <Hero v-bind="banner" />
+  <!-- <a :href="banner.href">
     <picture>
       <source media="(max-width: 575px)" :srcset="banner.mobileImage" />
 
@@ -54,5 +45,5 @@ const bannerStyles = computed(() =>
         </div>
       </div>
     </div>
-  </a>
+  </a> -->
 </template>

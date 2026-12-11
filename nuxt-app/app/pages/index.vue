@@ -1,82 +1,63 @@
 <script setup lang="ts">
-import type { Banner } from "~/types/embla";
+import type { HeroProps } from "~/types";
 
-const heroBannerSlides: Banner[] = [
+const heroBannerSlides: HeroProps[] = [
   {
-    image: "https://picsum.photos/id/168/1600/500",
-    mobileImage: "https://picsum.photos/id/168/1080/680",
-    heading: "Fantasy Bestsellers",
-    text: "Discover Sarah J. Maas and more",
-    cta: "Explore",
-    href: "/search?category=fantasy",
-    slideBackground: "#5095c3",
-    slideFontColour: "",
-    slideAlpha: "90%",
-    slideActionBackground: "",
-    slideActionFontColour: "",
-    headingStyle: "lines",
-    textPosition: "left",
+    picture: {
+      src: "https://picsum.photos/id/168/1600/500"
+    },
+    title: "Fantasy Bestsellers",
+    subtitle: "Discover Sarah J. Maas and more",
+    ctas: {
+      label: "Explore",
+      href: "/search?category=fantasy"
+    },
+    config: {
+      backdrop: true,
+      showAllSlots: false,
+      directionLayout: {
+        col: {
+          backdropDirection: 'to-left',
+          backdropAnchorToPicture: true,
+        },
+        row: {
+          backdropDirection: 'to-top',
+          backdropAnchorToPicture: true,
+        },
+      },
+      title: {
+        size: 'display-lg',
+      },
+    }    
   },
   {
-    image: "https://picsum.photos/id/26/1600/500",
-    mobileImage: "https://picsum.photos/id/26/1080/680",
-    heading: "BIG BLACK FRIDAY DEALS",
-    text: "",
-    cta: "",
-    href: "/search?category=crime",
-    slideBackground: "#000",
-    slideFontColour: "#E20069",
-    slideAlpha: "90%",
-    slideActionBackground: "",
-    slideActionFontColour: "",
-    headingStyle: "block",
-    textPosition: "center",
-  },
-  {
-    image: "https://picsum.photos/id/252/1600/500",
-    mobileImage: "https://picsum.photos/id/252/1080/680",
-    heading: "",
-    text: "",
-    cta: "",
-    href: "/search?category=crime",
-    slideBackground: "",
-    slideFontColour: "",
-    slideAlpha: "100%",
-    slideActionBackground: "",
-    slideActionFontColour: "",
-    headingStyle: "block",
-    textPosition: "center",
-  },
-  {
-    image: "https://picsum.photos/id/111/1600/500",
-    mobileImage: "https://picsum.photos/id/111/1080/680",
-    heading: "Our Top Books of the Year",
-    text: "",
-    cta: "Shop Now",
-    href: "/search?category=crime",
-    slideBackground: "#921c09",
-    slideFontColour: "",
-    slideAlpha: "90%",
-    slideActionBackground: "",
-    slideActionFontColour: "",
-    headingStyle: "block",
-    textPosition: "right",
-  },
-  {
-    image: "https://picsum.photos/id/209/1600/500",
-    mobileImage: "https://picsum.photos/id/209/1080/680",
-    heading: "",
-    text: "&ldquo;A wise, funny, and moving novel about growing up and finding your way&rdquo;",
-    cta: "Order Now",
-    href: "/product/michael",
-    slideBackground: "#282828",
-    slideFontColour: "#fff",
-    slideAlpha: "90%",
-    slideActionBackground: "#f34039",
-    slideActionFontColour: "#f5d75b",
-    headingStyle: "block",
-    textPosition: "right",
-  },
+    picture: {
+      src: "https://picsum.photos/id/168/1600/500"
+    },
+    title: "Fantasy Bestsellers",
+    subtitle: "Discover Sarah J. Maas and more",
+    ctas: {
+      label: "Explore",
+      href: "/search?category=fantasy"
+    },
+    config: {
+      backdrop: true,
+      showAllSlots: false,
+      directionLayout: {
+        col: {
+          backdropDirection: 'to-left',
+          backdropAnchorToPicture: true,
+        },
+        row: {
+          backdropDirection: 'to-top',
+          backdropAnchorToPicture: true,
+        },
+      },
+      title: {
+        size: 'display-lg',
+      },
+    }    
+  },  
 ];
 
 // Dummy products with no strict type right now
@@ -207,6 +188,35 @@ const chunkArray = (array: any[], size: number) => {
       },
     }"
   /> -->
+
+<!-- <Hero
+    title="Hero"
+    :classes="{
+      pictureImage: 'tw:mix-blend-luminosity',
+    }"
+    subtitle="Subtitle goes here"
+    :ctas="{
+      label: 'Explore',
+      href: '#'
+    }"
+    :config="{
+      backdrop: true,
+      showAllSlots: false,
+      directionLayout: {
+        col: {
+          backdropDirection: 'to-left',
+          backdropAnchorToPicture: true,
+        },
+        row: {
+          backdropDirection: 'to-top',
+          backdropAnchorToPicture: true,
+        },
+      },
+      title: {
+        size: 'display-lg',
+      },
+    }"
+  />    -->
 
   <CarouselHeroCarousel :banners="heroBannerSlides" />
 
@@ -736,9 +746,30 @@ const chunkArray = (array: any[], size: number) => {
     </LayoutGrid>
   </Block>
 
-  <CarouselProductRail
+  <!-- <CarouselProductRail
     title="Bestsellers"
     :products="populateProductArray(8)"
     view-more-url="/books/bestsellers"
-  />
+  /> -->
+
+      <CarouselEmbla
+        class="js-product-rail product-rail__carousel"
+        :slides="populateProductArray(8)"
+      >
+        <template #slides>
+          <template v-for="(slide, index) in populateProductArray(8)" :key="index">
+            <div class="embla__slide">
+              <CardsImageWithInfo
+                :title="slide.title || ''"
+                :picture="{ src: slide.prodImages[0]?.medium }"
+                :price="{ rrp: { value: slide.price.toString() } }"
+                :config="{
+                  showConfig: false
+                }"
+              />
+            </div>
+          </template>
+        </template>
+      </CarouselEmbla>
+
 </template>
