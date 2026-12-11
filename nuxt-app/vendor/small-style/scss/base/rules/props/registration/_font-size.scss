@@ -1,6 +1,0 @@
-@use "sass:meta";
-@use "../../../../theme/" as *;
-@use "../../../variables/props/font-size" as fs;
-
-
-@include output-registered-props(fs.$register-font-size);

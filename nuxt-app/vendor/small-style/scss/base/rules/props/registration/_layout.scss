@@ -1,5 +1,0 @@
-@use "sass:meta";
-@use "../../../../theme/" as *;
-@use "../../../variables/props/layout" as layout;
-
-@include output-registered-props(layout.$register-layout);

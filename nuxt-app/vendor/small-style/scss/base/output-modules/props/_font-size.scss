@@ -1,5 +1,0 @@
-@use "../../mixins/rules/props/font-size" as fs;
-
-@layer base.props {
-    @include fs.output-font-size-props();
-}

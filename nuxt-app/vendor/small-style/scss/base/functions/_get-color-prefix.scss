@@ -1,8 +1,0 @@
-@use "sass:meta";
-@use "../variables/config" as config;
-
-@function getColorPrefix() {
-    $colorNamePrefix: config.$colorNamePrefix;
-    $_colorNamePrefix: if($colorNamePrefix == '', '', '#{$colorNamePrefix}');
-    @return $_colorNamePrefix;
-}

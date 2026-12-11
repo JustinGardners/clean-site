@@ -45,8 +45,8 @@ importers:
         specifier: ^0.8.0
         version: 0.8.0
       small-style:
-        specifier: file:./vendor/small-style
-        version: file:vendor/small-style
+        specifier: git+https://github.com/jslinky/small-style.git#v1.1.7
+        version: https://codeload.github.com/jslinky/small-style/tar.gz/a09669f3f12a4376284d5ec9aecfe9809d125e91
       tailwind-merge:
         specifier: ^3.6.0
         version: 3.6.0
@@ -4129,8 +4129,9 @@ packages:
     resolution: {integrity: sha512-ZA6oR3T/pEyuqwMgAKT0/hAv8oAXckzbkmR0UkUosQ+Mc4RxGoJkRmwHgHufaenlyAgE1Mxgpdcrf75y6XcnDg==}
     engines: {node: '>=14.16'}
 
-  small-style@file:vendor/small-style:
-    resolution: {directory: vendor/small-style, type: directory}
+  small-style@https://codeload.github.com/jslinky/small-style/tar.gz/a09669f3f12a4376284d5ec9aecfe9809d125e91:
+    resolution: {tarball: https://codeload.github.com/jslinky/small-style/tar.gz/a09669f3f12a4376284d5ec9aecfe9809d125e91}
+    version: 1.1.7
 
   smob@1.6.1:
     resolution: {integrity: sha512-KAkBqZl3c2GvNgNhcoyJae1aKldDW0LO279wF9bk1PnluRTETKBq0WyzRXxEhoQLk56yHaOY4JCBEKDuJIET5g==}
@@ -9023,7 +9024,7 @@ snapshots:
 
   slash@5.1.0: {}
 
-  small-style@file:vendor/small-style:
+  small-style@https://codeload.github.com/jslinky/small-style/tar.gz/a09669f3f12a4376284d5ec9aecfe9809d125e91:
     dependencies:
       open-props-scss: 0.8.0
 

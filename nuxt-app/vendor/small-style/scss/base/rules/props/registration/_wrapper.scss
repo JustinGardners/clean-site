@@ -1,5 +1,0 @@
-@use "sass:meta";
-@use "../../../../theme/" as *;
-@use "../../../variables/props/wrapper" as wrapper;
-
-@include output-registered-props(wrapper.$register-wrapper);
