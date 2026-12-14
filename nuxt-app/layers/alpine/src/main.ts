@@ -1,5 +1,5 @@
 import Alpine from 'alpinejs'
-import { autoMountGlides } from './glide'
+// import { autoMountGlides } from './glide'
 
 import './components/counter'
 import './components/accountNav'
@@ -9,4 +9,4 @@ import './components/accountNav'
 window.Alpine = Alpine
 
 Alpine.start()
-autoMountGlides()
+// autoMountGlides()
