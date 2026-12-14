@@ -30,7 +30,7 @@ const slots = useSlots();
         </template>
       </div>
     </div>
-    <button v-if="(slides && slides.length > 1) || (slots.slides && slots.slides().length > 1)" class="embla-btn" @click="goToPrev">◀</button>
-    <button v-if="(slides && slides.length > 1) || (slots.slides && slots.slides().length > 1)" class="embla-btn" @click="goToNext">▶</button>
+    <button v-if="(slides && slides.length > 1) || (slots.slides && slots.slides().length > 1)" class="embla-btn" @click="goToPrev"><slot name="arrow-left"><Icon name="akar-icons:chevron-left-small" /></slot></button>
+    <button v-if="(slides && slides.length > 1) || (slots.slides && slots.slides().length > 1)" class="embla-btn" @click="goToNext"><slot name="arrow-right"><Icon name="akar-icons:chevron-right-small" /></slot></button>
   </div>
 </template>

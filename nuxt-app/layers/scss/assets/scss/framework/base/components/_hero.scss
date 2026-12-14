@@ -1,6 +1,14 @@
 @layer components {
     //// hook up selectors to variables
     @layer base {
+        :where(.hero-carousel) {
+            --embla-left-button-column: var(--wrapper-inline);
+            --embla-right-button-column: var(--wrapper-inline);
+            .embla-btn:first-of-type {
+                margin-inline: auto 0;
+            }
+        }
+
         :where(.hero) {
             --card-radius: 0;
             min-height: var(--#{$base-prefix}hero-min-height, min(100dvh, 450px));
@@ -8,6 +16,9 @@
         :where(.hero__picture) {
             height:100%;
         }
+
+
+
     }
     // @layer modifiers {
     //     :where(.hero__title) {
