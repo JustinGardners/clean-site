@@ -87,24 +87,7 @@ const heroBannerSlides: HeroProps[] = [
     classes: {
       pictureImage: 'tw:mix-blend-luminosity',
     },       
-    config: {
-      showConfig: false,
-      backdrop: true,
-      showAllSlots: false,
-      directionLayout: {
-        col: {
-          backdropDirection: 'to-left',
-          backdropAnchorToPicture: true,
-        },
-        row: {
-          backdropDirection: 'to-top',
-          backdropAnchorToPicture: true,
-        },
-      },
-      title: {
-        size: 'display-lg',
-      },
-    }    
+    variant: 'imageContent'   
   },  
   {    
     picture: {
@@ -127,24 +110,9 @@ const heroBannerSlides: HeroProps[] = [
       pictureImage: 'tw:mix-blend-luminosity',
     },       
     config: {
-      showConfig: false,
-      surface: 'light',
-      backdrop: true,
-      showAllSlots: false,
-      directionLayout: {
-        col: {
-          backdropDirection: 'to-left',
-          backdropAnchorToPicture: true,
-        },
-        row: {
-          backdropDirection: 'to-top',
-          backdropAnchorToPicture: true,
-        },
-      },
-      title: {
-        size: 'display-lg',
-      },
-    }    
+      surface: 'light'
+    },
+    variant: 'imageContent'
   },    
  
 ];
@@ -789,6 +757,7 @@ const chunkArray = (array: any[], size: number) => {
       <CarouselEmbla
         :slides="populateProductArray(8)"        
         :options="{}"
+        button-position="inline-start-block-end"
         class="tw:[--embla-slide-width:20%]"
       >
         <template #slides>

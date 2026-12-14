@@ -63,3 +63,24 @@ export const contentImage = {
       },
     }      
 } satisfies HeroProps;
+
+export const imageContent = {
+    config: {
+      showConfig: false,
+      backdrop: true,
+      showAllSlots: false,
+      directionLayout: {
+        col: {
+          backdropDirection: 'to-left',
+          backdropAnchorToPicture: true,
+        },
+        row: {
+          backdropDirection: 'to-top',
+          backdropAnchorToPicture: true,
+        },
+      },
+      title: {
+        size: 'display-lg',
+      },
+    }     
+} satisfies HeroProps;

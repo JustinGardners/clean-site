@@ -20,3 +20,5 @@ export const heroClasses = {
 } as const
 
 export const pdpLayoutVariations = ['new', 'classic', 'editorial'] as const 
+
+export const heroVariants = ['fixedRowCentered', 'overlay', 'contentImage', 'imageContent'] as const

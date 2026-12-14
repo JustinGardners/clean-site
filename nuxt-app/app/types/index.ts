@@ -1,6 +1,6 @@
 import type { CardProps, CardClasses } from '#layers/base/app/types'
 import type { ClassValue } from "clsx";
-import { itemWithInfoClasses, frameworkSpacing, sectionSpacing, sectionGapName, heroClasses, pdpLayoutVariations } from '~/types/tokens'
+import { itemWithInfoClasses, frameworkSpacing, sectionSpacing, sectionGapName, heroClasses, pdpLayoutVariations, heroVariants } from '~/types/tokens'
 
 export type FrameworkSpacing = (typeof frameworkSpacing)[number];
 export type SectionSpacing = (typeof sectionSpacing)[number];
@@ -26,7 +26,7 @@ export type CardImageProps = Pick<CardProps, 'picture' | 'shadow'> & {
     roundedImage?: 'none' | 'sm' | 'md' | 'lg' | 'full' | 'default';
 };
 
-export type HeroVariant = 'fixedRowCentered' | 'overlay' | 'contentImage';
+export type HeroVariant = (typeof heroVariants)[number];
 export type HeroConfig = Partial<Pick<CardProps, 'classes' | 'config'>> 
 export type HeroContent = Partial<Pick<CardProps, 'title' | 'picture' | 'subtitle' | 'ctas'>>;
 export type HeroProps = HeroConfig & HeroContent & {

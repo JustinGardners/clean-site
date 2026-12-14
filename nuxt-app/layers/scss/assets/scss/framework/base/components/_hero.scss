@@ -24,7 +24,7 @@
 
         :where(.hero) {
             --card-radius: 0;
-            min-height: var(--#{$base-prefix}hero-min-height, min(100dvh, 450px));
+            min-height: var(--#{$base-prefix}hero-min-height, min(100dvh, 504px));
 
             &[data-card-layout="overlay"] {
                 :where(.card-picture) {
@@ -45,6 +45,7 @@
             }
             &[data-card-layout="row"] {
                 --card-top-row: 1fr;
+                --card-bottom-row: min-content;
                 :where(.card-picture) {
                     position:relative;
                     img {

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { heroClasses } from '~/types/tokens'
+import { heroClasses, heroVariants } from '~/types/tokens'
 import type { HeroProps } from '~/types'
 import type { CardClasses } from '#layers/base/app/types'
 
@@ -18,32 +18,15 @@ const props = withDefaults(defineProps<HeroProps>(), {
 const { finalConfig, defaultAndPropClasses } = useComponentConfig<CardClasses, NonNullable<HeroProps['config']>>({
     componentName: 'hero',
     propConfig: () => {
-        if(props.variant) {
-            if (props.variant === 'fixedRowCentered') {
-                /// merging regardless of mergeProps props
-                return {...props.config, ...tokens.value.theme.components.hero.types.fixedRowCentered.config}
-            }
-            if (props.variant === 'contentImage') {
-                return { ...props.config, ...tokens.value.theme.components.hero.types.contentImage.config }
-            }
-            if (props.variant === 'overlay') {
-                return { ...props.config, ...tokens.value.theme.components.hero.types.overlay.config }
-            }
+        if(props.variant && heroVariants.includes(props.variant)) {
+            return { ...props.config, ...tokens.value.theme.components.hero.types[props.variant].config }
         } else {
             return props.config
         }
     },
     propClasses: () => {
-        if(props.variant) {
-            if (props.variant === 'fixedRowCentered') {
-                return { ...props.classes, ...tokens.value.theme.components.hero.types.fixedRowCentered.classes }
-            }
-            if (props.variant === 'contentImage') {
-                return { ...props.classes, ...tokens.value.theme.components.hero.types.contentImage.classes }
-            }
-            if (props.variant === 'overlay') {
-                return { ...props.classes, ...tokens.value.theme.components.hero.types.overlay.classes }
-            }
+        if(props.variant && heroVariants.includes(props.variant)) {
+            return { ...props.classes, ...tokens.value.theme.components.hero.types[props.variant].classes }
         } else {
             return props.classes || {}
         }

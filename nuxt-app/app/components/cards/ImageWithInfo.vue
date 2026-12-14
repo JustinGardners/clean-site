@@ -26,29 +26,15 @@ const attrs = useAttrs()
         :config="props.config" :classes="computedClasses" :shadow="props.shadow">
         <template #picture>
             <slot name="picture" :picture="props.picture">
-                <!-- <component :is="() => {
-                    const pictureElement = h('img', {
-                        src: props.picture?.src,
-                        alt: props.picture?.alt,
-                        class: [props.classes?.pictureImage, (roundedImage !== '' ? roundedImage + ' ' + 'tw:overflow-clip' : '')]
-                    })
-                    const pictureContent = pictureElement ?? undefined
-                    return props.link ? h('a', { href: props.link, title: props.title, class: 'tw:w-full' }, pictureContent) : pictureContent                    
-                }" /> -->
-
-                <!-- <component :is="() => {
-                    const pictureContent = renderPicture()
-                    return props.link && pictureContent ? h('a', { href: props.link, title: props.title, class: 'tw:w-full' }, pictureContent) : pictureContent
-                }" />                 -->
-                <component :is="() => {
-                    const pictureContent = renderPicture()
-                    return props.link && pictureContent ? h('a', { 
-                        href: props.link, 
-                        title: props.title, 
-                        class: 'tw:w-full',
-                        'data-src': props.picture?.src  // This attr is normally on the img element, so a slight change
-                    }, pictureContent) : pictureContent
-                }" />                
+                <NuxtLink 
+                    v-if="props.link" 
+                    :to="props.link" 
+                    :title="props.title" 
+                    class="tw:w-full"
+                >
+                    <component :is="() => renderPicture()" />
+                </NuxtLink>
+                <component v-else :is="() => renderPicture()" />
             </slot>
         </template>
 

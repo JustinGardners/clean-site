@@ -1,10 +1,11 @@
 <script setup lang="ts">
 import useEmblaCarousel from "embla-carousel-vue";
-import type { EmblaCarouselType, EmblaEventType } from "embla-carousel";
+import type { EmblaCarouselType, EmblaEventType, EmblaOptionsType } from "embla-carousel";
 
 const props = defineProps<{
   slides?: unknown[];
-  options?: Parameters<typeof useEmblaCarousel>[0];
+  options?: EmblaOptionsType;
+  buttonPosition?: 'inline-start-block-end' | 'inline-between-block-center'
 }>();
 
 const [emblaRef, emblaApi] = useEmblaCarousel(props.options ?? {});
@@ -38,7 +39,7 @@ const slots = useSlots();
 
 <template>
   
-  <div class="embla">
+  <div class="embla" :class="props.buttonPosition ? 'embla--btn-' + props.buttonPosition : ''">
     <div ref="emblaRef" class="embla__viewport">
       <div class="embla__container">
         <template v-if="slots.slides">
@@ -51,7 +52,12 @@ const slots = useSlots();
         </template>
       </div>
     </div>
-    <button v-if="(slides && slides.length > 1) || (slots.slides && slots.slides().length > 1)" class="embla-btn" @click="goToPrev"><slot name="arrow-left" :disabled="prevButtonDisabled"><Icon name="akar-icons:chevron-left-small" /></slot></button>
-    <button v-if="(slides && slides.length > 1) || (slots.slides && slots.slides().length > 1)" class="embla-btn" @click="goToNext"><slot name="arrow-right" :disabled="nextButtonDisabled"><Icon name="akar-icons:chevron-right-small" /></slot></button>
+    <div class="embla__controls">
+      <div class="embla__buttons">
+        <button v-if="(slides && slides.length > 1) || (slots.slides && slots.slides().length > 1)" class="embla-btn" @click="goToPrev"><slot name="arrow-left" :disabled="prevButtonDisabled"><Icon name="akar-icons:chevron-left-small" /></slot></button>
+        <button v-if="(slides && slides.length > 1) || (slots.slides && slots.slides().length > 1)" class="embla-btn" @click="goToNext"><slot name="arrow-right" :disabled="nextButtonDisabled"><Icon name="akar-icons:chevron-right-small" /></slot></button>
+      </div>
+      <div class="embla__dots"></div>
+    </div>
   </div>
 </template>

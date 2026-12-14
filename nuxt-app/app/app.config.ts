@@ -1,5 +1,5 @@
 import type { CardConfig } from '#layers/base/app/types'
-import { fixedRowCentered, overlay, contentImage } from '~/components/config/hero'
+import { fixedRowCentered, overlay, contentImage, imageContent } from '~/components/config/hero'
 
 export default defineAppConfig({
   tailwind: {
@@ -28,7 +28,8 @@ export default defineAppConfig({
             },
             fixedRowCentered,
             overlay,
-            contentImage
+            contentImage,
+            imageContent
           }
         },
         button: {

@@ -8,9 +8,7 @@
       <div class="container-md">
         <div class="row">
           <div id="storeLogo" class="header__logoWrap">
-            <a class="header__logo" href="/" title="Storefront">
-              <h1>Storefront</h1>
-            </a>
+            <NuxtLink to="/" class="header__logo" title="Storefront"><h1>Storefront</h1></NuxtLink>
           </div>
           <PageNavigationMiniBasket />
           <PageNavigationExtraButtons />
