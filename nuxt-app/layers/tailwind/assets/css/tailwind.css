@@ -146,6 +146,7 @@
 }
 
 @theme {  
+  --container-card-column: 80ch;
   --aspect-square: 1 / 1;
   --aspect-video: 16 / 9;
   --unit-px: 1px;

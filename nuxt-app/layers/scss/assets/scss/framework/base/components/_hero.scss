@@ -9,10 +9,7 @@
             }
         }
 
-        :where(.hero) {
-            --card-radius: 0;
-            min-height: var(--#{$base-prefix}hero-min-height, min(100dvh, 450px));
-        }
+
         :where(.hero__picture) {
             height:100%;
         }
@@ -20,9 +17,45 @@
 
 
     }
-    // @layer modifiers {
+    @layer modifiers {
     //     :where(.hero__title) {
     //         @include heading-size("h1");
     //     }
-    // }
+
+        :where(.hero) {
+            --card-radius: 0;
+            min-height: var(--#{$base-prefix}hero-min-height, min(100dvh, 450px));
+
+            &[data-card-layout="overlay"] {
+                :where(.card-picture) {
+                    img {
+                        position:absolute;
+                        inset: 0;
+                    }
+                }
+            }
+            @container (inline-size <= 80ch) {
+                :where(.card-picture) {
+                    position:relative;
+                    img {
+                        position:absolute;
+                        inset: 0;
+                    }
+                }
+            }
+            &[data-card-layout="row"] {
+                --card-top-row: 1fr;
+                :where(.card-picture) {
+                    position:relative;
+                    img {
+                        position:absolute;
+                        inset: 0;
+                    }
+                }
+            }
+
+
+        }
+
+    }
 }

@@ -62,11 +62,17 @@
     //move into small-style
     :where(.card-picture) {
       anchor-name: --card-picture;
+      picture {
+        width:100%;
+      }
+      img {
+        height: 100%; // check this is ok, then move to small-style
+      }
     }
 
     //move into small-style
     :where(.card-body) {
-      anchor-name: --card-body;
+      anchor-name: --card-body;      
     }
 
     :where(.card):is([data-card-layout="row"]) {

@@ -2,6 +2,84 @@
 import type { HeroProps } from "~/types";
 
 const heroBannerSlides: HeroProps[] = [
+  {    
+    picture: {
+      src: 'https://www.lasgo.com/Content/Images/2026/film/carousel/background/criterion-background-27112026-carousel.jpg',
+      source: [
+        {
+          srcset: '/court-of-thorns.png',
+          type: 'image/png',
+          media: '(max-width: 600px)',
+        },
+      ],
+    },
+    title: "Fantasy Bestsellers",
+    subtitle: "Discover Sarah J. Maas and more",
+    ctas: {
+      label: "Explore",
+      href: "/search?category=fantasy"
+    },
+    classes: {
+      pictureImage: 'tw:mix-blend-luminosity tw:mx-auto tw:w-auto',
+      body: 'tw:mx-[var(--wrapper-inline)]'
+    },       
+    config: {
+      showConfig: false,
+      surface: 'light',
+      backdrop: false,
+      showAllSlots: false,
+      fixedLayout: 'row',
+      directionLayout: {
+        row: {
+          justifyContent: 'center',
+          textAlign: 'center'
+        },
+      },
+      title: {
+        size: 'display-lg',
+      },
+    }    
+  },     
+  {    
+    picture: {
+      src: 'https://www.lasgo.com/Content/Images/2026/film/carousel/background/criterion-background-27112026-carousel.jpg',
+      source: [
+        {
+          srcset: '/court-of-thorns.png',
+          type: 'image/png',
+          media: '(max-width: 600px)',
+        },
+      ],
+    },
+    title: "Fantasy Bestsellers",
+    subtitle: "Discover Sarah J. Maas and more",
+    ctas: {
+      label: "Explore",
+      href: "/search?category=fantasy"
+    },
+    classes: {
+      pictureImage: 'tw:mix-blend-luminosity',
+    },       
+    config: {
+      showConfig: false,
+      surface: 'light',
+      backdrop: false,
+      showAllSlots: false,
+      fixedLayout: 'overlay',
+      directionLayout: {
+        col: {
+          backdropDirection: 'to-left',
+        },
+        row: {
+          backdropDirection: 'to-top',
+          backdropAnchorToPicture: true,
+        },
+      },
+      title: {
+        size: 'display-lg',
+      },
+    }    
+  },       
   {
     picture: {
       src: "https://picsum.photos/id/168/1600/500"
@@ -14,14 +92,18 @@ const heroBannerSlides: HeroProps[] = [
     },
     classes: {
       pictureImage: 'tw:mix-blend-luminosity',
+      body: 'tw:@card-column:ml-[var(--wrapper-inline)]'
     },    
     config: {
+      showConfig: false,
       backdrop: true,
-      showAllSlots: false,
+      showAllSlots: false,      
+      surface: 'secondary',
       directionLayout: {
         col: {
-          backdropDirection: 'to-left',
+          backdropDirection: 'to-right',
           backdropAnchorToPicture: true,
+          reverseOrder: true,
         },
         row: {
           backdropDirection: 'to-top',
@@ -43,7 +125,11 @@ const heroBannerSlides: HeroProps[] = [
       label: "Explore",
       href: "/search?category=fantasy"
     },
+    classes: {
+      pictureImage: 'tw:mix-blend-luminosity',
+    },       
     config: {
+      showConfig: false,
       backdrop: true,
       showAllSlots: false,
       directionLayout: {
@@ -61,6 +147,47 @@ const heroBannerSlides: HeroProps[] = [
       },
     }    
   },  
+  {    
+    picture: {
+      src: 'https://www.lasgo.com/Content/Images/2026/film/carousel/background/criterion-background-27112026-carousel.jpg',
+      source: [
+        {
+          srcset: '/court-of-thorns.png',
+          type: 'image/png',
+          media: '(max-width: 600px)',
+        },
+      ],
+    },
+    title: "Fantasy Bestsellers",
+    subtitle: "Discover Sarah J. Maas and more",
+    ctas: {
+      label: "Explore",
+      href: "/search?category=fantasy"
+    },
+    classes: {
+      pictureImage: 'tw:mix-blend-luminosity',
+    },       
+    config: {
+      showConfig: false,
+      surface: 'light',
+      backdrop: true,
+      showAllSlots: false,
+      directionLayout: {
+        col: {
+          backdropDirection: 'to-left',
+          backdropAnchorToPicture: true,
+        },
+        row: {
+          backdropDirection: 'to-top',
+          backdropAnchorToPicture: true,
+        },
+      },
+      title: {
+        size: 'display-lg',
+      },
+    }    
+  },    
+ 
 ];
 
 // Dummy products with no strict type right now

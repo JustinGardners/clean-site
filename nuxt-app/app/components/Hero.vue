@@ -7,6 +7,9 @@ const props = withDefaults(defineProps<HeroProps>(), {
     picture: () => ({ src: './storefront-hero.jpg' }),
     classes: () => ({
         card: 'tw:border-b-1 tw:border-b-[var(--field-border-color)]'
+    }),
+    config: () => ({
+        showConfig: false
     })
 })
 
@@ -24,5 +27,7 @@ const excludeProps = ({ classes, ...rest }: HeroProps) => rest
 </script>
 
 <template>
-    <Card v-bind="excludeProps(props)" :classes="computedClasses" :config="finalConfig" />
+    <div class="tw:@container">
+        <Card v-bind="excludeProps(props)" :classes="computedClasses" :config="finalConfig" />
+    </div>
 </template>
