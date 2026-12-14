@@ -1,4 +1,5 @@
 import type { CardConfig } from '#layers/base/app/types'
+import { fixedRowCentered, overlay, contentImage } from '~/components/config/hero'
 
 export default defineAppConfig({
   tailwind: {
@@ -9,7 +10,7 @@ export default defineAppConfig({
       components: {
         hero: {
           types: {
-            default: {
+            default: {            
               config: {
                 title: {
                   size: 'display-sm'
@@ -24,7 +25,10 @@ export default defineAppConfig({
                 },
                 backdrop: true
               } satisfies CardConfig
-            }
+            },
+            fixedRowCentered,
+            overlay,
+            contentImage
           }
         },
         button: {

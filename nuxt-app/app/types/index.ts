@@ -26,7 +26,12 @@ export type CardImageProps = Pick<CardProps, 'picture' | 'shadow'> & {
     roundedImage?: 'none' | 'sm' | 'md' | 'lg' | 'full' | 'default';
 };
 
-export type HeroProps = Pick<CardProps, 'title' | 'picture' | 'classes' | 'subtitle' | 'ctas' | 'config'>;
+export type HeroVariant = 'fixedRowCentered' | 'overlay' | 'contentImage';
+export type HeroConfig = Partial<Pick<CardProps, 'classes' | 'config'>> 
+export type HeroContent = Partial<Pick<CardProps, 'title' | 'picture' | 'subtitle' | 'ctas'>>;
+export type HeroProps = HeroConfig & HeroContent & {
+    variant?: HeroVariant;
+};
 
 export type ImageWithInfoPropsNewClasses = (typeof itemWithInfoClasses)
 export type HeroPropsClasses = (typeof heroClasses)

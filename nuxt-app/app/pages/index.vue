@@ -19,26 +19,13 @@ const heroBannerSlides: HeroProps[] = [
       label: "Explore",
       href: "/search?category=fantasy"
     },
-    classes: {
-      pictureImage: 'tw:mix-blend-luminosity tw:mx-auto tw:w-auto',
-      body: 'tw:mx-[var(--wrapper-inline)]'
-    },       
+    // classes: {
+    //   caption: 'tw:bg-primary',
+    // },
     config: {
-      showConfig: false,
-      surface: 'light',
-      backdrop: false,
-      showAllSlots: false,
-      fixedLayout: 'row',
-      directionLayout: {
-        row: {
-          justifyContent: 'center',
-          textAlign: 'center'
-        },
-      },
-      title: {
-        size: 'display-lg',
-      },
-    }    
+      showAllSlots: false
+    },
+    variant: 'fixedRowCentered'
   },     
   {    
     picture: {
@@ -61,24 +48,9 @@ const heroBannerSlides: HeroProps[] = [
       pictureImage: 'tw:mix-blend-luminosity',
     },       
     config: {
-      showConfig: false,
       surface: 'light',
-      backdrop: false,
-      showAllSlots: false,
-      fixedLayout: 'overlay',
-      directionLayout: {
-        col: {
-          backdropDirection: 'to-left',
-        },
-        row: {
-          backdropDirection: 'to-top',
-          backdropAnchorToPicture: true,
-        },
-      },
-      title: {
-        size: 'display-lg',
-      },
-    }    
+    },
+    variant: 'overlay'
   },       
   {
     picture: {
@@ -92,28 +64,15 @@ const heroBannerSlides: HeroProps[] = [
     },
     classes: {
       pictureImage: 'tw:mix-blend-luminosity',
-      body: 'tw:@card-column:ml-[var(--wrapper-inline)]'
     },    
-    config: {
-      showConfig: false,
-      backdrop: true,
-      showAllSlots: false,      
+    config: { 
+      showAllSlots: false,
       surface: 'secondary',
-      directionLayout: {
-        col: {
-          backdropDirection: 'to-right',
-          backdropAnchorToPicture: true,
-          reverseOrder: true,
-        },
-        row: {
-          backdropDirection: 'to-top',
-          backdropAnchorToPicture: true,
-        },
-      },
       title: {
         size: 'display-lg',
       },
-    }    
+    },
+    variant: 'contentImage'
   },
   {
     picture: {
