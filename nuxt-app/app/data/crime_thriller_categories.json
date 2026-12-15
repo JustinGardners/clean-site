@@ -1,0 +1,51 @@
+[
+  {
+    "title": "Crime & Thriller",
+    "link": "/",
+    "picture": {
+      "src": "/heated-rivialry.png",
+      "source": [
+        {
+          "srcset": "/court-of-thorns.png",
+          "type": "image/png",
+          "media": "(max-width: 600px)"
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mystery & Suspense",
+    "link": "/",
+    "picture": {
+      "src": "/heated-rivialry.png"
+    }
+  },
+  {
+    "title": "Psychological Thriller",
+    "link": "/",
+    "picture": {
+      "src": "/heated-rivialry.png"
+    }
+  },
+  {
+    "title": "Detective Fiction",
+    "link": "/",
+    "picture": {
+      "src": "/heated-rivialry.png"
+    }
+  },
+  {
+    "title": "Legal Thriller",
+    "link": "/",
+    "picture": {
+      "src": "/heated-rivialry.png"
+    }
+  },
+  {
+    "title": "Noir Fiction",
+    "link": "/",
+    "picture": {
+      "src": "/heated-rivialry.png"
+    }
+  }
+]

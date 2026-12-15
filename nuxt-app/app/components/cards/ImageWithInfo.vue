@@ -22,8 +22,7 @@ const attrs = useAttrs()
 </script>
 
 <template>
-    <Card v-bind="attrs" :title="props.title" :subtitle="props.subtitle" :tagline="props.tagline" :picture="props.picture"
-        :config="props.config" :classes="computedClasses" :shadow="props.shadow">
+    <Card v-bind="{...attrs, ...props}">
         <template #picture>
             <slot name="picture" :picture="props.picture">
                 <NuxtLink 

@@ -7,6 +7,9 @@
             .embla-btn:first-of-type {
                 margin-inline: auto 0;
             }
+            .card-body {
+                padding-block-end: calc(var(--card-body-padding-block) * 2);
+            }
         }
 
 
@@ -17,14 +20,12 @@
 
 
     }
-    @layer modifiers {
-    //     :where(.hero__title) {
-    //         @include heading-size("h1");
-    //     }
+    @layer modifiers {        
 
         :where(.hero) {
             --card-radius: 0;
             min-height: var(--#{$base-prefix}hero-min-height, min(100dvh, 504px));
+            
 
             &[data-card-layout="overlay"] {
                 :where(.card-picture) {

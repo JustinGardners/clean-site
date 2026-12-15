@@ -1,6 +1,6 @@
 @layer framework, core, site, tailwind, utilities;
 @layer framework {
-  @layer modules, bs, base;
+  @layer bs, base, modules;
 }
 
 @layer framework.base {

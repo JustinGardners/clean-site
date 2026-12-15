@@ -157,6 +157,43 @@
   --unit-cqw: 1cqw;
   --unit-vw: 1vw;
   --unit-vi: 1vi;
+
+
+}
+
+@theme inline {
+  --font-base: var(--font-family-base);
+  --spacing-3xs: var(--space-3xs);
+  --spacing-2xs: var(--space-2xs);
+  --spacing-xs: var(--space-xs);
+  --spacing-sm: var(--space-sm);
+  --spacing-md: var(--space-md);
+  --spacing-lg: var(--space-lg);
+  --spacing-xl: var(--space-xl);
+  --spacing-2xl: var(--space-2xl);
+  --spacing-3xl: var(--space-3xl);
+  --spacing-4xl: var(--space-4xl);
+  --spacing-5xl: var(--space-5xl);
+  --spacing-6xl: var(--space-6xl);
+  --spacing-cq-3xs: var(--space-cq-3xs);
+  --spacing-cq-2xs: var(--space-cq-2xs);
+  --spacing-cq-xs: var(--space-cq-xs);
+  --spacing-cq-sm: var(--space-cq-sm);
+  --spacing-cq-md: var(--space-cq-md);
+  --spacing-cq-lg: var(--space-cq-lg);
+  --spacing-cq-xl: var(--space-cq-xl);
+  --spacing-cq-2xl: var(--space-cq-2xl);
+  --spacing-cq-3xl: var(--space-cq-3xl);
+  --spacing-cq-4xl: var(--space-cq-4xl);
+  --spacing-cq-5xl: var(--space-cq-5xl);
+  --spacing-cq-6xl: var(--space-cq-6xl);
+  --spacing-layout-gap: var(--layout-gap);
+  --spacing-section-gap: var(--space-section-gap);
+  --spacing-section-gap-lg: var(--space-section-gap-lg);
+  --spacing-section-gap-xl: var(--space-section-gap-xl);
+  --spacing-section-gap-2xl: var(--space-section-gap-2xl);
+  --spacing-section-gap-3xl: var(--space-section-gap-3xl);
+  --spacing-section-gap-4xl: var(--space-section-gap-4xl);  
   --color-*: initial;
   --color-primary-0: light-dark(oklch(var(--base-primary-l-0, var(--base-primary-l)) var(--base-primary-c-0, var(--base-primary-c)) var(--base-primary-h-0, var(--base-primary-h))), oklch(var(--base-primary-l-11, var(--base-primary-l)) var(--base-primary-c-11, var(--base-primary-c)) var(--base-primary-h-11, var(--base-primary-h))));
   --color-primary-1: light-dark(oklch(var(--base-primary-l-1, var(--base-primary-l)) var(--base-primary-c-1, var(--base-primary-c)) var(--base-primary-h-1, var(--base-primary-h))), oklch(var(--base-primary-l-10, var(--base-primary-l)) var(--base-primary-c-10, var(--base-primary-c)) var(--base-primary-h-10, var(--base-primary-h))));
@@ -220,43 +257,6 @@
   --color-primary-9-contrast: oklch(from var(--color, var(--base-primary-9, var(--tw-color-primary-9))) clamp(var(--base-primary-contrast-9-lightest-text, var(--contrast-lightest-text, 0)), (l / var(--contrast-threshold, .623) - 1) * -infinity, var(--base-primary-contrast-9-darkest-text, var(--contrast-darkest-text, 1))) 0 h);
   --color-primary-10-contrast: oklch(from var(--color, var(--base-primary-10, var(--tw-color-primary-10))) clamp(var(--base-primary-contrast-10-lightest-text, var(--contrast-lightest-text, 0)), (l / var(--contrast-threshold, .623) - 1) * -infinity, var(--base-primary-contrast-10-darkest-text, var(--contrast-darkest-text, 1))) 0 h);
   --color-primary-11-contrast: oklch(from var(--color, var(--base-primary-11, var(--tw-color-primary-11))) clamp(var(--base-primary-contrast-11-lightest-text, var(--contrast-lightest-text, 0)), (l / var(--contrast-threshold, .623) - 1) * -infinity, var(--base-primary-contrast-11-darkest-text, var(--contrast-darkest-text, 1))) 0 h);
-
-}
-
-@theme inline {
-  --font-base: var(--font-family-base);
-  --spacing-3xs: var(--space-3xs);
-  --spacing-2xs: var(--space-2xs);
-  --spacing-xs: var(--space-xs);
-  --spacing-sm: var(--space-sm);
-  --spacing-md: var(--space-md);
-  --spacing-lg: var(--space-lg);
-  --spacing-xl: var(--space-xl);
-  --spacing-2xl: var(--space-2xl);
-  --spacing-3xl: var(--space-3xl);
-  --spacing-4xl: var(--space-4xl);
-  --spacing-5xl: var(--space-5xl);
-  --spacing-6xl: var(--space-6xl);
-  --spacing-cq-3xs: var(--space-cq-3xs);
-  --spacing-cq-2xs: var(--space-cq-2xs);
-  --spacing-cq-xs: var(--space-cq-xs);
-  --spacing-cq-sm: var(--space-cq-sm);
-  --spacing-cq-md: var(--space-cq-md);
-  --spacing-cq-lg: var(--space-cq-lg);
-  --spacing-cq-xl: var(--space-cq-xl);
-  --spacing-cq-2xl: var(--space-cq-2xl);
-  --spacing-cq-3xl: var(--space-cq-3xl);
-  --spacing-cq-4xl: var(--space-cq-4xl);
-  --spacing-cq-5xl: var(--space-cq-5xl);
-  --spacing-cq-6xl: var(--space-cq-6xl);
-  --spacing-layout-gap: var(--layout-gap);
-  --spacing-section-gap: var(--space-section-gap);
-  --spacing-section-gap-lg: var(--space-section-gap-lg);
-  --spacing-section-gap-xl: var(--space-section-gap-xl);
-  --spacing-section-gap-2xl: var(--space-section-gap-2xl);
-  --spacing-section-gap-3xl: var(--space-section-gap-3xl);
-  --spacing-section-gap-4xl: var(--space-section-gap-4xl);  
-
   --color-primary: var(--base-primary);
   --color-secondary: var(--base-secondary);
   --color-success: var(--base-success);
@@ -302,18 +302,18 @@
   --color-tertiary-10-contrast: oklch(from var(--color, var(--base-tertiary-10, var(--tw-color-tertiary-10))) clamp(var(--base-tertiary-contrast-10-lightest-text, var(--contrast-lightest-text, 0)), (l / var(--contrast-threshold, .623) - 1) * -infinity, var(--base-tertiary-contrast-10-darkest-text, var(--contrast-darkest-text, 1))) 0 h);
   --color-tertiary-11-contrast: oklch(from var(--color, var(--base-tertiary-11, var(--tw-color-tertiary-11))) clamp(var(--base-tertiary-contrast-11-lightest-text, var(--contrast-lightest-text, 0)), (l / var(--contrast-threshold, .623) - 1) * -infinity, var(--base-tertiary-contrast-11-darkest-text, var(--contrast-darkest-text, 1))) 0 h);
 
-  --color-grey-0-contrast: oklch(from var(--color, var(--base-grey-0, var(--tw-color-grey-0))) clamp(var(--base-grey-0-contrast-lightest-text, var(--contrast-lightest-text, 0)), (l / var(--contrast-threshold, 0.623) - 1) * -infinity, var(--base-grey-0-contrast-darkest-text, var(--contrast-darkest-text, 1))) 0 h);
-  --color-grey-1-contrast: oklch(from var(--color, var(--base-grey-1, var(--tw-color-grey-1))) clamp(var(--base-grey-1-contrast-lightest-text, var(--contrast-lightest-text, 0)), (l / var(--contrast-threshold, 0.623) - 1) * -infinity, var(--base-grey-1-contrast-darkest-text, var(--contrast-darkest-text, 1))) 0 h);
-  --color-grey-2-contrast: oklch(from var(--color, var(--base-grey-2, var(--tw-color-grey-2))) clamp(var(--base-grey-2-contrast-lightest-text, var(--contrast-lightest-text, 0)), (l / var(--contrast-threshold, 0.623) - 1) * -infinity, var(--base-grey-2-contrast-darkest-text, var(--contrast-darkest-text, 1))) 0 h);
-  --color-grey-3-contrast: oklch(from var(--color, var(--base-grey-3, var(--tw-color-grey-3))) clamp(var(--base-grey-3-contrast-lightest-text, var(--contrast-lightest-text, 0)), (l / var(--contrast-threshold, 0.623) - 1) * -infinity, var(--base-grey-3-contrast-darkest-text, var(--contrast-darkest-text, 1))) 0 h);
-  --color-grey-4-contrast: oklch(from var(--color, var(--base-grey-4, var(--tw-color-grey-4))) clamp(var(--base-grey-4-contrast-lightest-text, var(--contrast-lightest-text, 0)), (l / var(--contrast-threshold, 0.623) - 1) * -infinity, var(--base-grey-4-contrast-darkest-text, var(--contrast-darkest-text, 1))) 0 h);
-  --color-grey-5-contrast: oklch(from var(--color, var(--base-grey-5, var(--tw-color-grey-5))) clamp(var(--base-grey-5-contrast-lightest-text, var(--contrast-lightest-text, 0)), (l / var(--contrast-threshold, 0.623) - 1) * -infinity, var(--base-grey-5-contrast-darkest-text, var(--contrast-darkest-text, 1))) 0 h);
-  --color-grey-6-contrast: oklch(from var(--color, var(--base-grey-6, var(--tw-color-grey-6))) clamp(var(--base-grey-6-contrast-lightest-text, var(--contrast-lightest-text, 0)), (l / var(--contrast-threshold, 0.623) - 1) * -infinity, var(--base-grey-6-contrast-darkest-text, var(--contrast-darkest-text, 1))) 0 h);
-  --color-grey-7-contrast: oklch(from var(--color, var(--base-grey-7, var(--tw-color-grey-7))) clamp(var(--base-grey-7-contrast-lightest-text, var(--contrast-lightest-text, 0)), (l / var(--contrast-threshold, 0.623) - 1) * -infinity, var(--base-grey-7-contrast-darkest-text, var(--contrast-darkest-text, 1))) 0 h);
-  --color-grey-8-contrast: oklch(from var(--color, var(--base-grey-8, var(--tw-color-grey-8))) clamp(var(--base-grey-8-contrast-lightest-text, var(--contrast-lightest-text, 0)), (l / var(--contrast-threshold, 0.623) - 1) * -infinity, var(--base-grey-8-contrast-darkest-text, var(--contrast-darkest-text, 1))) 0 h);
-  --color-grey-9-contrast: oklch(from var(--color, var(--base-grey-9, var(--tw-color-grey-9))) clamp(var(--base-grey-9-contrast-lightest-text, var(--contrast-lightest-text, 0)), (l / var(--contrast-threshold, 0.623) - 1) * -infinity, var(--base-grey-9-contrast-darkest-text, var(--contrast-darkest-text, 1))) 0 h);
-  --color-grey-10-contrast: oklch(from var(--color, var(--base-grey-10, var(--tw-color-grey-10))) clamp(var(--base-grey-10-contrast-lightest-text, var(--contrast-lightest-text, 0)), (l / var(--contrast-threshold, 0.623) - 1) * -infinity, var(--base-grey-10-contrast-darkest-text, var(--contrast-darkest-text, 1))) 0 h);
-  --color-grey-11-contrast: oklch(from var(--color, var(--base-grey-11, var(--tw-color-grey-11))) clamp(var(--base-grey-11-contrast-lightest-text, var(--contrast-lightest-text, 0)), (l / var(--contrast-threshold, 0.623) - 1) * -infinity, var(--base-grey-11-contrast-darkest-text, var(--contrast-darkest-text, 1))) 0 h);
+  --color-grey-0-contrast: oklch(from var(--color, var(--tw-color-grey-0)) clamp(var(--base-grey-0-contrast-lightest-text, var(--contrast-lightest-text, 0)), (l / var(--contrast-threshold, 0.623) - 1) * -infinity, var(--base-grey-0-contrast-darkest-text, var(--contrast-darkest-text, 1))) 0 h);
+  --color-grey-1-contrast: oklch(from var(--color, var(--tw-color-grey-1)) clamp(var(--base-grey-1-contrast-lightest-text, var(--contrast-lightest-text, 0)), (l / var(--contrast-threshold, 0.623) - 1) * -infinity, var(--base-grey-1-contrast-darkest-text, var(--contrast-darkest-text, 1))) 0 h);
+  --color-grey-2-contrast: oklch(from var(--color, var(--tw-color-grey-2)) clamp(var(--base-grey-2-contrast-lightest-text, var(--contrast-lightest-text, 0)), (l / var(--contrast-threshold, 0.623) - 1) * -infinity, var(--base-grey-2-contrast-darkest-text, var(--contrast-darkest-text, 1))) 0 h);
+  --color-grey-3-contrast: oklch(from var(--color, var(--tw-color-grey-3)) clamp(var(--base-grey-3-contrast-lightest-text, var(--contrast-lightest-text, 0)), (l / var(--contrast-threshold, 0.623) - 1) * -infinity, var(--base-grey-3-contrast-darkest-text, var(--contrast-darkest-text, 1))) 0 h);
+  --color-grey-4-contrast: oklch(from var(--color, var(--tw-color-grey-4)) clamp(var(--base-grey-4-contrast-lightest-text, var(--contrast-lightest-text, 0)), (l / var(--contrast-threshold, 0.623) - 1) * -infinity, var(--base-grey-4-contrast-darkest-text, var(--contrast-darkest-text, 1))) 0 h);
+  --color-grey-5-contrast: oklch(from var(--color, var(--tw-color-grey-5)) clamp(var(--base-grey-5-contrast-lightest-text, var(--contrast-lightest-text, 0)), (l / var(--contrast-threshold, 0.623) - 1) * -infinity, var(--base-grey-5-contrast-darkest-text, var(--contrast-darkest-text, 1))) 0 h);
+  --color-grey-6-contrast: oklch(from var(--color, var(--tw-color-grey-6)) clamp(var(--base-grey-6-contrast-lightest-text, var(--contrast-lightest-text, 0)), (l / var(--contrast-threshold, 0.623) - 1) * -infinity, var(--base-grey-6-contrast-darkest-text, var(--contrast-darkest-text, 1))) 0 h);
+  --color-grey-7-contrast: oklch(from var(--color, var(--tw-color-grey-7)) clamp(var(--base-grey-7-contrast-lightest-text, var(--contrast-lightest-text, 0)), (l / var(--contrast-threshold, 0.623) - 1) * -infinity, var(--base-grey-7-contrast-darkest-text, var(--contrast-darkest-text, 1))) 0 h);
+  --color-grey-8-contrast: oklch(from var(--color, var(--tw-color-grey-8)) clamp(var(--base-grey-8-contrast-lightest-text, var(--contrast-lightest-text, 0)), (l / var(--contrast-threshold, 0.623) - 1) * -infinity, var(--base-grey-8-contrast-darkest-text, var(--contrast-darkest-text, 1))) 0 h);
+  --color-grey-9-contrast: oklch(from var(--color, var(--tw-color-grey-9)) clamp(var(--base-grey-9-contrast-lightest-text, var(--contrast-lightest-text, 0)), (l / var(--contrast-threshold, 0.623) - 1) * -infinity, var(--base-grey-9-contrast-darkest-text, var(--contrast-darkest-text, 1))) 0 h);
+  --color-grey-10-contrast: oklch(from var(--color, var(--tw-color-grey-10)) clamp(var(--base-grey-10-contrast-lightest-text, var(--contrast-lightest-text, 0)), (l / var(--contrast-threshold, 0.623) - 1) * -infinity, var(--base-grey-10-contrast-darkest-text, var(--contrast-darkest-text, 1))) 0 h);
+  --color-grey-11-contrast: oklch(from var(--color, var(--tw-color-grey-11)) clamp(var(--base-grey-11-contrast-lightest-text, var(--contrast-lightest-text, 0)), (l / var(--contrast-threshold, 0.623) - 1) * -infinity, var(--base-grey-11-contrast-darkest-text, var(--contrast-darkest-text, 1))) 0 h);
 
   --text-xxs-px: var(--base-xxs-font-size-px);
   --text-xs-px: var(--base-xs-font-size-px);

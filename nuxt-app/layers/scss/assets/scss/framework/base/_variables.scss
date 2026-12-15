@@ -25,51 +25,56 @@ $_small-style-base-wrapper-variables: meta.module-variables("wrapper")!default;
 
 // Framework base variables
 $lch-colors: (
-  primary: (
-    l: 0.541898,
-    c: 0.076883,
-    h: 152.7412,
+  "primary": (
+    "l": 0.541898,
+    "c": 0.076883,
+    "h": 152.7412,
   ),
-  secondary: (
-    l: 0.540456,
-    c: 0.104564,
-    h: 172.2189,
+  "secondary": (
+    "l": 0.540456,
+    "c": 0.104564,
+    "h": 172.2189,
   ),
-  tertiary: (
-    l: 0.559,
-    c: 0.1172,
-    h: 234.14,
+  "tertiary": (
+    "l": 0.559,
+    "c": 0.1172,
+    "h": 234.14,
   ),
-  success: (
-    l: 0.5,
-    c: 0.1981,
-    h: 146.68,
+  "success": (
+    "l": 0.5,
+    "c": 0.1981,
+    "h": 146.68,
   ),
-  danger: (
-    l: 0.4962,
-    c: 0.1719,
-    h: 19.41,
+  "danger": (
+    "l": 0.4962,
+    "c": 0.1719,
+    "h": 19.41,
   ),
-  warning: (
-    l: 0.7237,
-    c: 0.1719,
-    h: 72.92,
+  "warning": (
+    "l": 0.7237,
+    "c": 0.1719,
+    "h": 72.92,
   ),
-  info: (
-    l: 0.6,
-    c: 0.1,
-    h: 200,
+  "info": (
+    "l": 0.6,
+    "c": 0.1,
+    "h": 200,
   ),
-  light: (
-    l: 0.9,
-    c: 0.0773,
-    h: 152.71,
+  "light": (
+    "l": 0.9,
+    "c": 0.0773,
+    "h": 152.71,
   ),
-  dark: (
-    l: 0.2,
-    c: 0.0773,
-    h: 152.71,
+  "dark": (
+    "l": 0.2,
+    "c": 0.0773,
+    "h": 152.71,
   ),
+  "grey": (
+    "l": 0.541898,
+    "c": 0.0060,
+    "h": 152.7412,
+  )
 );
 
 $register-lch: (
@@ -193,36 +198,92 @@ $register-lch: (
         'inherits': true,
         'initial-value': mixins.map-deep-get($lch-colors, "warning", "h")
     ),
+    'grey-l': (
+        'syntax': '<number>',
+        'inherits': true,
+        'initial-value': mixins.map-deep-get($lch-colors, "grey", "l")
+    ),
+    'grey-c': (
+        'syntax': '<number>',
+        'inherits': true,
+        'initial-value': mixins.map-deep-get($lch-colors, "grey", "c")
+    ),
+    'grey-h': (
+        'syntax': '<number>',
+        'inherits': true,
+        'initial-value': mixins.map-deep-get($lch-colors, "grey", "h")
+    )
 );
 
 // Start: Bootstrap 
 $primary: color.to-space(
   oklch(
-    map.get($lch-colors, "primary", "l") map.get($lch-colors, "primary", "c")
-      map.get($lch-colors, "primary", "h")
+    map.get($lch-colors, "primary", "l") map.get($lch-colors, "primary", "c") map.get($lch-colors, "primary", "h")
   ),
   hsl
 );
 $secondary: color.to-space(
   oklch(
-    map.get($lch-colors, "secondary", "l")
-      map.get($lch-colors, "secondary", "c")
-      map.get($lch-colors, "secondary", "h")
+    map.get($lch-colors, "secondary", "l") map.get($lch-colors, "secondary", "c") map.get($lch-colors, "secondary", "h")
   ),
   hsl
 );
 
 $tertiary: color.to-space(
   oklch(
-    map.get($lch-colors, "tertiary", "l")
-      map.get($lch-colors, "tertiary", "c")
-      map.get($lch-colors, "tertiary", "h")
+    map.get($lch-colors, "tertiary", "l") map.get($lch-colors, "tertiary", "c") map.get($lch-colors, "tertiary", "h")
   ),
   hsl
 );
 
+$success: color.to-space(
+  oklch(
+    map.get($lch-colors, "success", "l") map.get($lch-colors, "success", "c") map.get($lch-colors, "success", "h")
+  ),
+  hsl
+);
+$danger: color.to-space(
+  oklch(
+    map.get($lch-colors, "danger", "l") map.get($lch-colors, "danger", "c") map.get($lch-colors, "danger", "h")
+  ),
+  hsl
+);
+$warning: color.to-space(
+  oklch(
+    map.get($lch-colors, "warning", "l") map.get($lch-colors, "warning", "c") map.get($lch-colors, "warning", "h")
+  ),
+  hsl
+);
+$info: color.to-space(
+  oklch(
+    map.get($lch-colors, "info", "l") map.get($lch-colors, "info", "c") map.get($lch-colors, "info", "h")
+  ),
+  hsl
+);
+$light: color.to-space(
+  oklch(
+    map.get($lch-colors, "light", "l") map.get($lch-colors, "light", "c") map.get($lch-colors, "light", "h")
+  ),
+  hsl
+);
+$dark: color.to-space(
+  oklch(
+    map.get($lch-colors, "dark", "l") map.get($lch-colors, "dark", "c") map.get($lch-colors, "dark", "h")
+  ),
+  hsl
+);
+
+
+$theme-colors: map.set($theme-colors, "primary", $primary);
+$theme-colors: map.set($theme-colors, "secondary", $secondary);
 $theme-colors: map.set($theme-colors, "tertiary", $tertiary);
+$theme-colors: map.set($theme-colors, "success", $success);
+$theme-colors: map.set($theme-colors, "danger", $danger);
+$theme-colors: map.set($theme-colors, "warning", $warning);
+$theme-colors: map.set($theme-colors, "info", $info);
 $theme-colors: map.set($theme-colors, "grey", var(--#{$tw-prefix}color-grey-10));
+$theme-colors: map.set($theme-colors, "light", $light);
+$theme-colors: map.set($theme-colors, "dark", $dark);
 
 $colors: (
   white: $white,

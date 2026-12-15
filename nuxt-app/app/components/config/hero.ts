@@ -6,6 +6,7 @@ export const fixedRowCentered = {
       body: 'tw:mx-[var(--wrapper-inline)]'
     },       
     config: {
+    showConfig: false,
       surface: 'light',
       backdrop: false,
       fixedLayout: 'row',
@@ -78,9 +79,6 @@ export const imageContent = {
           backdropDirection: 'to-top',
           backdropAnchorToPicture: true,
         },
-      },
-      title: {
-        size: 'display-lg',
       },
     }     
 } satisfies HeroProps;
