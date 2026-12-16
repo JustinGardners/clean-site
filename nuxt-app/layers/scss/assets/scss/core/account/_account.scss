@@ -29,7 +29,13 @@
             @media (--md-n-above) {
                 display: none;
             }
-        }        
+        }   
+        
+        :is(.myAccountSection.changeDetails, .myAccountSection.changeEmailAddress) {
+            padding: 0;
+            flex-basis: 100%;
+            --field-border-width: 0px;
+        }
 
     }
 

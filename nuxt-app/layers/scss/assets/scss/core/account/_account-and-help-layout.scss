@@ -12,6 +12,7 @@
             // @include flex-layout-grid;
             gap: var(--flex-grid-gap);
             display: flex;
+            flex-wrap: wrap;
             ul {
                 list-style-type: none;
                 padding-inline-start: 0;

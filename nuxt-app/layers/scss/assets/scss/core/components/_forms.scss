@@ -1,6 +1,15 @@
 @use "../../framework/base/mixins/buttons" as *;
 
 @layer revised.pages.base {
+
+    :where(input[type="text"], input[type="email"], input[type="password"], input[type="number"], input[type="tel"], input[type="url"], input[type="search"], textarea) {
+        max-width: 65ch;
+    }
+
+    :where(select) {
+        width: max-content;
+    }
+
     .form-group {
         --field-gap-y: min(max(calc(var(--layout-gap) / 3), 3px), 0.75rem);
         // this should extend from small-style ideally
@@ -12,6 +21,10 @@
             // font-size: calc(var(--base-sm-font-size) * var(--unit, var(--font-size-base, 1rem)));
             // color: var(--label-color, var(--color, var(--base-primary)));
         }
+    }
+
+    :where(input + .custom-control) {
+        margin-top: var(--field-gap-y);
     }
 
     // .form-group+.form-group {
@@ -28,12 +41,14 @@
         --input-font-size: var(--bs-btn-font-size, calc(var(--base-default-font-size-px) / var(--font-size-root-px, 16) * var(--unit, 1rem)));
         --input-text-radius: var(--bs-btn-border-radius, var(--radius));
         outline: none;
+        text-box-trim:none;
     }
 
     :where(.custom-checkbox, .custom-radio) {
         display: grid;
         grid-template-columns: min-content 1fr;
         column-gap: var(--space-2xs);
+        align-items: center;
         label {
             --field-label-font-size: font-size(default);
         }

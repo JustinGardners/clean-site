@@ -1,0 +1,14 @@
+@use "small-style/scss/base/mixins/rules/components/flow" as *;
+
+@layer revised.pages {
+    @layer base {
+        :is(#EmailDetails, #registerDetails, .myAccountSection.changeEmailAddress) {
+            > * + * {
+                @include flow();
+            }
+        }
+        .myAccountSection.changeEmailAddress {
+            margin-top: var(--space-lg);
+        }
+    }
+}
