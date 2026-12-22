@@ -40,8 +40,9 @@ onMounted(() => {
     if (carouselRef.value && props.jsFallback && !CSS.supports("selector(::scroll-marker)")) {
         // Initialize carousel JS fallback logic here if needed
         cssCarouselNotSupported.value = true;
+        /// TODO
     }
-});
+});                                                                                                                                                         
 
 </script>
 

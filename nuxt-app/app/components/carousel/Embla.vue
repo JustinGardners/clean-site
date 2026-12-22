@@ -1,67 +1,13 @@
 <script setup lang="ts">
-import useEmblaCarousel from "embla-carousel-vue";
-import Fade from "embla-carousel-fade";
-import type { EmblaProps, EmblaPluginsOptions } from "~/types";
-import type { EmblaCarouselType, EmblaEventType, EmblaOptionsType } from "embla-carousel";
-
-const emblaPlugins = ['Fade'] as const;
+import type { EmblaProps } from "~/types";
 
 const props = defineProps<EmblaProps>();
 
-const pluginMap: Record<EmblaPluginsOptions, any> = {
-  Fade: Fade(),
-};
-
-const pluginValidation = computed(() => {
-  const plugins = props.options?.plugins;
-  if (!plugins) return [];
-  const validPlugins: any[] = [];
-  for (const plugin of plugins) {
-    if (emblaPlugins.includes(plugin)) {
-      validPlugins.push(pluginMap[plugin]);
-    }
-  }
-  return validPlugins;
-});
-
-const [emblaRef, emblaApi] = useEmblaCarousel(props.options ?? {}, pluginValidation.value);
-
-const prevButtonDisabled = ref(true)
-const nextButtonDisabled = ref(true)
-const scrollSnaps = ref<number[]>([])
-const selectedSnap = ref(0)
-
-const goTo = (index: number) => emblaApi.value?.scrollTo(index)
-const goToPrev = () => emblaApi.value?.scrollPrev();
-const goToNext = () => emblaApi.value?.scrollNext();
-const setupSnaps = (emblaApi: EmblaCarouselType) => (scrollSnaps.value = emblaApi.scrollSnapList())
-const setActiveSnap = (emblaApi: EmblaCarouselType) =>
-  (selectedSnap.value = emblaApi.selectedScrollSnap())
-
-const toggleButtonsDisabled = (emblaApi: EmblaCarouselType) => {
-  prevButtonDisabled.value = !emblaApi.canScrollPrev()
-  nextButtonDisabled.value = !emblaApi.canScrollNext()
-}
-
-watch(
-  emblaApi,
-  (api) => {
-    if (!api) return
-
-    toggleButtonsDisabled(api)
-    api.on('reInit', toggleButtonsDisabled)
-    api.on('select' as EmblaEventType, toggleButtonsDisabled)
-    setupSnaps(api)
-    setActiveSnap(api)
-
-    api.on('reInit', setupSnaps)
-    api.on('reInit', setActiveSnap)
-    api.on('select', setActiveSnap)
-  },
-  { immediate: true }
-)
+const { emblaRef, goToPrev, prevButtonDisabled, goToNext, nextButtonDisabled, goTo, scrollSnaps, selectedSnap, emblaWatch } = useEmbla(props)
 
 const slots = useSlots();
+
+emblaWatch()
 
 </script>
 
