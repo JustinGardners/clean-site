@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { HeroProps } from "~/types";
 import crimeThrillerCategories from '~/data/crime_thriller_categories.json'
-
+import popularRightNowProducts from '~/data/popular_right_now.json'
 
 const heroBannerSlides: HeroProps[] = [
   {    
@@ -93,100 +93,73 @@ const heroBannerSlides: HeroProps[] = [
   },   
 ];
 
-// Dummy products with no strict type right now
-const popularRightNowProducts = [
-  {
-    title: "A Thousand Feasts",
-    price: 22.99,
-    prodImages: [
-      {
-        medium: "/heated-rivialry.png",
-      },
-    ],
-    prodUrl: "Product/Richard-Osman/The-Impossible-Fortune",
-  },
-  {
-    title: "What's For Dinner? Slow Cooker",
-    price: 22.99,
-    prodImages: [
-      {
-        medium: "/birds.png",
-      },
-    ],
-    prodUrl: "Product/Richard-Osman/The-Impossible-Fortune",
-  },
-  {
-    title: "Pinch of Nom Slow Cooker",
-    price: 22.99,
-    prodImages: [
-      {
-        medium: "/court-of-thorns.png",
-      },
-    ],
-    prodUrl: "Product/Richard-Osman/The-Impossible-Fortune",
-  },
-  {
-    title: "What's For Dinner? Slow Cooker",
-    price: 22.99,
-    prodImages: [
-      {
-        medium: "/releasing-10.png",
-      },
-    ],
-    prodUrl: "Product/Richard-Osman/The-Impossible-Fortune",
-  },
-  {
-    title: "What's For Dinner? Slow Cooker",
-    price: 22.99,
-    prodImages: [
-      {
-        medium: "/salads.png",
-      },
-    ],
-    prodUrl: "Product/Richard-Osman/The-Impossible-Fortune",
-  },
-  {
-    title: "What's For Dinner? Slow Cooker",
-    price: 22.99,
-    prodImages: [
-      {
-        medium: "/yesteryear.png",
-      },
-    ],
-    prodUrl: "Product/Richard-Osman/The-Impossible-Fortune",
-  },
-];
+// // Dummy products with no strict type right now
+// const popularRightNowProducts = [
+//   {
+//     title: "A Thousand Feasts",
+//     price: 22.99,
+//     prodImages: [
+//       {
+//         medium: "/heated-rivialry.png",
+//       },
+//     ],
+//     prodUrl: "Product/Richard-Osman/The-Impossible-Fortune",
+//   },
+//   {
+//     title: "What's For Dinner? Slow Cooker",
+//     price: 22.99,
+//     prodImages: [
+//       {
+//         medium: "/birds.png",
+//       },
+//     ],
+//     prodUrl: "Product/Richard-Osman/The-Impossible-Fortune",
+//   },
+//   {
+//     title: "Pinch of Nom Slow Cooker",
+//     price: 22.99,
+//     prodImages: [
+//       {
+//         medium: "/court-of-thorns.png",
+//       },
+//     ],
+//     prodUrl: "Product/Richard-Osman/The-Impossible-Fortune",
+//   },
+//   {
+//     title: "What's For Dinner? Slow Cooker",
+//     price: 22.99,
+//     prodImages: [
+//       {
+//         medium: "/releasing-10.png",
+//       },
+//     ],
+//     prodUrl: "Product/Richard-Osman/The-Impossible-Fortune",
+//   },
+//   {
+//     title: "What's For Dinner? Slow Cooker",
+//     price: 22.99,
+//     prodImages: [
+//       {
+//         medium: "/salads.png",
+//       },
+//     ],
+//     prodUrl: "Product/Richard-Osman/The-Impossible-Fortune",
+//   },
+//   {
+//     title: "What's For Dinner? Slow Cooker",
+//     price: 22.99,
+//     prodImages: [
+//       {
+//         medium: "/yesteryear.png",
+//       },
+//     ],
+//     prodUrl: "Product/Richard-Osman/The-Impossible-Fortune",
+//   },
+// ];
 
-const populateProductArray = (count: number) => {
-  const products = [];
-  for (let i = 0; i < count; i++) {
-    products.push({
-      title:
-        i < popularRightNowProducts.length
-          ? popularRightNowProducts[i]?.title
-          : `Product ${i + 1}`,
-      prodUrl: popularRightNowProducts[i]?.prodUrl,
-      price: 22.99,
-      prodImages: [
-        {
-          medium:
-            i < popularRightNowProducts.length
-              ? popularRightNowProducts[i]?.prodImages[0]?.medium
-              : "/heated-rivialry.png",
-        },
-      ],
-    });
-  }
-  return products;
-};
 
-const chunkArray = (array: any[], size: number) => {
-  const chunkedArray = [];
-  for (let i = 0; i < array.length; i += size) {
-    chunkedArray.push(array.slice(i, i + size));
-  }
-  return chunkedArray;
-};
+
+
 </script>
 
 <template>
@@ -292,63 +265,7 @@ const chunkArray = (array: any[], size: number) => {
     </LayoutGrid>
   </Block>
 
-  <Block class="flow tw:flow--lg" paddingY="2xl">
-    <Heading size="2xl" color="primary"> Top Paid </Heading>
-    <div class="tw:overflow-x-auto">
-      <LayoutGrid
-        minColumnWidth="20"
-        columnCount="5"
-        type="grid"
-        class="products-counter tw:min-w-[calc((var(--root-max-wrapper-width)*1px)-var(--layout-gap))]"
-      >
-        <template
-          v-for="(product, i) in chunkArray(populateProductArray(15), 3)"
-          :key="i"
-        >
-          <!-- <pre>{{ product }}</pre> -->
-          <div
-            class="tw:flex tw:flex-col tw:gap-md tw:row-rule-solid tw:row-rule-[1px] tw:row-rule-grey-10"
-          >
-            <div
-              v-for="(subProduct, j) in product"
-              :key="j"
-              :style="{ '--product-index': i * 3 + j + 1 }"
-            >
-              <CardsImageWithInfo
-                :link="subProduct.prodUrl"
-                :title="subProduct.title"
-                :picture="{
-                  src: subProduct.prodImages[0]?.medium,
-                }"
-                :classes="{
-                  card: 'tw:grid-rows-subgrid tw:[--card-picture-aspect:2/3] tw:[--card-left-col:55px] tw:row-span-4 tw:flow--1',
-                  caption: 'tw:min-h-[2lh] tw:mt-cq-md',
-                  picture: 'tw:self-center',
-                  pictureImage:
-                    'tw:object-contain tw:object-bottom tw:drop-shadow-lg',
-                  price: 'heading-lg fluid tw:text-primary',
-                  title:
-                    'tw:*:line-clamp-2 tw:grid tw:grid-cols-[min-content_1fr] tw:place-items-center',
-                  ctas: 'tw:flow--cq-lg',
-                }"
-                :config="{
-                  mergeConfig: true,
-                  showAllSlots: false,
-                  fixedLayout: 'col',
-                  ctaCover: false,
-                  title: {
-                    size: 'sm',
-                    color: 'primary',
-                  },
-                }"
-              >
-              </CardsImageWithInfo>
-            </div>
-          </div>
-        </template>
-      </LayoutGrid>
-    </div>
-  </Block>
+  <ProductChart />
 
   <Block
     class="flow tw:flow--lg tw:overflow-clip"
@@ -432,46 +349,49 @@ const chunkArray = (array: any[], size: number) => {
 
     <LayoutGrid type="grid" minColumnWidth="5" :columns="8">
       <template v-for="(product, i) in populateProductArray(8)" :key="i">
-        <CardsImageWithInfo
-          link="/"
-          :title="product.title || ''"
-          :picture="{
-            src: product.prodImages[0]?.medium,
-            lazy: true,
-          }"
-          :price="{
-            rrp: {
-              value: product.price.toString(),
-            },
-          }"
-          :ctas="{
-            label: 'Add to basket',
-            href: '/',
-            type: 'outline',
-            size: 'sm',
-            classes: {
-              base: 'btn',
-            },
-          }"
-          :classes="{
-            card: 'tw:grid-rows-subgrid tw:[--card-picture-aspect:2/3] tw:row-span-4 tw:flow--1',
-            caption: 'tw:min-h-[2lh] tw:text-default tw:mt-cq-md tw:line-clamp-2',
-            body: 'tw:contents',
-            pictureImage:
-              'tw:object-contain tw:object-bottom tw:drop-shadow-lg',
-            content: 'tw:contents',
-            price: 'tw:text-md',
-          }"
-          :config="{
-            mergeConfig: true,
-            showAllSlots: false,
-            ctaCover: false,
-            title: {
+        <div class="tw:container">
+          <CardsImageWithInfo
+            link="/"
+            :title="product.title || ''"
+            :picture="{
+              src: product.prodImages[0]?.medium,
+              lazy: true,
+            }"
+            :price="{
+              rrp: {
+                value: product.price.toString(),
+              },
+            }"
+            :ctas="{
+              label: 'Add to basket',
+              href: '/',
+              type: 'outline',
               size: 'sm',
-            },
-          }"
-        >
-        </CardsImageWithInfo>
+              classes: {
+                base: 'btn',
+              },
+            }"
+            :classes="{
+              card: 'tw:grid-rows-subgrid tw:[--card-picture-aspect:2/3] tw:row-span-4 tw:flow--1',
+              caption: 'tw:min-h-[2lh] tw:text-default tw:mt-cq-md tw:line-clamp-2',
+              body: 'tw:contents',
+              pictureImage:
+                'tw:object-contain tw:object-bottom tw:drop-shadow-lg',
+              content: 'tw:contents',
+              price: 'tw:text-md',
+            }"
+            :config="{
+              showConfig: false,
+              mergeConfig: true,
+              showAllSlots: false,
+              ctaCover: false,
+              title: {
+                size: 'sm',
+              },
+            }"
+          >
+          </CardsImageWithInfo>
+        </div>
       </template>
     </LayoutGrid>
   </Block>

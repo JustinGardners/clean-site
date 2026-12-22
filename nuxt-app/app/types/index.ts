@@ -1,6 +1,7 @@
 import type { CardProps, CardClasses } from '#layers/base/app/types'
+import type { EmblaOptionsType } from "embla-carousel";
 import type { ClassValue } from "clsx";
-import { itemWithInfoClasses, frameworkSpacing, sectionSpacing, sectionGapName, heroClasses, pdpLayoutVariations, heroVariants } from '~/types/tokens'
+import { itemWithInfoClasses, frameworkSpacing, sectionSpacing, sectionGapName, heroClasses, pdpLayoutVariations, heroVariants, emblaPlugins } from '~/types/tokens'
 
 export type FrameworkSpacing = (typeof frameworkSpacing)[number];
 export type SectionSpacing = (typeof sectionSpacing)[number];
@@ -96,3 +97,16 @@ export type Checkout = {
 }
 
 export type PdpLayoutVariation = (typeof pdpLayoutVariations)[number];
+
+export type EmblaPluginsOptions = (typeof emblaPlugins)[number];
+export type EmblaPlugins = Array<EmblaPluginsOptions>
+
+export type EmblaOptionsTypeExtended = EmblaOptionsType & {
+  plugins?: EmblaPlugins;
+}; 
+
+export type EmblaProps = {
+  slides?: unknown[];
+  options?: EmblaOptionsTypeExtended;
+  buttonPosition?: 'inline-start-block-end' | 'inline-between-block-center';
+};

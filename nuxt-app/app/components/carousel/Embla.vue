@@ -1,22 +1,12 @@
 <script setup lang="ts">
 import useEmblaCarousel from "embla-carousel-vue";
 import Fade from "embla-carousel-fade";
+import type { EmblaProps, EmblaPluginsOptions } from "~/types";
 import type { EmblaCarouselType, EmblaEventType, EmblaOptionsType } from "embla-carousel";
 
 const emblaPlugins = ['Fade'] as const;
 
-type EmblaPluginsOptions = (typeof emblaPlugins)[number];
-type EmblaPlugins = Array<EmblaPluginsOptions>
-
-type EmblaOptionsTypeExtended = EmblaOptionsType & {
-  plugins?: EmblaPlugins;
-}; 
-
-const props = defineProps<{
-  slides?: unknown[];
-  options?: EmblaOptionsTypeExtended;
-  buttonPosition?: 'inline-start-block-end' | 'inline-between-block-center'
-}>();
+const props = defineProps<EmblaProps>();
 
 const pluginMap: Record<EmblaPluginsOptions, any> = {
   Fade: Fade(),

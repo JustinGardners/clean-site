@@ -1,0 +1,90 @@
+@use "../../../framework/base/mixins/carousels" as carousel;
+
+@layer components {
+  @layer base {
+    .carousel {
+      @include carousel.scroll-container();
+      // &::scroll-button(left) {
+      //   content: "⬅" / "Scroll Left";
+      // }
+
+      // &::scroll-button(right) {
+      //   content: "⮕" / "Scroll Right";
+      // }
+
+      // &::scroll-button(*):focus-visible {
+      //   outline-offset: 5px;
+      // }
+
+    }
+
+    .carousel--scroll-buttons {
+      @include carousel.scroll-button-props();
+      &::scroll-button(*) {
+        position: fixed;
+        position-anchor: --carousel;
+        position-visibility: always;
+        @include button-rules();
+        @include button-variation-circle();
+        min-width: auto;
+        width: var(--btn-size, 2.5rem);
+        background-size: 1em;
+        background-position: center;
+        background-repeat: no-repeat;
+        @container not scroll-state(scrollable: x) {
+          display: none;
+        }
+      }
+
+      &::scroll-button(right) {
+        position-area: var(--btn-right-position-area);
+        content: "";
+        background-image: var(--btn-right-icon);
+        margin-left: var(--space-xs);
+      }
+
+      &::scroll-button(left) {
+        position-area: var(--btn-left-position-area);
+        content: "";
+        background-image: var(--btn-left-icon);
+      }
+    }
+
+    .carousel--scroll-markers {
+      scroll-marker-group: after;
+
+      &::scroll-marker-group {
+        @include carousel.scroll-marker-group();
+        @include carousel.dots();
+          @container not scroll-state(scrollable: x) {
+            display: none;
+          }           
+      }
+
+      > .carousel__slide {
+        &::scroll-marker {
+          @include carousel.scroll-marker();
+          @include carousel.dot();       
+        }
+
+        &::scroll-marker:target-current {
+          @include carousel.dot-selected();
+        }
+      }
+    }
+
+    .carousel--scroll-buttons.carousel--scroll-buttons-inline-start-block-end {
+      --btn-right-position-area: inline-start block-end;
+      --btn-left-position-area: inline-start block-end;
+      --marker-position-area: block-end inline-end;
+      &::scroll-button(*) {
+        position: relative;
+        margin-top: var(--space-md);
+      }
+      &::scroll-marker-group {
+        margin-top: var(--space-xl);
+      }
+    }
+
+  }
+}

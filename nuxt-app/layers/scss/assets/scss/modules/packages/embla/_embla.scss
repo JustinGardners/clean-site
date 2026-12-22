@@ -1,3 +1,5 @@
+@use "../../../framework/base/mixins/carousels" as carousels;
+
 :where(.embla) {
   // --slide-height: 19rem;
   --slide-spacing: var(--layout-gap);  
@@ -43,7 +45,7 @@
   background: var(--glide-arrow-bg, var(--tw-color-grey-10));
   border: var(--glide-arrow-border, 1px solid var(--tw-color-grey-9));
   aspect-ratio: 1 / 1;
-  inline-size: 2.5em;
+  inline-size: var(--btn-size, 2.5rem);
   display: grid;
   place-content: center;
   border-radius: calc(infinity * 1px);
@@ -64,9 +66,10 @@
 }
 
 .embla__dots {
-  display: flex;
+  // display: flex;
   grid-column: 2 / 2;
   justify-content: center;
+  @include carousels.dots();
 }
 
 .embla.embla--btn-inline-start-block-end {
@@ -99,47 +102,8 @@
 }
 
 :where(.embla__dot) {  
-  -webkit-tap-highlight-color: rgba(var(--text-high-contrast-rgb-value), 0.5);
-  appearance: none;
-  background-color: transparent;
-  touch-action: manipulation;
-  text-decoration: none;
-  cursor: pointer;
-  border: 0px;
-  padding: 0px;
-  margin: 0px;
-  width: 2rem;
-  height: 2.75rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 50%;
-  position: relative;
-  &:before,
-  &:after {
-    width: 1em;
-    height: 1em;
-    @supports (font-size: round(up, 1em, 1px)) {
-      width: round(up, 1em, 1px);
-      height: round(up, 1em, 1px);
-    }
-    border-radius: 50%;
-    position: absolute;
-    display: flex;
-    align-items: center;
-    content: "";
-  }
-  &:before {
-    border: 0.2em solid oklch(from var(--base-grey) l c h / 0.5);
-    mix-blend-mode: luminosity;
-  }
-  &:after {
-    border: 0.2em solid var(--root-fg);
-    opacity: 0;
-  }
+  @include carousels.dot();
   &.embla__dot--selected {
-    &:after {
-      opacity: 1;
-    }
+    @include carousels.dot-selected();
   }
 }

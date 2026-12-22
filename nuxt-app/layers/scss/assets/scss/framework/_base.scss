@@ -21,18 +21,5 @@
 @import "./base/components/surface";
 @import "./base/components/forms";
 @import "./base/components/card";
-
-.products-counter {
-  
-  .card {
-    counter-reset: product-counter var(--product-index);
-    .card-body__content__caption-title {
-      
-      &::before {
-        content: counter(product-counter);
-        font-size: 2em;
-        align-self: center;
-      }
-    }
-  }
-}
+@import "./base/components/carousel";
+@import "./base/components/top-products-display";

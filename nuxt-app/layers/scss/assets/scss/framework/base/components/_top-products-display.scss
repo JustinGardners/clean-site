@@ -1,0 +1,38 @@
+@layer components {
+  @layer base {
+
+    div:has(> .products-counter) {
+      container: product-counter / inline-size;
+      max-width: 100%;
+      overflow: clip;
+    }
+
+    .products-counter {
+      --layout-column-min: 80vw;
+      flex-wrap: nowrap;
+      > * {
+        scroll-snap-align: start;
+        flex-shrink: 0;
+      }
+      @container product-counter (inline-size > 650px) {
+        --layout-column-min: 45vw;
+      }
+      @container product-counter (inline-size > 950px) {
+        --layout-column-min: 20ch;
+      }
+      @container product-counter (inline-size > 1200px) {
+        --layout-column-min: 24ch;
+      }
+      .card {
+        counter-reset: product-counter var(--product-index);
+        .card-body__content__caption-title {
+          &::before {
+            content: counter(product-counter);
+            font-size: 2em;
+            align-self: center;
+          }
+        }
+      }
+    }
+  }
+}

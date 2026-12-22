@@ -22,3 +22,5 @@ export const heroClasses = {
 export const pdpLayoutVariations = ['new', 'classic', 'editorial'] as const 
 
 export const heroVariants = ['fixedRowCentered', 'overlay', 'contentImage', 'imageContent'] as const
+
+export const emblaPlugins = ['Fade'] as const;

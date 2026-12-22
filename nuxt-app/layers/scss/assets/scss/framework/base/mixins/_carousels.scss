@@ -1,0 +1,65 @@
+@use "../functions/icons/akar/icons" as *;
+
+@mixin scroll-container() {
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  anchor-name: var(--carousel-anchor-name, --carousel);
+  container-type: scroll-state;
+}
+
+@mixin scroll-button-props($use-bg-icon: true, $icon-left: icon("chevron-left"), $icon-right: icon("chevron-right")) {
+    --btn-right-position-area: inline-end center;
+    --btn-left-position-area: inline-start center;
+    @if $use-bg-icon {
+      --btn-left-icon: #{$icon-left};
+      --btn-right-icon: #{$icon-right};
+    }
+}
+
+@mixin dots() {
+  display: grid;
+  grid-auto-columns: min(
+    round(up, 1em, 1px),
+    calc(var(--base-lg-font-size) * 1rem)
+  );
+  grid-auto-flow: column;
+  gap: var(--space-sm);
+}
+
+@mixin dot() {
+  //   -webkit-tap-highlight-color: rgba(var(--text-high-contrast-rgb-value), 0.5);
+  appearance: none;
+  background-color: transparent;
+  touch-action: manipulation;
+  text-decoration: none;
+  cursor: pointer;
+  //   border: 0px;
+  padding: 0px;
+  margin: 0px;
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  position: relative;
+  border: 0.2em solid oklch(from var(--base-grey) l c h / 0.5);
+}
+
+@mixin dot-selected() {
+  border: 0.2em solid var(--root-fg);
+}
+
+@mixin scroll-marker-group() {
+  position: fixed;
+  position-anchor: var(--carousel-anchor-name);
+  position-area: var(--marker-position-area, block-end);
+  position-visibility: always;
+  margin: 10px;
+}
+
+@mixin scroll-marker() {
+  content: "" / attr(data-label);
+}

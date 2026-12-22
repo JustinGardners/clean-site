@@ -1,3 +1,5 @@
+import popularRightNowProducts from '../data/popular_right_now.json'
+
 export const sanitizeParams = (value: unknown) => {
   if (Array.isArray(value)) {
     value = value[0]
@@ -25,3 +27,34 @@ export const hyphenateParam = (value: unknown) => {
 
   return raw
 }
+
+export const chunkArray = (array: any[], size: number) => {
+  const chunkedArray = [];
+  for (let i = 0; i < array.length; i += size) {
+    chunkedArray.push(array.slice(i, i + size));
+  }
+  return chunkedArray;
+};
+
+export const populateProductArray = (count: number) => {
+  const products = [];
+  for (let i = 0; i < count; i++) {
+    products.push({
+      title:
+        i < popularRightNowProducts.length
+          ? popularRightNowProducts[i]?.title
+          : `Product ${i + 1}`,
+      prodUrl: popularRightNowProducts[i]?.prodUrl,
+      price: 22.99,
+      prodImages: [
+        {
+          medium:
+            i < popularRightNowProducts.length
+              ? popularRightNowProducts[i]?.prodImages[0]?.medium
+              : "/heated-rivialry.png",
+        },
+      ],
+    });
+  }
+  return products;
+};
