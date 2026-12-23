@@ -1,0 +1,50 @@
+@use "small-style/scss/base/mixins/rules/components/flow" as *;
+
+@layer revised.pages {
+    @layer base {
+        #wishListDetail {
+          --field-border-width: 0;
+          padding: 0;
+        }
+        .wishlistItem {
+            .search-item__name {
+                > * + * {
+                    @include flow();
+                }                
+            }
+            .search-item__contributor {
+                --flow-space: 0;
+            }
+            .search-item__wrap {
+                display: grid;
+                container-type: inline-size;
+                padding: var(--space-lg);
+                background-color: oklch(from var(--tw-color-primary-11) l var(--base-grey-c, 0.05) h);
+                border-radius: var(--radius);
+                gap: var(--space-md); // var(--layout-gap) not defined
+                grid-template-columns: 70px 1fr auto;
+            }
+            .search-item__title {
+                @include h5();
+            }
+            .search-item__format {
+                --flow-space: 0.1em;
+            }
+            :is(.search-item__format, .search-item__availability) {
+                font-size: font-size('xs');   
+            }
+            .search-item__purchase-price {
+                ~ *:not(a) {
+                    display: none;
+                }
+            }
+        }
+    }
+    @layer modifiers {
+        .wishlistItem {
+            .search-item__contributor {
+                @include h6();
+            }
+        }        
+    }
+}
