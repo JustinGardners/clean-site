@@ -59,8 +59,7 @@
   }
 }
 
-.embla__prev:disabled,
-.embla__next:disabled {
+.embla-btn:disabled {
   opacity: 0.3;
   cursor: not-allowed;
 }

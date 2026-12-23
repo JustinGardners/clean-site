@@ -93,72 +93,6 @@ const heroBannerSlides: HeroProps[] = [
   },   
 ];
 
-// // Dummy products with no strict type right now
-// const popularRightNowProducts = [
-//   {
-//     title: "A Thousand Feasts",
-//     price: 22.99,
-//     prodImages: [
-//       {
-//         medium: "/heated-rivialry.png",
-//       },
-//     ],
-//     prodUrl: "Product/Richard-Osman/The-Impossible-Fortune",
-//   },
-//   {
-//     title: "What's For Dinner? Slow Cooker",
-//     price: 22.99,
-//     prodImages: [
-//       {
-//         medium: "/birds.png",
-//       },
-//     ],
-//     prodUrl: "Product/Richard-Osman/The-Impossible-Fortune",
-//   },
-//   {
-//     title: "Pinch of Nom Slow Cooker",
-//     price: 22.99,
-//     prodImages: [
-//       {
-//         medium: "/court-of-thorns.png",
-//       },
-//     ],
-//     prodUrl: "Product/Richard-Osman/The-Impossible-Fortune",
-//   },
-//   {
-//     title: "What's For Dinner? Slow Cooker",
-//     price: 22.99,
-//     prodImages: [
-//       {
-//         medium: "/releasing-10.png",
-//       },
-//     ],
-//     prodUrl: "Product/Richard-Osman/The-Impossible-Fortune",
-//   },
-//   {
-//     title: "What's For Dinner? Slow Cooker",
-//     price: 22.99,
-//     prodImages: [
-//       {
-//         medium: "/salads.png",
-//       },
-//     ],
-//     prodUrl: "Product/Richard-Osman/The-Impossible-Fortune",
-//   },
-//   {
-//     title: "What's For Dinner? Slow Cooker",
-//     price: 22.99,
-//     prodImages: [
-//       {
-//         medium: "/yesteryear.png",
-//       },
-//     ],
-//     prodUrl: "Product/Richard-Osman/The-Impossible-Fortune",
-//   },
-// ];
-
-
-
 
 </script>
 
@@ -310,31 +244,12 @@ const heroBannerSlides: HeroProps[] = [
             },
           }"
         >
-          <!-- <template #picture>
-            <template v-for="(data, i) in popularRightNowProducts" :key="i">
-                     <img
-                      :src="data.prodImages[0]?.medium"
-                      class="tw:ml-[calc((var(--image-offset)*1%)*var(--image-offset-multiplier,1))] tw:z-[var(--image-z-index)] tw:rotate-[calc(var(--rotate)*1deg)] tw:translate-z-[calc(var(--rotate)*1px]"
-                      :style="{ '--rotate': `${popularRightNowProducts.length * i}`, '--image-offset': `${popularRightNowProducts.length * i}`, '--image-z-index': `${popularRightNowProducts.length - i}` }"
-                    />             
-                  </template>
-          </template> -->
           <template #picture>
-            <div
-              class="book-wave tw:translate-y-[10%]"
-              :style="{ '--total': popularRightNowProducts.length }"
-            >
-              <img
-                v-for="(data, i) in popularRightNowProducts"
-                :key="i"
-                :src="data.prodImages[0]?.medium"
-                :alt="data.title"
-                :style="{
-                  '--i': i,
-                  '--z': popularRightNowProducts.length - i,
-                }"
-              />
-            </div>
+            <ProductImageWaveStack :data="popularRightNowProducts">
+              <template #item="{ item, style }">
+                <img :src="item.prodImages[0]?.medium" :alt="item.title" :style="style" />
+              </template>
+            </ProductImageWaveStack>
           </template>
           <template #content>
             <p>See recommended books from our team.</p>

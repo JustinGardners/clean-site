@@ -56,7 +56,7 @@ provide('embla', reactive({
           </slot>
         </button>
       </div>
-      <!-- <EmblaButtons /> -->
+      <EmblaButtons />
       <!-- <div class="embla__dots">
 
         <button :class="[

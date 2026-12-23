@@ -75,7 +75,7 @@ $tw-prefix: "tw-"!default;
   overflow: visible;
 }
 
-.book-wave > img {
+.book-wave > * {
   --angle: calc(var(--i) * var(--phase));
 
   grid-area: 1 / 1;
