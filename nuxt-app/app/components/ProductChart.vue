@@ -2,13 +2,20 @@
 import CssCarousel from './carousel/CssCarousel.vue'
 import Embla from './carousel/Embla.vue'
 import CardsImageWithInfo from '~/components/cards/ImageWithInfo.vue'
+
+const isCssCarouselSupported = ref(true);
+
+onMounted(() => {
+    isCssCarouselSupported.value = cssCarouselIsSupported();
+});
+
 </script>
 
 <template>
     <Block class="flow tw:flow--lg" paddingY="2xl">
         <Heading size="2xl" color="primary"> Top Paid </Heading>
         <div>
-            <LayoutGrid columnCount="5" type="flex"
+            <LayoutGrid v-if="isCssCarouselSupported" columnCount="5" type="flex"
                 class="products-counter tw:[--carousel-anchor-name:--top-paid] carousel carousel--scroll-markers carousel--scroll-buttons carousel--scroll-buttons-inline-start-block-end">
                 <template v-for="(product, i) in chunkArray(populateProductArray(15), 3)" :key="i">
                     <div :data-label="`Slide ${i + 1}`" class="carousel__slide">
@@ -43,7 +50,14 @@ import CardsImageWithInfo from '~/components/cards/ImageWithInfo.vue'
                     </div>
                 </template>
             </LayoutGrid>
-            <Embla button-position="inline-start-block-end" class="tw:[--embla-slide-width:80vw] tw:@3xl:[--embla-slide-width:20%]">
+            <Embla v-else-if="!isCssCarouselSupported"
+            :options="{
+                slidesToScroll: 1,
+                breakpoints: {
+                    '(width > 36rem)': { slidesToScroll: 2 }
+                }
+                 
+            }" button-position="inline-start-block-end" class="products-counter tw:[--embla-slide-width:80vw] tw:@xl:[--embla-slide-width:45vw] tw:@5xl:[--embla-slide-width:20%]">
                 <template #slides>
                     <template v-for="(product, i) in chunkArray(populateProductArray(15), 3)" :key="i">
                         <div :data-label="`Slide ${i + 1}`" class="embla__slide">

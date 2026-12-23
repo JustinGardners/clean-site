@@ -10,6 +10,12 @@
     .products-counter {
       --layout-column-min: 80vw;
       flex-wrap: nowrap;
+      .embla__slide {
+        display: grid;
+        > * {
+          display: grid;
+        }
+      }
       > * {
         scroll-snap-align: start;
         flex-shrink: 0;

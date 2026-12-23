@@ -40,7 +40,7 @@ provide('embla', reactive({
       </div>
     </div>
     <div class="embla__controls">
-      <div class="embla__buttons">
+      <!-- <div class="embla__buttons">
         <button v-if="(slides && slides.length > 1) || 'slides' in slots" class="embla-btn"
           :disabled="prevButtonDisabled"
           @click="goToPrev">
@@ -55,7 +55,7 @@ provide('embla', reactive({
             <Icon name="akar-icons:chevron-right-small" />
           </slot>
         </button>
-      </div>
+      </div> -->
       <EmblaButtons />
       <!-- <div class="embla__dots">
 

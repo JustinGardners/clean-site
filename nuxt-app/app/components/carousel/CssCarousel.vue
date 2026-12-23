@@ -38,7 +38,7 @@ const optionClasses = computed(() => {
 
 
 
-const isSupported = computed(() => carouselRef.value && props.jsFallback && !CSS.supports("selector(::scroll-marker)"));
+const isSupported = computed(() => carouselRef.value && props.jsFallback && !cssCarouselIsSupported());
 
 onMounted(() => {
     if (isSupported.value) {

@@ -58,3 +58,8 @@ export const populateProductArray = (count: number) => {
   }
   return products;
 };
+
+export const cssCarouselIsSupported = () => {
+  return typeof window !== "undefined" && "CSS" in window && "supports" in window.CSS && window.CSS.supports("selector(::scroll-marker)")
+}
+

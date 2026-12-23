@@ -35,6 +35,14 @@
   grid-template-columns: subgrid;
 }
 
+:where(.embla__buttons):has(.embla-btn:nth-of-type(1):disabled):has(.embla-btn:nth-of-type(2):disabled) {
+  display: none;
+}
+
+:where(.embla__dots):has(.embla__dot:only-of-type) {
+  display: none;
+}
+
 .embla__controls {
   grid-template-rows: 1fr min-content;
   height: 100%;
