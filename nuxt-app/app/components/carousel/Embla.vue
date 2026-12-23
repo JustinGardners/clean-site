@@ -1,5 +1,7 @@
 <script setup lang="ts">
 import type { EmblaProps } from "~/types";
+import EmblaButtons from "./EmblaButtons.vue";
+import EmblaDots from "./EmblaDots.vue";
 
 const props = defineProps<EmblaProps>();
 
@@ -8,6 +10,18 @@ const { emblaRef, goToPrev, prevButtonDisabled, goToNext, nextButtonDisabled, go
 const slots = useSlots();
 
 emblaWatch()
+
+provide('embla', reactive({
+    goToPrev,
+    prevButtonDisabled: computed(() => prevButtonDisabled.value),
+    goToNext,
+    nextButtonDisabled: computed(() => nextButtonDisabled.value),
+    goTo,
+    scrollSnaps: computed(() => scrollSnaps.value),
+    selectedSnap: computed(() => selectedSnap.value),
+    slots,
+    slides: props.slides
+}));
 
 </script>
 
@@ -28,28 +42,31 @@ emblaWatch()
     <div class="embla__controls">
       <div class="embla__buttons">
         <button v-if="(slides && slides.length > 1) || 'slides' in slots" class="embla-btn"
+          :disabled="prevButtonDisabled"
           @click="goToPrev">
           <slot name="arrow-left" :disabled="prevButtonDisabled">
             <Icon name="akar-icons:chevron-left-small" />
           </slot>
         </button>
         <button v-if="(slides && slides.length > 1) || 'slides' in slots" class="embla-btn"
+          :disabled="nextButtonDisabled"
           @click="goToNext">
           <slot name="arrow-right" :disabled="nextButtonDisabled">
             <Icon name="akar-icons:chevron-right-small" />
           </slot>
         </button>
       </div>
-      <div class="embla__dots">
+      <!-- <EmblaButtons /> -->
+      <!-- <div class="embla__dots">
 
         <button :class="[
           'embla__dot',
           index === selectedSnap ? 'embla__dot--selected' : ''
         ]" :key="index" v-for="(_, index) in scrollSnaps" @click="goTo(index)">
-          <!-- Button content -->
         </button>
 
-      </div>
+      </div> -->
+      <EmblaDots />
     </div>
   </div>
 </template>

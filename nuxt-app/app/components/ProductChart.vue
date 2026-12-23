@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import Carousel from './carousel/Carousel.vue'
+import CssCarousel from './carousel/CssCarousel.vue'
 import CardsImageWithInfo from '~/components/cards/ImageWithInfo.vue'
 </script>
 
@@ -10,7 +10,7 @@ import CardsImageWithInfo from '~/components/cards/ImageWithInfo.vue'
             <LayoutGrid columnCount="5" type="flex"
                 class="products-counter tw:[--carousel-anchor-name:--top-paid] carousel carousel--scroll-markers carousel--scroll-buttons carousel--scroll-buttons-inline-start-block-end">
                 <template v-for="(product, i) in chunkArray(populateProductArray(15), 3)" :key="i">
-                    <Carousel id="top-paid" unwrapped >
+                    <CssCarousel id="top-paid" unwrapped >
                         <template #slides>
                         <div :data-label="`Slide ${i + 1}`" class="carousel__slide">
                             <div v-for="(subProduct, j) in product" :key="j"
@@ -44,7 +44,7 @@ import CardsImageWithInfo from '~/components/cards/ImageWithInfo.vue'
                             </div>
                         </div>
                         </template>
-                    </Carousel>
+                    </CssCarousel>
                 </template>
             </LayoutGrid>
         </div>

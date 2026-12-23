@@ -27,6 +27,8 @@ const props = withDefaults(defineProps<CarouselProps>(), {
     unwrapped: false,
 });
 
+const cssCarouselNotSupported = ref(false);
+
 const optionClasses = computed(() => {
     return {
         carousel: ['carousel', props.id ? `tw:[--carousel-anchor-name:--${props.id}] test` : '', props.classes?.carousel, props.markers ? 'carousel--scroll-markers' : '', props.buttons ? 'carousel--scroll-buttons' : '', props.buttonPosition ? `carousel--scroll-buttons-${props.buttonPosition}` : ''],
@@ -34,10 +36,12 @@ const optionClasses = computed(() => {
     }
 });
 
-const cssCarouselNotSupported = ref(false);
+
+
+const isSupported = computed(() => carouselRef.value && props.jsFallback && !CSS.supports("selector(::scroll-marker)"));
 
 onMounted(() => {
-    if (carouselRef.value && props.jsFallback && !CSS.supports("selector(::scroll-marker)")) {
+    if (isSupported.value) {
         // Initialize carousel JS fallback logic here if needed
         cssCarouselNotSupported.value = true;
         /// TODO
