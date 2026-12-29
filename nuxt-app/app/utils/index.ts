@@ -63,3 +63,15 @@ export const cssCarouselIsSupported = () => {
   return typeof window !== "undefined" && "CSS" in window && "supports" in window.CSS && window.CSS.supports("selector(::scroll-marker)")
 }
 
+export const getPrimaryPointerType = (): 'coarse' | 'pointer' => {
+  if (typeof window === "undefined") {
+    return 'pointer'
+  }
+
+  if (window.matchMedia('(pointer: coarse)').matches) {
+    return 'coarse'
+  }
+
+  return 'pointer'
+}
+

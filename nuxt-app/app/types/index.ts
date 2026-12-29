@@ -98,11 +98,29 @@ export type Checkout = {
 
 export type PdpLayoutVariation = (typeof pdpLayoutVariations)[number];
 
+export type CarouselPointerTypeUnion = 'pointer' | 'coarse' | 'both' | false;
+
+export type CarouselProps = {
+    id?: string;
+    slides?: Array<any>;
+    markers?: CarouselPointerTypeUnion;    
+    buttons?: CarouselPointerTypeUnion;
+    buttonPosition?: 'inline-start-block-end';
+    emblaFallback?: boolean;
+    unwrapped?: boolean;
+    classes?: {
+        carousel?: ClassValue;
+        slide?: ClassValue;
+    }    
+}
+
 export type EmblaPluginsOptions = (typeof emblaPlugins)[number];
 export type EmblaPlugins = Array<EmblaPluginsOptions>
 
 export type EmblaOptionsTypeExtended = EmblaOptionsType & {
   plugins?: EmblaPlugins;
+  markers?: CarouselPointerTypeUnion;
+  buttons?: CarouselPointerTypeUnion;
 }; 
 
 export type EmblaProps = {

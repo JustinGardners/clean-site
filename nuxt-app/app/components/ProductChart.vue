@@ -23,6 +23,7 @@ onMounted(() => {
                             <div class="tw:container">
                                 <CardsImageWithInfo :link="subProduct.prodUrl" :title="subProduct.title" :picture="{
                                     src: subProduct.prodImages[0]?.medium,
+                                    lazy: true
                                 }" :classes="{
                                     card: 'tw:grid-rows-subgrid tw:[--card-picture-aspect:2/3] tw:[--card-left-col:55px] tw:row-span-4 tw:flow--1',
                                     caption: 'tw:min-h-[2lh] tw:mt-cq-md',
@@ -66,6 +67,7 @@ onMounted(() => {
                                 <div class="tw:container">
                                     <CardsImageWithInfo :link="subProduct.prodUrl" :title="subProduct.title" :picture="{
                                         src: subProduct.prodImages[0]?.medium,
+                                        lazy: true
                                     }" :classes="{
                                     card: 'tw:grid-rows-subgrid tw:[--card-picture-aspect:2/3] tw:[--card-left-col:55px] tw:row-span-4 tw:flow--1',
                                     caption: 'tw:min-h-[2lh] tw:mt-cq-md',

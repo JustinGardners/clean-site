@@ -1,33 +1,21 @@
 <script setup lang="ts">
-import type { ClassValue } from 'clsx';
+import type { CarouselProps } from '~/types';
+
+import Embla from './Embla.vue';
 const carouselRef = ref<HTMLDivElement | null>(null);
 
 const slots = useSlots();
-
-export type CarouselProps = {
-    id?: string;
-    slides?: Array<any>;
-    markers?: boolean;    
-    buttons?: boolean;
-    buttonPosition?: 'inline-start-block-end';
-    jsFallback?: boolean;
-    unwrapped?: boolean;
-    classes?: {
-        carousel?: ClassValue;
-        slide?: ClassValue;
-    }    
-}
 
 const props = withDefaults(defineProps<CarouselProps>(), {
     id: '',
     slides: () => [],
     markers: false,
     buttons: false,
-    jsFallback: false,
+    emblaFallback: false,
     unwrapped: false,
 });
 
-const cssCarouselNotSupported = ref(false);
+const useEmblaAsFallback = ref(false);
 
 const optionClasses = computed(() => {
     return {
@@ -36,23 +24,21 @@ const optionClasses = computed(() => {
     }
 });
 
-
-
-const isSupported = computed(() => carouselRef.value && props.jsFallback && !cssCarouselIsSupported());
+const useEmblaFallback = () => carouselRef.value && props.emblaFallback && cssCarouselIsSupported();
 
 onMounted(() => {
-    if (isSupported.value) {
+    if (useEmblaFallback()) {
         // Initialize carousel JS fallback logic here if needed
-        cssCarouselNotSupported.value = true;
+        useEmblaAsFallback.value = true;
         /// TODO
     }
 });                                                                                                                                                         
 
 </script>
 
-<template>
+<template>    
     <div 
-        v-if="!props.unwrapped"
+        v-if="!props.unwrapped && !useEmblaAsFallback"
         ref="carouselRef" 
         :class="optionClasses.carousel"
     >
@@ -65,7 +51,8 @@ onMounted(() => {
             </div>
         </template>
     </div>
-    <template v-else>
+    <!-- If wrapper is to be defined outside of the carousel component, set the `unwrapped` prop to true -->
+    <template v-else-if="props.unwrapped && !useEmblaAsFallback">
         <template v-if="slots.slides">
             <slot name="slides"></slot>
         </template>
@@ -74,5 +61,14 @@ onMounted(() => {
                 <slot :slide="slide" :index="index"></slot>
             </div>
         </template>
+    </template>
+    <template v-else-if="useEmblaAsFallback">
+        <!-- Embla JS fallback content goes here -->
+        <Embla v-if="props.slides" :slides="props.slides" :options="{ markers: props.markers, buttons: props.buttons }" />
+        <Embla v-else-if="slots.slides">
+            <template #slides>
+                <slot name="slides"></slot>
+            </template>
+        </Embla>
     </template>
 </template>

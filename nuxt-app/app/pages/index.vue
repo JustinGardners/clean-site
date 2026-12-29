@@ -143,7 +143,7 @@ const heroBannerSlides: HeroProps[] = [
     <Heading size="2xl" color="primary"> Popular Right Now </Heading>
 
     <LayoutGrid
-      minColumnWidth="15"
+      minColumnWidth="10"
       columnCount="6"
       type="grid"
       class="tw:gap-y-[calc(var(--layout-grid-gap)*2)] tw:[--layout-grid-gap:var(--space-lg)]"
@@ -155,6 +155,7 @@ const heroBannerSlides: HeroProps[] = [
             :title="product.title"
             :picture="{
               src: product.prodImages[0]?.medium,
+              lazy: true
             }"
             :price="{
               sale: {
@@ -346,7 +347,7 @@ const heroBannerSlides: HeroProps[] = [
             ctaCover: false,
             fixedLayout: 'col',
             title: {
-              size: 'default',
+              size: 'lg',
             },
           }"
         >
@@ -402,15 +403,15 @@ const heroBannerSlides: HeroProps[] = [
 
     <Block padding-bottom="2xl">
       <CarouselEmbla
-   
         :options="{
-          slidesToScroll: 6,
-          inViewThreshold: 1,
-          containScroll: 'trimSnaps',
-          align: 'start'
+          slidesToScroll: 3,
+          align: 'start',
+          breakpoints: {
+              '(width > 36rem)': { slidesToScroll: 6 }
+          }          
         }"
         button-position="inline-start-block-end"
-        class="tw:[--embla-slide-width:16.666%] tw:[--slide-spacing:var(--space-lg)]"
+        class=" tw:[--embla-slide-width:33.3333%] tw:@xl:[--embla-slide-width:16.666%] tw:[--slide-spacing:var(--space-lg)]"
       >
         <template #slides>
           <template v-for="(product, index) in populateProductArray(18)" :key="index">

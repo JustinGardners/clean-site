@@ -58,7 +58,7 @@ const noOfColumns = computed(() => {
                     return `tw:column-count-3 tw:@2xl:column-count-7`
                     break;
                 case 8:
-                    return `tw:column-count-2 tw:@md:column-count-3 tw:@2xl:column-count-4 tw:@4xl:column-count-6 tw:@5xl:column-count-8`
+                    return `tw:column-count-3 tw:@md:column-count-3 tw:@2xl:column-count-4 tw:@4xl:column-count-6 tw:@5xl:column-count-8`
                     break;
                 case 9:
                     return `tw:@3xl:column-count-9`

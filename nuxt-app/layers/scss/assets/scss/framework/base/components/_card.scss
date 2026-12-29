@@ -27,17 +27,7 @@
       }
     }
 
-    .card-body__content__ctas {
-        @container (inline-size < 230px) {
-        .btn {
-          --bs-btn-padding-x: max(10cqi, 1rem);
-          width:100%;          
-        }
-      }
-      @container (inline-size < 150px) {
-        @include button-small();
-      }
-    }
+
 
     //move into small-style
     .card-body__content__ctas--hide {
@@ -133,6 +123,18 @@
   }
 
   @layer modifiers {
+
+    .card-body__content__ctas {
+        @container (inline-size < 230px) {
+        .btn {
+          --bs-btn-padding-x: max(7cqi, 0.375rem);
+          width:100%;          
+        }
+      }
+      @container (inline-size < 150px) {
+        @include button-small();
+      }
+    }    
 
     :where(.card):is([data-card-layout="overlay"]) {
       --card-aspect: var(--card-layout-overlay-aspect, 16 / 9);
