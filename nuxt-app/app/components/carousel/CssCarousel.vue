@@ -11,9 +11,11 @@ const props = withDefaults(defineProps<CarouselProps>(), {
     slides: () => [],
     markers: false,
     buttons: false,
-    emblaFallback: false,
+    emblaFallback: true,
     unwrapped: false,
 });
+
+///// TODO - Add opinioned computed column widths based on props.columns - seee LayoutGrid.vue for reference
 
 const useEmblaAsFallback = ref(false);
 
@@ -24,13 +26,11 @@ const optionClasses = computed(() => {
     }
 });
 
-const useEmblaFallback = () => carouselRef.value && props.emblaFallback && cssCarouselIsSupported();
+const useEmblaFallback = () => carouselRef.value && props.emblaFallback && !cssCarouselIsSupported();
 
 onMounted(() => {
     if (useEmblaFallback()) {
-        // Initialize carousel JS fallback logic here if needed
         useEmblaAsFallback.value = true;
-        /// TODO
     }
 });                                                                                                                                                         
 

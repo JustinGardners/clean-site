@@ -1,13 +1,6 @@
 <script setup lang="ts">
-import type { FrameworkSpacing } from '~/types/index'
-export type LayoutGridProps = {
-    type?: 'grid' | 'flex',
-    columns?: 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12,
-    columnGap?: FrameworkSpacing,
-    minColumnWidth?: '5' | '10' | '15' | '20' | '25' | number;
-    minColumnWidthUnit?: 'px' | 'ch' | 'rem' | 'em' | 'vw';
-    autoRepeat?: 'fit' | 'fill';
-}
+import type { LayoutGridProps } from '~/types/index'
+import CssCarousel from '~/components/carousel/CssCarousel.vue'
 
 const { type, columns, columnGap, minColumnWidth, minColumnWidthUnit = 'ch', autoRepeat } = defineProps<LayoutGridProps>() 
 
@@ -52,13 +45,13 @@ const noOfColumns = computed(() => {
                     return `tw:@xl:column-count-5`
                     break;
                 case 6:
-                    return `tw:column-count-2 tw:@2xl:column-count-3 tw:@4xl:column-count-6`
+                    return `tw:column-count-3 tw:@md:column-count-4 tw:@2xl:column-count-6`
                     break;
                 case 7:
                     return `tw:column-count-3 tw:@2xl:column-count-7`
                     break;
                 case 8:
-                    return `tw:column-count-3 tw:@md:column-count-3 tw:@2xl:column-count-4 tw:@4xl:column-count-6 tw:@5xl:column-count-8`
+                    return `tw:column-count-3 tw:@md:column-count-4 tw:@2xl:column-count-6 tw:@5xl:column-count-8`
                     break;
                 case 9:
                     return `tw:@3xl:column-count-9`
@@ -110,10 +103,35 @@ const columnGapClass = computed(() => {
     return gap
 }) 
 
+const computedLayoutStyle = computed(() => {
+    return {
+        '--layout-column-min': minColumnWidth != null ? `${minColumnWidth}${minColumnWidthUnit}` : undefined
+    }
+})
+
+const computedLayoutClass = computed(() => {
+    return cn([layoutClass.value, columnGapClass.value, noOfColumns.value, autoRepeatClass.value])
+})
+
 </script>
 
 <template>
-<div :style="{ '--layout-column-min': minColumnWidth != null ? `${minColumnWidth}${minColumnWidthUnit}` : undefined }" :class="cn([layoutClass, columnGapClass, noOfColumns, autoRepeatClass], classes)">
-    <slot />
-</div>
+    <template v-if="carousel && carousel === 'css'">
+        <CssCarousel
+            :style="computedLayoutStyle"
+            :class="[computedLayoutClass.replace('layout-grid', 'flex-layout-grid'), 'tw:flex-nowrap tw:*:shrink-0']"
+            :markers="carouselOptions && 'markers' in carouselOptions ? carouselOptions.markers : undefined"
+            :buttons="carouselOptions && 'buttons' in carouselOptions ? carouselOptions.buttons : undefined"
+        >
+            <template #slides>
+                <slot />
+            </template>
+        </CssCarousel>
+    </template>    
+    <template v-else-if="carousel && carousel === 'embla'">
+    
+    </template>
+    <div v-else :style="{...computedLayoutStyle}" :class="computedLayoutClass">
+        <slot />
+    </div>
 </template>

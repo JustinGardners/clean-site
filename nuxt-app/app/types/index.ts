@@ -8,7 +8,7 @@ export type SectionSpacing = (typeof sectionSpacing)[number];
 export type SectionGapName = typeof sectionGapName;
 export type SectionGapClass =
     | SectionGapName
-    | `${SectionGapName}-${Exclude<SectionSpacing, 'default'>}`;
+    | `${SectionGapName}-${Exclude<SectionSpacing, 'default'>}`;  
 
 export type ImagePropsClasses = {
     card?: ClassValue;
@@ -100,11 +100,14 @@ export type PdpLayoutVariation = (typeof pdpLayoutVariations)[number];
 
 export type CarouselPointerTypeUnion = 'pointer' | 'coarse' | 'both' | false;
 
-export type CarouselProps = {
+export type CarouselControls = {
+    markers?: CarouselPointerTypeUnion;
+    buttons?: CarouselPointerTypeUnion;
+}
+
+export type CarouselProps = CarouselControls & Partial<Pick<LayoutGridProps, 'columns'>> & {
     id?: string;
     slides?: Array<any>;
-    markers?: CarouselPointerTypeUnion;    
-    buttons?: CarouselPointerTypeUnion;
     buttonPosition?: 'inline-start-block-end';
     emblaFallback?: boolean;
     unwrapped?: boolean;
@@ -117,10 +120,8 @@ export type CarouselProps = {
 export type EmblaPluginsOptions = (typeof emblaPlugins)[number];
 export type EmblaPlugins = Array<EmblaPluginsOptions>
 
-export type EmblaOptionsTypeExtended = EmblaOptionsType & {
+export type EmblaOptionsTypeExtended = EmblaOptionsType & CarouselControls & {
   plugins?: EmblaPlugins;
-  markers?: CarouselPointerTypeUnion;
-  buttons?: CarouselPointerTypeUnion;
 }; 
 
 export type EmblaProps = {
@@ -128,3 +129,14 @@ export type EmblaProps = {
   options?: EmblaOptionsTypeExtended;
   buttonPosition?: 'inline-start-block-end' | 'inline-between-block-center';
 };
+
+export type LayoutGridProps = {
+    type?: 'grid' | 'flex',
+    columns?: 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12,
+    columnGap?: FrameworkSpacing,
+    minColumnWidth?: '5' | '10' | '15' | '20' | '25' | number;
+    minColumnWidthUnit?: 'px' | 'ch' | 'rem' | 'em' | 'vw';
+    autoRepeat?: 'fit' | 'fill';
+    carousel?: 'css' | 'embla' | false;
+    carouselOptions?: EmblaOptionsType | CarouselProps;
+}  
