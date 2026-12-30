@@ -145,69 +145,8 @@ const heroBannerSlides: HeroProps[] = [
     <LayoutGrid
       minColumnWidth="5"
       :columns="6"
-      type="grid"
-      class="tw:gap-y-[calc(var(--layout-grid-gap)*2)] tw:[--layout-grid-gap:var(--space-lg)]"
-    >
-      <template v-for="(product, i) in popularRightNowProducts" :key="i">
-        <div>
-          <CardsImageWithInfo
-            :link="product.prodUrl"
-            :title="product.title"
-            :picture="{
-              src: product.prodImages[0]?.medium,
-              lazy: true
-            }"
-            :price="{
-              sale: {
-                value: product.price?.toString(),
-              }
-            }"
-            :ctas="{
-              label: 'Add',
-              href: '/',
-              size: 'sm',
-              type: 'outline', // fix
-              classes: {
-                base: 'tw:px-3 tw:py-1 btn-sm tw:w-fit',
-              },
-            }"
-            :classes="{
-              card: 'tw:grid-rows-subgrid tw:[--card-picture-aspect:2/3] tw:row-span-4 tw:flow--1',
-              caption: 'tw:min-h-[2lh] tw:mt-cq-md',
-              pictureImage:
-                'tw:object-contain tw:object-bottom tw:drop-shadow-lg',
-              body: 'tw:py-0 tw:px-0 tw:gap-y-1',
-              content: 'tw:contents',
-              contentSlot: 'tw:basis-1/2 tw:flow--0',
-              price: 'heading-lg fluid tw:text-primary',
-              title: 'tw:line-clamp-2',
-              ctas: 'tw:flow--0 tw:basis-1/2 tw:flex tw:justify-end tw:self-end',
-            }"
-            :config="{            
-              showConfig: false,
-              mergeConfig: true,
-              showAllSlots: false,
-              ctaCover: false,
-              title: {
-                size: 'sm',
-                color: 'primary',
-              },
-            }"
-          >
-          </CardsImageWithInfo>
-        </div>
-      </template>
-    </LayoutGrid>
-  </Block>
-
-  <Block class="flow tw:flow--lg" paddingTop="xl">
-    <Heading size="2xl" color="primary"> Popular Right Now </Heading>
-
-    <LayoutGrid
-      minColumnWidth="5"
-      :columns="6"
-      type="grid"
       carousel="css"
+      :carouselOptions="{ id:'popular', markers: 'both', buttons: 'both', buttonPosition: 'inline-start-block-end' }"
       class="tw:gap-y-[calc(var(--layout-grid-gap)*2)] tw:[--layout-grid-gap:var(--space-lg)]"
     >
       <template v-for="(product, i) in popularRightNowProducts" :key="i">
@@ -326,9 +265,14 @@ const heroBannerSlides: HeroProps[] = [
   <Block class="flow tw:flow--lg" paddingY="2xl">
     <Heading size="2xl"> Popular Right Now </Heading>
 
-    <LayoutGrid type="grid" minColumnWidth="5" :columns="8">
+    <LayoutGrid  
+    minColumnWidth="5" 
+    :columns="8"
+    carousel="embla"
+    :carouselOptions="{ id:'more', markers: 'both', buttons: 'both', buttonPosition: 'inline-start-block-end' }"
+    >
       <template v-for="(product, i) in populateProductArray(8)" :key="i">
-        <div class="tw:container">
+        <div class="tw:container embla__slide">
           <CardsImageWithInfo
             link="/"
             :title="product.title || ''"
@@ -422,7 +366,7 @@ const heroBannerSlides: HeroProps[] = [
   <Block class="flow tw:flow--lg" paddingBottom="2xl">
     <Heading size="2xl"> Trending Authors </Heading>
 
-    <LayoutGrid type="flex">
+    <LayoutGrid type="grid" class="tw:[--layout-column-min:20ch] tw:@2xl:[--layout-column-min:30ch]">
       <template
         v-for="(color, i) in [
           'primary',
@@ -467,14 +411,10 @@ const heroBannerSlides: HeroProps[] = [
     <Block padding-bottom="2xl">
       <CarouselEmbla
         :options="{
-          slidesToScroll: 3,
-          align: 'start',
-          breakpoints: {
-              '(width > 36rem)': { slidesToScroll: 6 }
-          }          
+          columns: 8,         
         }"
         button-position="inline-start-block-end"
-        class=" tw:[--embla-slide-width:33.3333%] tw:@xl:[--embla-slide-width:16.666%] tw:[--slide-spacing:var(--space-lg)]"
+        class="tw:[--slide-spacing:var(--space-lg)]"
       >
         <template #slides>
           <template v-for="(product, index) in populateProductArray(18)" :key="index">

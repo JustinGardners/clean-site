@@ -54,7 +54,7 @@
 
 @mixin scroll-marker-group() {
   position: fixed;
-  position-anchor: var(--carousel-anchor-name);
+  position-anchor: var(--carousel-anchor-name, --carousel);
   position-area: var(--marker-position-area, block-end);
   position-visibility: always;
   margin: 10px;

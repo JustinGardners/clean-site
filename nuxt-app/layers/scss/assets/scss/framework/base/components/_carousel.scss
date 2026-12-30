@@ -22,7 +22,7 @@
       @include carousel.scroll-button-props();
       &::scroll-button(*) {
         position: fixed;
-        position-anchor: --carousel;
+        position-anchor: var(--carousel-anchor-name, --carousel);
         position-visibility: always;
         @include button-rules();
         @include button-variation-circle();

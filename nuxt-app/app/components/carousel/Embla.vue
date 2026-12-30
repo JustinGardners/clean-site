@@ -10,18 +10,18 @@ const props = withDefaults(defineProps<EmblaProps>(), {
     }),
 });
 
-const { emblaRef, goToPrev, prevButtonDisabled, goToNext, nextButtonDisabled, goTo, scrollSnaps, selectedSnap, emblaWatch } = useEmbla(props)
+const { getEmblaSlideWidth } = useColumns();
 
 const slots = useSlots();
 
 const pointerType = computed(() => getPrimaryPointerType())
 
-const { finalConfig: rawConfig } = useComponentConfig<{}, {}>({
+const { finalConfig } = useComponentConfig<{}, NonNullable<EmblaProps['options']> & { mergeConfig?: boolean }>({
   componentName: 'embla',
   propConfig: () => ({ markers: 'both', buttons: 'both', ...props.options }),
 })
 
-const finalConfig = rawConfig as Ref<NonNullable<EmblaProps['options']>>
+const { emblaRef, goToPrev, prevButtonDisabled, goToNext, nextButtonDisabled, goTo, scrollSnaps, selectedSnap, emblaWatch } = useEmbla(props, finalConfig)
 
 const showMarkers = computed(() => finalConfig.value?.markers !== false ? (finalConfig.value?.markers === 'both' || finalConfig.value?.markers === pointerType.value) : false)
 const showButtons = computed(() => finalConfig.value?.buttons !== false ? (finalConfig.value?.buttons === 'both' || finalConfig.value?.buttons === pointerType.value) : false)
@@ -40,10 +40,61 @@ provide('embla', reactive({
     slides: props.slides
 }));
 
+const noOfColumns = computed(() => {
+    if(props.options?.columns) {
+        const noOfCols = (() => {
+            switch (props.options?.columns) {
+                case 1:
+                    return getEmblaSlideWidth(1)
+                    break;
+                case 2:
+                    return getEmblaSlideWidth(2)
+                    break;
+                case 3:
+                    return getEmblaSlideWidth(3)
+                    break;
+                case 4:
+                    return getEmblaSlideWidth(4)
+                    break;
+                case 5:
+                    return getEmblaSlideWidth(5)
+                    break;
+                case 6:
+                    return getEmblaSlideWidth(6)
+                    break;
+                case 7:
+                    return getEmblaSlideWidth(7)
+                    break;
+                case 8:
+                    return getEmblaSlideWidth(8)
+                    break;
+                case 9:
+                    return getEmblaSlideWidth(9)
+                    break;
+                case 10:
+                    return getEmblaSlideWidth(10)
+                    break;
+                case 11:
+                    return getEmblaSlideWidth(11)
+                    break;
+                case 12:
+                    return getEmblaSlideWidth(12)
+                    break;
+            
+                default:
+                    break;
+            }
+        })()
+        return noOfCols
+    }
+    return null
+})
+
 </script>
 
 <template>
-  <div class="embla" :class="props.buttonPosition ? 'embla--btn-' + props.buttonPosition : ''">
+
+  <div class="embla" :class="[props.buttonPosition ? 'embla--btn-' + props.buttonPosition : '', noOfColumns]">
     <div ref="emblaRef" class="embla__viewport">
       <div class="embla__container">
         <template v-if="slots.slides">
@@ -57,32 +108,7 @@ provide('embla', reactive({
       </div>
     </div>
     <div class="embla__controls" v-if="showButtons || showMarkers">
-      <!-- <div class="embla__buttons">
-        <button v-if="(slides && slides.length > 1) || 'slides' in slots" class="embla-btn"
-          :disabled="prevButtonDisabled"
-          @click="goToPrev">
-          <slot name="arrow-left" :disabled="prevButtonDisabled">
-            <Icon name="akar-icons:chevron-left-small" />
-          </slot>
-        </button>
-        <button v-if="(slides && slides.length > 1) || 'slides' in slots" class="embla-btn"
-          :disabled="nextButtonDisabled"
-          @click="goToNext">
-          <slot name="arrow-right" :disabled="nextButtonDisabled">
-            <Icon name="akar-icons:chevron-right-small" />
-          </slot>
-        </button>
-      </div> -->
       <EmblaButtons v-if="showButtons" />
-      <!-- <div class="embla__dots">
-
-        <button :class="[
-          'embla__dot',
-          index === selectedSnap ? 'embla__dot--selected' : ''
-        ]" :key="index" v-for="(_, index) in scrollSnaps" @click="goTo(index)">
-        </button>
-
-      </div> -->
       <EmblaDots v-if="showMarkers" />
     </div>
   </div>

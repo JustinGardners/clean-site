@@ -1,19 +1,28 @@
 import useEmblaCarousel from "embla-carousel-vue";
-import type { EmblaCarouselType, EmblaEventType } from "embla-carousel";
+import type { EmblaCarouselType, EmblaEventType, EmblaOptionsType, EmblaPluginType } from "embla-carousel";
+import type { MaybeRefOrGetter } from "vue";
 import type { EmblaPluginsOptions, EmblaProps } from "~/types";
 import { emblaPlugins } from "~/types/tokens";
+import { getDefaultEmblaOptions, resolveEmblaOptions } from "~/utils/emblaOptions";
 import Fade from "embla-carousel-fade";
 
-export default function useEmbla(props: EmblaProps) {
+export default function useEmbla(props: EmblaProps, config?: MaybeRefOrGetter<EmblaProps['options']>) {
 
-const pluginMap: Record<EmblaPluginsOptions, any> = {
+const pluginMap: Record<EmblaPluginsOptions, EmblaPluginType> = {
   Fade: Fade(),
-};    
+};
+
+const resolvedOptions = computed(() => resolveEmblaOptions(config ? toValue(config) : props.options))
+
+const carouselOptions = computed<EmblaOptionsType>(() => {
+  const { columns, plugins, markers, buttons, ...options } = resolvedOptions.value;
+  return options;
+});
 
 const pluginValidation = computed(() => {
-  const plugins = props.options?.plugins;
+  const plugins = resolvedOptions.value.plugins;
   if (!plugins) return [];
-  const validPlugins: any[] = [];
+  const validPlugins: EmblaPluginType[] = [];
   for (const plugin of plugins) {
     if (emblaPlugins.includes(plugin)) {
       validPlugins.push(pluginMap[plugin]);
@@ -22,7 +31,7 @@ const pluginValidation = computed(() => {
   return validPlugins;
 });    
 
-const [emblaRef, emblaApi] = useEmblaCarousel(props.options ?? {}, pluginValidation.value);
+const [emblaRef, emblaApi] = useEmblaCarousel(carouselOptions, pluginValidation);
 
 const prevButtonDisabled = ref(true)
 const nextButtonDisabled = ref(true)
@@ -60,7 +69,7 @@ const emblaWatch = () => {
     { immediate: true }
   )
 }
-  
+
 return {
   emblaRef,
   emblaApi,
@@ -71,7 +80,8 @@ return {
   goTo,
   goToPrev,
   goToNext,
-  emblaWatch
+  emblaWatch,
+  getDefaultEmblaOptions,
 }
 
 }

@@ -122,6 +122,7 @@ export type EmblaPlugins = Array<EmblaPluginsOptions>
 
 export type EmblaOptionsTypeExtended = EmblaOptionsType & CarouselControls & {
   plugins?: EmblaPlugins;
+  columns?: 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12;
 }; 
 
 export type EmblaProps = {
@@ -138,5 +139,5 @@ export type LayoutGridProps = {
     minColumnWidthUnit?: 'px' | 'ch' | 'rem' | 'em' | 'vw';
     autoRepeat?: 'fit' | 'fill';
     carousel?: 'css' | 'embla' | false;
-    carouselOptions?: EmblaOptionsType | CarouselProps;
+    carouselOptions?: EmblaOptionsTypeExtended | CarouselProps;
 }  
